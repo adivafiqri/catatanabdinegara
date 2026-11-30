@@ -1,0 +1,166 @@
+{
+ "judul": "Ep 39 — Tes kesehatan: yang sering bikin gugur",
+ "sampul": {
+  "ep": "EP 39",
+  "atas": [
+   "tes kesehatan"
+  ],
+  "hl": "bikin gugur",
+  "bawah": [
+   "mata, gigi,",
+   "postur & tinggi"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "kaget"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "lolos SKD, tapi gugur"
+   ],
+   "hl": "di tes kesehatan?",
+   "maskot": "kaget",
+   "narasi": "Sudah lolos SKD, tapi gugur di tes kesehatan? Jangan sampai!",
+   "ucapan": "[curious] Sudah lolos SKD, tapi gugur di tes kesehatan? [excited] Jangan sampai!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "chips",
+   "judul": "yang sering diperiksa",
+   "item": [
+    [
+     "mata",
+     "minus & buta warna"
+    ],
+    [
+     "gigi",
+     "karies & behel"
+    ],
+    [
+     "postur",
+     "tinggi & berat badan"
+    ],
+    [
+     "lab",
+     "urine & darah"
+    ]
+   ],
+   "maskot": "tegas",
+   "narasi": "Yang sering diperiksa: mata, termasuk minus dan buta warna. Gigi. Postur, tinggi dan berat badan. Lalu urine dan darah.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Yang sering diperiksa: mata, termasuk minus dan buta warna. Gigi. Postur, tinggi dan berat badan. Lalu urine dan darah."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "buta",
+    "warna"
+   ],
+   "maskot": "kaget",
+   "narasi": "Buta warna, sebagian atau total, jadi syarat gugur di banyak sekolah kedinasan.",
+   "ucapan": "[serious] Buta warna, sebagian atau total, jadi syarat gugur di banyak sekolah kedinasan.",
+   "id": 3,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "ADA SYARAT TINGGI",
+    "item": [
+     "IPDN: pria 160 cm",
+     "wanita 155 cm"
+    ]
+   },
+   "kanan": {
+    "judul": "TANPA SYARAT TINGGI",
+    "item": [
+     "PKN STAN",
+     "Polstat STIS"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Syarat tinggi badan beda tiap sekolah. IPDN minimal seratus enam puluh senti untuk pria dan seratus lima puluh lima untuk wanita. PKN STAN dan STIS tidak mensyaratkan tinggi badan.",
+   "ucapan": "Syarat tinggi badan beda tiap sekolah. IPDN minimal seratus enam puluh senti untuk pria dan seratus lima puluh lima untuk wanita. PKN STAN dan Stis tidak mensyaratkan tinggi badan.",
+   "id": 4,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "checks",
+   "label": "bisa juga ada",
+   "item": [
+    "tes urine & narkoba",
+    "rontgen dada",
+    "rekam jantung",
+    "tes pendengaran"
+   ],
+   "maskot": "tegas",
+   "narasi": "Di sekolah tertentu, bisa juga ada tes urine dan narkoba, rontgen dada, rekam jantung, dan tes pendengaran.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Di sekolah tertentu, bisa juga ada tes urine dan narkoba, rontgen dada, rekam jantung, dan tes pendengaran."
+  },
+  {
+   "tipe": "steps",
+   "judul": "siapkan dari jauh hari",
+   "item": [
+    "cek mata & buta warna",
+    "periksa ke dokter gigi",
+    "jaga berat badan",
+    "tidur cukup sebelum tes"
+   ],
+   "maskot": "senyum",
+   "narasi": "Siapkan dari jauh hari: cek mata dan buta warna, periksa ke dokter gigi, jaga berat badan, dan tidur cukup sebelum tes.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Siapkan dari jauh hari: cek mata dan buta warna, periksa ke dokter gigi, jaga berat badan, dan tidur cukup sebelum tes."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "jangan tunggu"
+   ],
+   "hl": "pengumuman SKD!",
+   "maskot": "tegas",
+   "narasi": "Jangan tunggu pengumuman SKD baru periksa. Beberapa kondisi butuh waktu untuk dirawat.",
+   "ucapan": "[serious] Jangan tunggu pengumuman SKD baru periksa. Beberapa kondisi butuh waktu untuk dirawat.",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Bagian tes kesehatan mana yang paling kamu khawatirkan?",
+   "opsi": [
+    "mata",
+    "gigi",
+    "tinggi badan",
+    "berat badan"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Bagian mana yang paling kamu khawatirkan? Mata, gigi, tinggi badan, atau berat badan? Tulis di kolom komentar!",
+   "ucapan": "[curious] Bagian mana yang paling kamu khawatirkan? Mata, gigi, tinggi badan, atau berat badan? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: soal cerita",
+   "label": "episode 40",
+   "baris": [
+    "latihan TIU",
+    "soal cerita"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TIU soal cerita tanpa kalkulator. Follow ya!",
+   "ucapan": "Next, latihan TIU soal cerita tanpa kalkulator. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

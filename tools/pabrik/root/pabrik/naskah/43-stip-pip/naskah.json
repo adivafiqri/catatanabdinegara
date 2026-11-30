@@ -1,0 +1,171 @@
+{
+ "judul": "Ep 43 — STIP & PIP: sekolah pelayaran",
+ "sampul": {
+  "ep": "EP 43",
+  "atas": [
+   "STIP & PIP 2026"
+  ],
+  "hl": "ikatan dinas?",
+  "bawah": [
+   "cek dulu",
+   "sebelum daftar"
+  ],
+  "stiker": "CEK FAKTA",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "CEK FAKTA",
+   "teks": [
+    "STIP & PIP"
+   ],
+   "hl": "ikatan dinas?",
+   "maskot": "mikir",
+   "narasi": "STIP dan PIP, sekolah pelayaran. Tahun ini masih ikatan dinas? Cek dulu!",
+   "ucapan": "[curious] Stip dan PIP, sekolah pelayaran. Tahun ini masih ikatan dinas? [excited] Cek dulu!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "card",
+   "label": "Kemenhub",
+   "ikon": "19-ikon-gedung-kampus",
+   "baris": [
+    "STIP Jakarta",
+    "PIP Semarang",
+    "PIP Makassar"
+   ],
+   "sub": [
+    "sekolah pelayaran Kemenhub"
+   ],
+   "maskot": "senyum",
+   "narasi": "STIP Jakarta, PIP Semarang, dan PIP Makassar adalah sekolah pelayaran di bawah Kementerian Perhubungan.",
+   "ucapan": "Stip Jakarta, PIP Semarang, dan PIP Makassar adalah sekolah pelayaran di bawah Kementerian Perhubungan.",
+   "id": 2,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "chips",
+   "judul": "prodi utama",
+   "item": [
+    [
+     "Nautika",
+     "navigasi kapal"
+    ],
+    [
+     "Teknika",
+     "mesin kapal"
+    ]
+   ],
+   "maskot": "tegas",
+   "narasi": "Prodi utamanya Nautika, untuk navigasi kapal, dan Teknika, untuk mesin kapal.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Prodi utamanya Nautika, untuk navigasi kapal, dan Teknika, untuk mesin kapal."
+  },
+  {
+   "tipe": "big",
+   "label": "formasi pola pembibitan Kemenhub 2026",
+   "angka": "891",
+   "sub": "tersebar di 12 kampus",
+   "maskot": "kaget",
+   "narasi": "Tahun ini, jalur pola pembibitan Kemenhub yang ikatan dinas punya delapan ratus sembilan puluh satu formasi di dua belas kampus.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Tahun ini, jalur pola pembibitan Kemenhub yang ikatan dinas punya delapan ratus sembilan puluh satu formasi di dua belas kampus."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "tidak",
+    "ada"
+   ],
+   "maskot": "kaget",
+   "narasi": "Tapi di daftar itu, STIP dan PIP tidak ada. Untuk pelayaran, hanya Poltekpel Surabaya dan Sulawesi Utara, masing-masing dua kursi.",
+   "ucapan": "[serious] Tapi di daftar itu, Stip dan PIP tidak ada. Untuk pelayaran, hanya Poltekpel Surabaya dan Sulawesi Utara, masing-masing dua kursi.",
+   "id": 5,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "POLA PEMBIBITAN",
+    "item": [
+     "biaya ditanggung negara",
+     "lulus jadi ASN"
+    ]
+   },
+   "kanan": {
+    "judul": "JALUR MANDIRI",
+    "item": [
+     "biaya sendiri",
+     "kerja di industri pelayaran"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Bedanya: pola pembibitan biayanya ditanggung negara dan lulusannya jadi ASN. Jalur mandiri biayanya sendiri, dan lulusannya kerja di industri pelayaran.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Bedanya: pola pembibitan biayanya ditanggung negara dan lulusannya jadi ASN. Jalur mandiri biayanya sendiri, dan lulusannya kerja di industri pelayaran."
+  },
+  {
+   "tipe": "checks",
+   "label": "yang dipelajari",
+   "item": [
+    "simulator kapal",
+    "berlayar di kapal niaga",
+    "magang di perusahaan"
+   ],
+   "maskot": "senyum",
+   "narasi": "Yang dipelajari: simulator kapal, praktik berlayar di kapal niaga, dan magang di perusahaan pelayaran.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Yang dipelajari: simulator kapal, praktik berlayar di kapal niaga, dan magang di perusahaan pelayaran."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "syarat kesehatan"
+   ],
+   "hl": "tidak buta warna",
+   "maskot": "tegas",
+   "narasi": "Syarat kesehatannya ketat, salah satunya tidak buta warna.",
+   "ucapan": "[serious] Syarat kesehatannya ketat, salah satunya tidak buta warna.",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu tertarik jadi pelaut?",
+   "opsi": [
+    "tertarik banget",
+    "tertarik, tapi biaya",
+    "lebih pilih kedinasan lain",
+    "belum tahu"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu tertarik jadi pelaut? Tertarik banget, tertarik tapi mikir biaya, lebih pilih kedinasan lain, atau belum tahu? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu tertarik jadi pelaut? Tertarik banget, tertarik tapi mikir biaya, lebih pilih kedinasan lain, atau belum tahu? [excited] Tulis di kolom komentar!",
+   "id": 9,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: pola gambar",
+   "label": "episode 44",
+   "baris": [
+    "latihan TIU",
+    "pola gambar"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TIU pola gambar. Follow ya!",
+   "ucapan": "Next, latihan TIU pola gambar. [excited] Follow ya!",
+   "id": 10,
+   "durasi": 3.0
+  }
+ ]
+}

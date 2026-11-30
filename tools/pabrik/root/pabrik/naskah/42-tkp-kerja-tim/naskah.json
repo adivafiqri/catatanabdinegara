@@ -1,0 +1,157 @@
+{
+ "judul": "Ep 42 — Latihan TKP: kerja sama tim",
+ "sampul": {
+  "ep": "EP 42",
+  "atas": [
+   "latihan TKP"
+  ],
+  "hl": "kerja sama tim",
+  "bawah": [
+   "2 soal +",
+   "pembahasan"
+  ],
+  "stiker": "LATIHAN!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "LATIHAN!",
+   "teks": [
+    "soal TKP"
+   ],
+   "hl": "kerja sama tim",
+   "maskot": "mikir",
+   "narasi": "Soal TKP kerja sama tim. Pilihanmu skornya berapa?",
+   "ucapan": "[curious] Soal TKP kerja sama tim. Pilihanmu skornya berapa?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "jejaring",
+    "kerja"
+   ],
+   "maskot": "senyum",
+   "narasi": "Soal seperti ini masuk aspek jejaring kerja: bisa kerja bareng dan selesaikan masalah bersama.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Soal seperti ini masuk aspek jejaring kerja: bisa kerja bareng dan selesaikan masalah bersama."
+  },
+  {
+   "tipe": "skala",
+   "label": "SOAL 1",
+   "soal": "Rekan satu tim belum mengerjakan bagiannya, padahal tenggat besok. Kamu...",
+   "opsi": [
+    [
+     "biarkan saja",
+     1
+    ],
+    [
+     "kerjakan sendiri sambil kesal",
+     3
+    ],
+    [
+     "ajak bicara, bagi ulang tugas",
+     5
+    ]
+   ],
+   "maskot": "mikir",
+   "narasi": "Soal satu. Rekan satu tim belum mengerjakan bagiannya, padahal tenggat besok. Biarkan saja, skornya kecil. Kerjakan sendiri sambil kesal, sedang. Ajak bicara dan bagi ulang tugas, skornya paling tinggi.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Soal satu. Rekan satu tim belum mengerjakan bagiannya, padahal tenggat besok. Biarkan saja, skornya kecil. Kerjakan sendiri sambil kesal, sedang. Ajak bicara dan bagi ulang tugas, skornya paling tinggi."
+  },
+  {
+   "tipe": "skala",
+   "label": "SOAL 2",
+   "soal": "Usulanmu ditolak saat rapat tim. Kamu...",
+   "opsi": [
+    [
+     "diam dan ngambek",
+     1
+    ],
+    [
+     "tetap paksa usulanmu",
+     2
+    ],
+    [
+     "terima, dukung keputusan tim",
+     5
+    ]
+   ],
+   "maskot": "mikir",
+   "narasi": "Soal dua. Usulanmu ditolak saat rapat tim. Diam dan ngambek, skornya kecil. Tetap paksa usulanmu, masih kecil. Terima dan dukung keputusan tim, skornya paling tinggi.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Soal dua. Usulanmu ditolak saat rapat tim. Diam dan ngambek, skornya kecil. Tetap paksa usulanmu, masih kecil. Terima dan dukung keputusan tim, skornya paling tinggi."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "SKOR KECIL",
+    "item": [
+     "kerja sendiri",
+     "mau menang sendiri"
+    ]
+   },
+   "kanan": {
+    "judul": "SKOR TINGGI",
+    "item": [
+     "komunikasi",
+     "tujuan bersama"
+    ]
+   },
+   "maskot": "tegas",
+   "narasi": "Pola skor kecil: kerja sendiri dan mau menang sendiri. Skor tinggi: komunikasi dan utamakan tujuan bersama.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Pola skor kecil: kerja sendiri dan mau menang sendiri. Skor tinggi: komunikasi dan utamakan tujuan bersama."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "tim yang kuat"
+   ],
+   "hl": "saling bantu!",
+   "maskot": "hormat",
+   "narasi": "Ingat, tim yang kuat itu saling bantu.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Ingat, tim yang kuat itu saling bantu."
+  },
+  {
+   "tipe": "kuis",
+   "label": "GILIRAN KAMU",
+   "soal": "Kamu jadi ketua tim baru, anggotanya belum saling kenal. Kamu...",
+   "opsi": [
+    "langsung bagi tugas",
+    "ajak kenalan, lalu bagi peran",
+    "tunggu arahan atasan",
+    "kerjakan inti sendiri"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Giliran kamu. Kamu jadi ketua tim baru, anggotanya belum saling kenal. Langsung bagi tugas, ajak kenalan lalu bagi peran, tunggu arahan atasan, atau kerjakan inti sendiri? Tulis jawabanmu di kolom komentar!",
+   "ucapan": "[curious] Giliran kamu. Kamu jadi ketua tim baru, anggotanya belum saling kenal. Langsung bagi tugas, ajak kenalan lalu bagi peran, tunggu arahan atasan, atau kerjakan inti sendiri? [excited] Tulis jawabanmu di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: sekolah pelayaran",
+   "label": "episode 43",
+   "baris": [
+    "STIP & PIP",
+    "cek fakta"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, cek fakta sekolah pelayaran STIP dan PIP. Follow ya!",
+   "ucapan": "Next, cek fakta sekolah pelayaran STIP dan PIP. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}
