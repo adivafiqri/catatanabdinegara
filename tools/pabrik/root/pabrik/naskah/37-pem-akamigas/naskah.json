@@ -63,8 +63,8 @@
   {
    "tipe": "big",
    "label": "daya tampung 2026/2027",
-   "angka": "390 kursi",
-   "sub": "jalur reguler",
+   "angka": "390",
+   "sub": "kursi · jalur reguler",
    "maskot": "kaget",
    "narasi": "Daya tampung tahun ajaran ini tiga ratus sembilan puluh kursi.",
    "id": 4,
@@ -96,9 +96,9 @@
   {
    "tipe": "stamp",
    "teks": [
-    "lulusannya"
+    "lulusannya tidak"
    ],
-   "hl": "tidak otomatis PNS",
+   "hl": "otomatis PNS",
    "maskot": "tegas",
    "narasi": "Lulusannya juga tidak otomatis jadi PNS.",
    "ucapan": "[serious] Lulusannya juga tidak otomatis jadi PNS.",
