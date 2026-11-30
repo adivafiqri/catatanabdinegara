@@ -33,11 +33,10 @@
    "ikon": "19-ikon-gedung-kampus",
    "baris": [
     "STIP Jakarta",
-    "PIP Semarang",
-    "PIP Makassar"
+    "PIP Semarang"
    ],
    "sub": [
-    "sekolah pelayaran Kemenhub"
+    "PIP Makassar · Kemenhub"
    ],
    "maskot": "senyum",
    "narasi": "STIP Jakarta, PIP Semarang, dan PIP Makassar adalah sekolah pelayaran di bawah Kementerian Perhubungan.",
@@ -126,9 +125,9 @@
   {
    "tipe": "stamp",
    "teks": [
-    "syarat kesehatan"
+    "salah satunya tidak"
    ],
-   "hl": "tidak buta warna",
+   "hl": "buta warna",
    "maskot": "tegas",
    "narasi": "Syarat kesehatannya ketat, salah satunya tidak buta warna.",
    "ucapan": "[serious] Syarat kesehatannya ketat, salah satunya tidak buta warna.",
