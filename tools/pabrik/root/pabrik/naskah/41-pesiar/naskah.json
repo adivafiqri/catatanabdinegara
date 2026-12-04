@@ -1,0 +1,174 @@
+{
+ "judul": "Ep 41 — Pesiar: hari libur taruna",
+ "sampul": {
+  "ep": "EP 41",
+  "atas": [
+   "libur taruna"
+  ],
+  "hl": "pesiar",
+  "bawah": [
+   "ngapain aja",
+   "& aturannya"
+  ],
+  "stiker": "TARUNA",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "TARUNA",
+   "teks": [
+    "hari libur taruna"
+   ],
+   "hl": "pesiar!",
+   "maskot": "senyum",
+   "narasi": "Taruna juga punya hari libur. Namanya pesiar!",
+   "ucapan": "[curious] Taruna juga punya hari libur. [excited] Namanya pesiar!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "keluar",
+    "kampus"
+   ],
+   "maskot": "senyum",
+   "narasi": "Pesiar itu izin keluar kampus atau asrama, biasanya akhir pekan, di jam yang sudah ditentukan.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Pesiar itu izin keluar kampus atau asrama, biasanya akhir pekan, di jam yang sudah ditentukan."
+  },
+  {
+   "tipe": "card",
+   "label": "catatan",
+   "ikon": "16-ikon-kalender",
+   "baris": [
+    "jadwal & aturan",
+    "beda tiap sekolah"
+   ],
+   "sub": [
+    "cek aturan sekolah tujuanmu"
+   ],
+   "maskot": "tegas",
+   "narasi": "Jadwal dan aturannya beda di tiap sekolah, jadi cek aturan sekolah tujuanmu.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Jadwal dan aturannya beda di tiap sekolah, jadi cek aturan sekolah tujuanmu."
+  },
+  {
+   "tipe": "checks",
+   "label": "biasanya dipakai untuk",
+   "item": [
+    "ketemu keluarga",
+    "makan di luar",
+    "belanja kebutuhan",
+    "istirahat"
+   ],
+   "maskot": "senyum",
+   "narasi": "Biasanya dipakai untuk ketemu keluarga, makan di luar, belanja kebutuhan, atau sekadar istirahat.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Biasanya dipakai untuk ketemu keluarga, makan di luar, belanja kebutuhan, atau sekadar istirahat."
+  },
+  {
+   "tipe": "steps",
+   "judul": "aturan umumnya",
+   "item": [
+    "pakaian rapi / seragam",
+    "lapor saat keluar & kembali",
+    "kembali tepat waktu",
+    "jaga nama baik kampus"
+   ],
+   "maskot": "tegas",
+   "narasi": "Aturan umumnya: pakaian rapi atau seragam pesiar, lapor saat keluar dan kembali, kembali tepat waktu, dan jaga nama baik kampus.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Aturan umumnya: pakaian rapi atau seragam pesiar, lapor saat keluar dan kembali, kembali tepat waktu, dan jaga nama baik kampus."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Kalau telat balik?"
+    ],
+    [
+     "kanan",
+     "Bisa kena sanksi, pesiar berikutnya bisa dicabut."
+    ]
+   ],
+   "wajah": "kaget",
+   "maskot": "kaget",
+   "narasi": "Kalau telat balik? Bisa kena sanksi, pesiar berikutnya bisa dicabut.",
+   "ucapan": "[curious] Kalau telat balik? [serious] Bisa kena sanksi, pesiar berikutnya bisa dicabut.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "DIKIRA",
+    "item": [
+     "bebas sepenuhnya"
+    ]
+   },
+   "kanan": {
+    "judul": "NYATANYA",
+    "item": [
+     "tetap ada aturan",
+     "tetap bawa nama kampus"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Banyak yang mengira pesiar itu bebas sepenuhnya. Nyatanya tetap ada aturan, dan kamu tetap membawa nama kampus.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Banyak yang mengira pesiar itu bebas sepenuhnya. Nyatanya tetap ada aturan, dan kamu tetap membawa nama kampus."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "pesiar itu hak,"
+   ],
+   "hl": "ada aturannya!",
+   "maskot": "hormat",
+   "narasi": "Pesiar itu hak, tapi ada aturannya!",
+   "id": 8,
+   "durasi": 3.0,
+   "ucapan": "Pesiar itu hak, tapi ada aturannya!"
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kalau dapat pesiar, kamu mau ngapain dulu?",
+   "opsi": [
+    "ketemu keluarga",
+    "makan enak",
+    "tidur seharian",
+    "jalan-jalan"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kalau dapat pesiar, kamu mau ngapain dulu? Ketemu keluarga, makan enak, tidur seharian, atau jalan-jalan? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kalau dapat pesiar, kamu mau ngapain dulu? Ketemu keluarga, makan enak, tidur seharian, atau jalan-jalan? [excited] Tulis di kolom komentar!",
+   "id": 9,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: kerja sama tim",
+   "label": "episode 42",
+   "baris": [
+    "latihan TKP",
+    "kerja sama tim"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TKP kerja sama tim. Follow ya!",
+   "ucapan": "Next, latihan TKP kerja sama tim. [excited] Follow ya!",
+   "id": 10,
+   "durasi": 3.0
+  }
+ ]
+}

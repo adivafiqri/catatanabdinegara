@@ -1,0 +1,147 @@
+{
+ "judul": "Ep 52 — Latihan TIU: silogisme",
+ "sampul": {
+  "ep": "EP 52",
+  "atas": [
+   "latihan TIU"
+  ],
+  "hl": "silogisme",
+  "bawah": [
+   "3 soal +",
+   "cara cepat"
+  ],
+  "stiker": "LATIHAN!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "LATIHAN!",
+   "teks": [
+    "soal TIU"
+   ],
+   "hl": "silogisme",
+   "maskot": "mikir",
+   "narasi": "Soal silogisme: tarik kesimpulan dari dua pernyataan. Coba!",
+   "ucapan": "[curious] Soal silogisme: tarik kesimpulan dari dua pernyataan. [excited] Coba!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TIU",
+   "soal": "Semua taruna wajib apel pagi. Budi seorang taruna. Maka...",
+   "opsi": [
+    "Budi wajib apel pagi",
+    "Budi tidak apel",
+    "Budi kadang apel",
+    "tidak dapat disimpulkan"
+   ],
+   "jawab": 0,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal satu. Semua taruna wajib apel pagi. Budi seorang taruna. Maka? Budi wajib apel pagi, Budi tidak apel, Budi kadang apel, atau tidak dapat disimpulkan? Jawabannya: A, Budi wajib apel pagi.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Soal satu. Semua taruna wajib apel pagi. Budi seorang taruna. Maka? Budi wajib apel pagi, Budi tidak apel, Budi kadang apel, atau tidak dapat disimpulkan? Jawabannya: A, Budi wajib apel pagi."
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TIU",
+   "soal": "Tidak ada taruna yang boleh merokok di asrama. Andi merokok di asrama. Maka...",
+   "opsi": [
+    "Andi taruna",
+    "Andi bukan taruna",
+    "Andi taruna senior",
+    "tidak dapat disimpulkan"
+   ],
+   "jawab": 1,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal dua. Tidak ada taruna yang boleh merokok di asrama. Andi merokok di asrama. Maka? Andi taruna, Andi bukan taruna, Andi taruna senior, atau tidak dapat disimpulkan? Jawabannya: B, Andi bukan taruna.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Soal dua. Tidak ada taruna yang boleh merokok di asrama. Andi merokok di asrama. Maka? Andi taruna, Andi bukan taruna, Andi taruna senior, atau tidak dapat disimpulkan? Jawabannya: B, Andi bukan taruna."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "JEBAKAN",
+    "item": [
+     "semua A adalah B",
+     "jadi semua B adalah A"
+    ]
+   },
+   "kanan": {
+    "judul": "BENAR",
+    "item": [
+     "semua A adalah B",
+     "belum tentu sebaliknya"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Jebakannya: semua A adalah B, lalu dikira semua B adalah A. Padahal belum tentu sebaliknya.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Jebakannya: semua A adalah B, lalu dikira semua B adalah A. Padahal belum tentu sebaliknya."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "semua",
+    "sebagian",
+    "tidak",
+    "ada"
+   ],
+   "maskot": "senyum",
+   "narasi": "Perhatikan kata kuncinya: semua, sebagian, dan tidak ada. Kata itu menentukan kesimpulan.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Perhatikan kata kuncinya: semua, sebagian, dan tidak ada. Kata itu menentukan kesimpulan."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "jangan pakai"
+   ],
+   "hl": "info luar!",
+   "maskot": "tegas",
+   "narasi": "Jangan pakai info luar. Ikuti hanya isi pernyataannya.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Jangan pakai info luar. Ikuti hanya isi pernyataannya."
+  },
+  {
+   "tipe": "kuis",
+   "label": "GILIRAN KAMU",
+   "soal": "Sebagian siswa suka MTK. Semua yang suka MTK ikut olimpiade. Maka...",
+   "opsi": [
+    "sebagian siswa ikut olimpiade",
+    "semua siswa ikut olimpiade",
+    "semua peserta olimpiade siswa",
+    "tidak dapat disimpulkan"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Giliran kamu. Sebagian siswa suka matematika. Semua yang suka matematika ikut olimpiade. Maka? Sebagian siswa ikut olimpiade, semua siswa ikut olimpiade, semua peserta olimpiade siswa, atau tidak dapat disimpulkan? Tulis jawabanmu di kolom komentar!",
+   "ucapan": "[curious] Giliran kamu. Sebagian siswa suka matematika. Semua yang suka matematika ikut olimpiade. Maka? Sebagian siswa ikut olimpiade, semua siswa ikut olimpiade, semua peserta olimpiade siswa, atau tidak dapat disimpulkan? [excited] Tulis jawabanmu di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: STIN",
+   "label": "episode 53",
+   "baris": [
+    "STIN",
+    "sekolah intelijen"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, STIN, sekolah intelijen negara. Follow ya!",
+   "ucapan": "Next, Stin, sekolah intelijen negara. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

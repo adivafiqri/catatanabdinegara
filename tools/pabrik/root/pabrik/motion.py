@@ -323,3 +323,47 @@ def node(name, label, text, w, dark=False):
 def line_layer(name, pts, w, h):
     d = "M" + " L".join(f"{x} {y}" for x, y in pts)
     return R.layer(f"ln-{name}", w, h, f'<path d="{d}" fill="none" stroke="{G.INK}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>')
+
+# ------------------------------------------------------------ tile pola gambar (TIU figural)
+def _shape_svg(spec, s, dim=False):
+    """spec: 'panah:deg' | 'titik:n' | 'lingkaran|kotak|segitiga:putih|hitam' | '?'"""
+    c = s / 2; op = ' opacity="0.35"' if dim else ''
+    if spec == "?":
+        return f'<text x="{c}" y="{c + s*0.2}" text-anchor="middle" font-family="{G.HEAD}" font-weight="800" font-size="{s*0.6:.0f}" fill="{G.BROWN}">?</text>'
+    kind, val = spec.split(":")
+    if kind == "panah":
+        a = s * 0.32
+        p = (f'M{c} {c-a} L{c+a*0.62} {c-a*0.15} L{c+a*0.22} {c-a*0.15} L{c+a*0.22} {c+a} '
+             f'L{c-a*0.22} {c+a} L{c-a*0.22} {c-a*0.15} L{c-a*0.62} {c-a*0.15} Z')
+        return f'<path d="{p}" fill="{G.INK}" transform="rotate({int(val)} {c} {c})"{op}/>'
+    if kind == "titik":
+        n = int(val); cols = 3; rows = (n + cols - 1) // cols; r = s * 0.075; g = s * 0.24
+        out = ""
+        for i in range(n):
+            row, col = divmod(i, cols)
+            k = min(cols, n - row * cols)
+            x = c + (col - (k - 1) / 2) * g; y = c + (row - (rows - 1) / 2) * g
+            out += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{G.INK}"{op}/>'
+        return out
+    fill = G.INK if val == "hitam" else "#FFFFFF"; sw = 6; a = s * 0.3
+    if kind == "lingkaran":
+        return f'<circle cx="{c}" cy="{c}" r="{a}" fill="{fill}" stroke="{G.INK}" stroke-width="{sw}"{op}/>'
+    if kind == "kotak":
+        return f'<rect x="{c-a*0.9}" y="{c-a*0.9}" width="{a*1.8}" height="{a*1.8}" fill="{fill}" stroke="{G.INK}" stroke-width="{sw}"{op}/>'
+    if kind == "segitiga":
+        return f'<path d="M{c} {c-a} L{c+a*1.05} {c+a*0.8} L{c-a*1.05} {c+a*0.8} Z" fill="{fill}" stroke="{G.INK}" stroke-width="{sw}" stroke-linejoin="round"{op}/>'
+    return ""
+
+def pola_tile(name, spec, s, letter=None, state=""):
+    fill = {"benar": GREEN_OK, "salah": "#EEE6D6"}.get(state, G.CARD if spec != "?" else G.GOLD_L)
+    top = 56 if letter else 0
+    b = ""
+    if letter:
+        b += (f'<circle cx="{s/2}" cy="26" r="24" fill="{G.GOLD if state != "benar" else "#5E9E4A"}" stroke="{G.INK}" stroke-width="4"/>'
+              f'<text x="{s/2}" y="38" text-anchor="middle" font-family="{G.HEAD}" font-weight="800" font-size="32" fill="{G.INK if state != "benar" else "#fff"}">{letter}</text>')
+    b += (f'<rect x="7" y="{top+7}" width="{s-7}" height="{s-7}" rx="14" fill="{G.INK}"/>'
+          f'<rect x="0" y="{top}" width="{s-7}" height="{s-7}" rx="14" fill="{fill}" stroke="{G.INK}" stroke-width="5"/>')
+    b += f'<g transform="translate(0 {top})">' + _shape_svg(spec, s - 7, dim=(state == "salah")) + '</g>'
+    if state == "benar":
+        b += f'<path d="M{s-70} {top+s-50} l16 16 l32 -34" stroke="#2F7A2A" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    return R.layer(f"{name}-{state}", s, s + top, b)
