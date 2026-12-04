@@ -37,12 +37,12 @@
     "kerakyatan",
     "keadilan sosial"
    ],
-   "kunci_kata": "sosial",
    "maskot": "mikir",
    "narasi": "Satu. Sila ketiga Pancasila? Kemanusiaan, persatuan, kerakyatan, atau keadilan sosial?",
    "id": 2,
    "durasi": 3.0,
-   "ucapan": "Satu. Sila ketiga Pancasila? Kemanusiaan, persatuan, kerakyatan, atau keadilan sosial?"
+   "ucapan": "Satu. Sila ketiga Pancasila? Kemanusiaan, persatuan, kerakyatan, atau keadilan sosial?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "kuis",
@@ -54,12 +54,12 @@
     "1945",
     "1948"
    ],
-   "kunci_kata": "delapan",
    "maskot": "mikir",
    "narasi": "Dua. Sumpah Pemuda diikrarkan tahun? Seribu sembilan ratus delapan, dua puluh delapan, empat puluh lima, atau empat puluh delapan?",
    "id": 3,
    "durasi": 3.0,
-   "ucapan": "Dua. Sumpah Pemuda diikrarkan tahun? Seribu sembilan ratus delapan, dua puluh delapan, empat puluh lima, atau empat puluh delapan?"
+   "ucapan": "Dua. Sumpah Pemuda diikrarkan tahun? Seribu sembilan ratus delapan, dua puluh delapan, empat puluh lima, atau empat puluh delapan?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "kuis",
@@ -71,12 +71,12 @@
     "MK",
     "MPR"
    ],
-   "kunci_kata": "mpr",
    "maskot": "mikir",
    "narasi": "Tiga. Lembaga yang berwenang mengubah UUD? DPR, DPD, MK, atau MPR?",
    "id": 4,
    "durasi": 3.0,
-   "ucapan": "Tiga. Lembaga yang berwenang mengubah UUD? DPR, DPD, MK, atau MPR?"
+   "ucapan": "Tiga. Lembaga yang berwenang mengubah UUD? DPR, DPD, MK, atau MPR?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "kuis",
@@ -88,12 +88,12 @@
     "32",
     "36"
    ],
-   "kunci_kata": "enam",
    "maskot": "mikir",
    "narasi": "Empat. Dua, empat, delapan, enam belas. Berikutnya? Delapan belas, dua puluh empat, tiga puluh dua, atau tiga puluh enam?",
    "id": 5,
    "durasi": 3.0,
-   "ucapan": "Empat. Dua, empat, delapan, enam belas. Berikutnya? Delapan belas, dua puluh empat, tiga puluh dua, atau tiga puluh enam?"
+   "ucapan": "Empat. Dua, empat, delapan, enam belas. Berikutnya? Delapan belas, dua puluh empat, tiga puluh dua, atau tiga puluh enam?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "kuis",
@@ -105,12 +105,12 @@
     "cepat",
     "tepat"
    ],
-   "kunci_kata": "tepat",
    "maskot": "mikir",
    "narasi": "Lima. Lawan kata efisien? Hemat, boros, cepat, atau tepat?",
    "id": 6,
    "durasi": 3.0,
-   "ucapan": "Lima. Lawan kata efisien? Hemat, boros, cepat, atau tepat?"
+   "ucapan": "Lima. Lawan kata efisien? Hemat, boros, cepat, atau tepat?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "kuis",
@@ -122,12 +122,12 @@
     "12",
     "15"
    ],
-   "kunci_kata": "belas",
    "maskot": "mikir",
    "narasi": "Enam. Lima belas persen dari delapan puluh? Delapan, sepuluh, dua belas, atau lima belas?",
    "id": 7,
    "durasi": 3.0,
-   "ucapan": "Enam. Lima belas persen dari delapan puluh? Delapan, sepuluh, dua belas, atau lima belas?"
+   "ucapan": "Enam. Lima belas persen dari delapan puluh? Delapan, sepuluh, dua belas, atau lima belas?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "kuis",
@@ -139,12 +139,12 @@
     "otak",
     "leher"
    ],
-   "kunci_kata": "leher",
    "maskot": "mikir",
    "narasi": "Tujuh. Kaki berbanding sepatu, sama dengan kepala berbanding? Topi, rambut, otak, atau leher?",
    "id": 8,
    "durasi": 3.0,
-   "ucapan": "Tujuh. Kaki berbanding sepatu, sama dengan kepala berbanding? Topi, rambut, otak, atau leher?"
+   "ucapan": "Tujuh. Kaki berbanding sepatu, sama dengan kepala berbanding? Topi, rambut, otak, atau leher?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "kuis",
@@ -156,12 +156,12 @@
     "rumit",
     "jelas"
    ],
-   "kunci_kata": "jelas",
    "maskot": "mikir",
    "narasi": "Delapan. Persamaan kata konkret? Nyata, abstrak, rumit, atau jelas?",
    "id": 9,
    "durasi": 3.0,
-   "ucapan": "Delapan. Persamaan kata konkret? Nyata, abstrak, rumit, atau jelas?"
+   "ucapan": "Delapan. Persamaan kata konkret? Nyata, abstrak, rumit, atau jelas?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "kuis",
@@ -173,12 +173,12 @@
     "selesaikan, lalu lapor",
     "tunda besok"
    ],
-   "kunci_kata": "besok",
    "maskot": "mikir",
    "narasi": "Sembilan. Tugas atasan belum selesai saat jam pulang. Pulang saja, titip ke rekan, selesaikan lalu lapor, atau tunda besok?",
    "id": 10,
    "durasi": 3.0,
-   "ucapan": "Sembilan. Tugas atasan belum selesai saat jam pulang. Pulang saja, titip ke rekan, selesaikan lalu lapor, atau tunda besok?"
+   "ucapan": "Sembilan. Tugas atasan belum selesai saat jam pulang. Pulang saja, titip ke rekan, selesaikan lalu lapor, atau tunda besok?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "kuis",
@@ -190,12 +190,12 @@
     "ingatkan, beri sumber resmi",
     "keluar grup"
    ],
-   "kunci_kata": "grup",
    "maskot": "mikir",
    "narasi": "Sepuluh. Rekan menyebar kabar belum jelas di grup kantor. Biarkan, ikut sebarkan, ingatkan dengan sopan dan beri sumber resmi, atau keluar grup?",
    "id": 11,
    "durasi": 3.0,
-   "ucapan": "Sepuluh. Rekan menyebar kabar belum jelas di grup kantor. Biarkan, ikut sebarkan, ingatkan dengan sopan dan beri sumber resmi, atau keluar grup?"
+   "ucapan": "Sepuluh. Rekan menyebar kabar belum jelas di grup kantor. Biarkan, ikut sebarkan, ingatkan dengan sopan dan beri sumber resmi, atau keluar grup?",
+   "tanpa_stiker": true
   },
   {
    "tipe": "stamp",

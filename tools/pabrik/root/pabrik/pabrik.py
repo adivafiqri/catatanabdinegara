@@ -227,16 +227,20 @@ def scene(c, t, sc, key):
         P(c, card, CX, TOP - 30, t, 0.0, D, "up")
         y0 = TOP - 30 + h + 30; opsi = sc["opsi"]; letters = "ABCDE"
         t_os = [W_(o, 0.1 + 0.15 * i, chain=True) for i, o in enumerate(opsi)]
+        if sc.get("jawab") is None:          # semua opsi & stiker harus sempat tampil sebelum adegan berakhir
+            t_os = [min(x, D - 1.0 - 0.1 * (len(opsi) - 1 - i)) for i, x in enumerate(t_os)]
         t_last = max(t_os)
         if sc.get("jawab") is None:           # mode komentar: tidak dijawab, penonton menjawab di kolom komentar
             for i, o in enumerate(opsi):
                 P(c, M.opsi_row(f"{key}-o{i}", letters[i], o, ""), CX, y0 + i * 118, t, t_os[i], D, ["left", "right"][i % 2])
             ty = y0 + len(opsi) * 118 + 10
-            t_k = max(W_(sc.get("kunci_kata", "komentar"), 0.8), t_last + 0.3)
+            t_k = min(max(W_(sc.get("kunci_kata", "komentar"), 0.8), t_last + 0.3), D - 0.5)
             if t_last + 0.2 < t:
                 c.alpha_composite(M.timer_bar(f"{key}-tb", R.clamp(1 - (t - t_last - 0.2) / max(0.5, D - t_last - 0.4))), (CX, ty))
-            P(c, F.sticker(f"{key}-kom", "JAWAB DI KOMENTAR", G.GOLD, G.INK, -5, 72), CX + 60, ty + 70, t, t_k, D, "slam")
-            P(c, M.arrow(), CX + 700, ty + 150, t, t_k + 0.15, D, "wipe", 0.2, sound=False)
+            if not sc.get("tanpa_stiker"):
+                sy_ = min(ty + 70, 1150)            # jangan menabrak subtitle
+                P(c, F.sticker(f"{key}-kom", "JAWAB DI KOMENTAR", G.GOLD, G.INK, -5, 72), CX + 60, sy_, t, t_k, D, "slam")
+                if sy_ == ty + 70: P(c, M.arrow(), CX + 700, ty + 150, t, t_k + 0.15, D, "wipe", 0.2, sound=False)
             return
         t_r = max(W_(sc.get("kunci_kata", "jawabannya"), 0.85), t_last + 0.4)
         for i, o in enumerate(opsi):
@@ -247,6 +251,36 @@ def scene(c, t, sc, key):
         if t_last + 0.2 < t < t_r:                 # bar waktu menghitung mundur sebelum jawaban
             c.alpha_composite(M.timer_bar(f"{key}-tb", 1 - (t - t_last - 0.2) / max(0.3, t_r - t_last - 0.2)), (CX, ty))
         if t < -0.5: EVENTS.append((t_r, "ding")); SHAKES.append(t_r)
+    elif tp == "pola":
+        card, h = M.soal_card(f"{key}-soal", sc.get("label", "LATIHAN TIU"), sc["soal"])
+        P(c, card, CX, TOP - 30, t, 0.0, D, "up")
+        der, opsi, letters = sc["deret"], sc["opsi"], "ABCD"
+        n = len(der); gap = 18; s1 = int(min(220, (990 - gap * (n - 1)) / n))
+        x0 = CX + (990 - (n * s1 + (n - 1) * gap)) // 2; y1 = TOP - 30 + h + 40
+        t_d = []
+        for i, sp in enumerate(der):
+            kd = sc.get("kata_deret", [])
+            t_i = W_(kd[i]) if i < len(kd) and kd[i] else sc["lead"] + sc["audio"] * (0.06 + 0.07 * i)
+            if t_d: t_i = max(t_i, t_d[-1] + 0.15)
+            t_d.append(t_i)
+            P(c, M.pola_tile(f"{key}-d{i}", sp, s1), x0 + i * (s1 + gap), y1, t, t_i, D, "pop")
+        s2 = 230; y2 = y1 + s1 + 60
+        t_last = 0
+        t_r = None if sc.get("jawab") is None else max(W_(sc.get("kunci_kata", "jawabannya"), 0.85), max(t_d) + 0.8)
+        for i, sp in enumerate(opsi):
+            t_b = W_("berikutnya") if M.spoken(sc, "berikutnya") is not None else sc["lead"] + sc["audio"] * 0.5
+            t_o = max(t_b + 0.12 * i, t_d[-1] + 0.3 + 0.12 * i); t_last = max(t_last, t_o)
+            state = "" if (t_r is None or t < t_r) else ("benar" if i == sc["jawab"] else "salah")
+            P(c, M.pola_tile(f"{key}-o{i}", sp, s2, letters[i], state), CX + i * (s2 + 23), y2, t, t_o, D, "up")
+        ty = y2 + s2 + 56 + 30
+        if t_r is None:
+            t_k = max(W_(sc.get("kunci_kata", "komentar"), 0.8), t_last + 0.3)
+            P(c, F.sticker(f"{key}-kom", "JAWAB DI KOMENTAR", G.GOLD, G.INK, -5, 72), CX + 60, ty + 20, t, t_k, D, "slam")
+            P(c, M.arrow(), CX + 700, ty + 100, t, t_k + 0.15, D, "wipe", 0.2, sound=False)
+        else:
+            if t_last + 0.2 < t < t_r:
+                c.alpha_composite(M.timer_bar(f"{key}-tb", 1 - (t - t_last - 0.2) / max(0.3, t_r - t_last - 0.2)), (CX, ty))
+            if t < -0.5: EVENTS.append((t_r, "ding")); SHAKES.append(t_r)
     elif tp == "vs":
         kl, kn = sc["kiri"], sc["kanan"]
         cl, hl_ = M.vs_card(f"{key}-kl", kl["judul"], kl["item"], G.CARD)

@@ -1,16 +1,16 @@
 {
   "kantor": {
-    "video_selesai": 43,
+    "video_selesai": 53,
     "episode_berikut": "Ep38",
     "catatan": "Tim AI pembuat konten sekolah kedinasan, dari topik sampai siap upload."
   },
   "agen": {
-    "boss":  {"status": "kerja", "tugas": "Cek naskah Ep44–53", "bubble": "Baca naskah 10 episode", "hasil": "Ep39–43 siap upload", "update": "2026-12-04T17:40:00+07:00"},
-    "rena":  {"status": "tunggu", "tugas": "Rencana harian", "bubble": "Menunggu Boss cek naskah Ep44–53", "hasil": "Ep38 dan Ep44–53 berstatus Naskah", "update": "2026-12-04T17:40:00+07:00"},
-    "nasa":  {"status": "selesai", "tugas": "Naskah Ep44–53", "bubble": "10 naskah beres", "hasil": "Dokumen Naskah Ep44–53, menunggu cek Boss", "update": "2026-12-04T17:40:00+07:00"},
-    "suara": {"status": "selesai", "tugas": "Suara Ep39–43", "bubble": "Antrian suara kosong", "hasil": "5 narasi ElevenLabs, sekitar 5.200 karakter", "update": "2026-11-30T14:55:00+07:00"},
-    "edo":   {"status": "selesai", "tugas": "Render Ep39–43", "bubble": "5 video di siap-upload", "hasil": "Ep39–43 + sampul + caption di Movies/siap-upload", "update": "2026-11-30T14:55:00+07:00"},
-    "qiqi":  {"status": "selesai", "tugas": "Cek sinkron Ep39–43", "bubble": "Teks & suara sinkron", "hasil": "Ep43: kartu & stempel dirapikan", "update": "2026-11-30T14:55:00+07:00"},
+    "boss":  {"status": "kerja", "tugas": "Upload & sematkan kunci tryout", "bubble": "Upload Ep39–53", "hasil": "Menyetujui naskah Ep44–53", "update": "2026-12-04T18:20:00+07:00"},
+    "rena":  {"status": "selesai", "tugas": "Rencana harian", "bubble": "Berikutnya Ep38 & Ep54", "hasil": "Ep0–37 dan Ep39–53 sudah jadi", "update": "2026-12-04T18:20:00+07:00"},
+    "nasa":  {"status": "selesai", "tugas": "Naskah Ep44–53", "bubble": "Naskah disetujui Boss", "hasil": "Ep44–53 sudah jadi video", "update": "2026-12-04T18:20:00+07:00"},
+    "suara": {"status": "selesai", "tugas": "Suara Ep44–53", "bubble": "Antrian suara kosong", "hasil": "10 narasi ElevenLabs, sekitar 8.900 karakter", "update": "2026-12-04T18:20:00+07:00"},
+    "edo":   {"status": "selesai", "tugas": "Render Ep44–53", "bubble": "10 video di siap-upload", "hasil": "Ep44–53 + sampul + caption; adegan baru pola gambar", "update": "2026-12-04T18:20:00+07:00"},
+    "qiqi":  {"status": "selesai", "tugas": "Cek sinkron Ep44–53", "bubble": "Teks & suara sinkron", "hasil": "Stiker komentar, stempel Ep48, kartu Ep45 dirapikan", "update": "2026-12-04T18:20:00+07:00"},
     "desi":  {"status": "selesai", "tugas": "Feed IG tryout 7 Des", "bubble": "Carousel tryout siap!", "hasil": "4 slide 1080×1350 + caption di siap-upload", "update": "2026-11-26T18:07:00+07:00"},
     "sosi":  {"status": "blokir",  "tugas": "Upload ke Instagram", "bubble": "Butuh koneksi IG dulu", "hasil": "Caption Ep28–32 siap; upload masih manual", "update": "2026-11-26T22:40:00+07:00"}
   },
@@ -37,6 +37,9 @@
     {"dari": "qiqi",  "teks": "merapikan kartu dan stempel di Ep43", "waktu": "2026-11-30T14:55:00+07:00", "dibaca": false},
     {"dari": "edo",   "teks": "mengirim Ep39–43 ke siap-upload", "waktu": "2026-11-30T14:55:00+07:00", "dibaca": false},
     {"dari": "nasa",  "teks": "menyelesaikan 10 naskah Ep44–53 untuk direview", "waktu": "2026-12-04T17:40:00+07:00", "dibaca": false},
-    {"dari": "rena",  "teks": "menunggu Boss cek naskah Ep44–53", "waktu": "2026-12-04T17:40:00+07:00", "dibaca": false}
+    {"dari": "rena",  "teks": "menunggu Boss cek naskah Ep44–53", "waktu": "2026-12-04T17:40:00+07:00", "dibaca": false},
+    {"dari": "suara", "teks": "selesai merekam 10 narasi Ep44–53", "waktu": "2026-12-04T18:20:00+07:00", "dibaca": false},
+    {"dari": "qiqi",  "teks": "merapikan stiker komentar dan stempel Ep44–53", "waktu": "2026-12-04T18:20:00+07:00", "dibaca": false},
+    {"dari": "edo",   "teks": "mengirim Ep44–53 ke siap-upload", "waktu": "2026-12-04T18:20:00+07:00", "dibaca": false}
   ]
 }

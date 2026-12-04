@@ -64,7 +64,13 @@
    "kunci_kata": "jawabannya",
    "id": 3,
    "durasi": 3.0,
-   "ucapan": "Soal satu. Panah menghadap atas, kanan, lalu bawah. Berikutnya? Jawabannya: B, menghadap kiri."
+   "ucapan": "Soal satu. Panah menghadap atas, kanan, lalu bawah. Berikutnya? Jawabannya: B, menghadap kiri.",
+   "kata_deret": [
+    "atas",
+    "kanan",
+    "bawah",
+    ""
+   ]
   },
   {
    "tipe": "kata",
@@ -101,7 +107,13 @@
    "kunci_kata": "jawabannya",
    "id": 5,
    "durasi": 3.0,
-   "ucapan": "Soal dua. Titiknya satu, tiga, lalu lima. Berikutnya? Jawabannya: B, tujuh titik, karena selalu bertambah dua."
+   "ucapan": "Soal dua. Titiknya satu, tiga, lalu lima. Berikutnya? Jawabannya: B, tujuh titik, karena selalu bertambah dua.",
+   "kata_deret": [
+    "satu",
+    "tiga",
+    "lima",
+    ""
+   ]
   },
   {
    "tipe": "stamp",
@@ -138,7 +150,15 @@
    "kunci_kata": "komentar",
    "ucapan": "[curious] Giliran kamu. Bentuknya berganti, warnanya juga. Gambar berikutnya A, B, C, atau D? [excited] Tulis jawabanmu di kolom komentar!",
    "id": 7,
-   "durasi": 3.0
+   "durasi": 3.0,
+   "kata_deret": [
+    "bentuknya",
+    "",
+    "",
+    "warnanya",
+    "",
+    ""
+   ]
   },
   {
    "tipe": "cta",
