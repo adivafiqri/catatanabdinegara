@@ -1,0 +1,151 @@
+{
+ "judul": "Ep 47 — Tes kesamaptaan: latihan dari sekarang",
+ "sampul": {
+  "ep": "EP 47",
+  "atas": [
+   "tes kesamaptaan"
+  ],
+  "hl": "mulai latihan",
+  "bawah": [
+   "lari, push up,",
+   "sit up, pull up"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "tes kesamaptaan:"
+   ],
+   "hl": "mulai sekarang!",
+   "maskot": "tegas",
+   "narasi": "Tes kesamaptaan nggak bisa disiapkan semalam. Mulai dari sekarang!",
+   "ucapan": "[serious] Tes kesamaptaan nggak bisa disiapkan semalam. [excited] Mulai dari sekarang!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "kesiapan",
+    "fisik"
+   ],
+   "maskot": "senyum",
+   "narasi": "Kesamaptaan artinya kesiapan fisik. Tidak semua sekolah kedinasan memakainya, jadi cek dulu sekolah tujuanmu.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Kesamaptaan artinya kesiapan fisik. Tidak semua sekolah kedinasan memakainya, jadi cek dulu sekolah tujuanmu."
+  },
+  {
+   "tipe": "chips",
+   "judul": "yang biasa dites",
+   "item": [
+    [
+     "samapta A",
+     "lari 12 menit"
+    ],
+    [
+     "samapta B",
+     "pull up / chinning"
+    ],
+    [
+     "samapta B",
+     "sit up & push up"
+    ],
+    [
+     "samapta B",
+     "shuttle run"
+    ]
+   ],
+   "maskot": "tegas",
+   "narasi": "Biasanya ada samapta A, lari dua belas menit. Lalu samapta B: pull up, atau chinning untuk wanita, sit up, push up, dan shuttle run.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Biasanya ada samapta A, lari dua belas menit. Lalu samapta B: pull up, atau chinning untuk wanita, sit up, push up, dan shuttle run."
+  },
+  {
+   "tipe": "steps",
+   "judul": "latihan bertahap",
+   "item": [
+    "lari rutin, 3 kali seminggu",
+    "naikkan sedikit tiap minggu",
+    "latih gantung untuk pull up",
+    "istirahat juga latihan"
+   ],
+   "maskot": "senyum",
+   "narasi": "Latihan bertahap: lari rutin tiga kali seminggu, naikkan sedikit tiap minggu, latih gantung di palang untuk pull up, dan ingat, istirahat juga bagian dari latihan.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Latihan bertahap: lari rutin tiga kali seminggu, naikkan sedikit tiap minggu, latih gantung di palang untuk pull up, dan ingat, istirahat juga bagian dari latihan."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "KELIRU",
+    "item": [
+     "latihan keras",
+     "seminggu sebelum tes"
+    ]
+   },
+   "kanan": {
+    "judul": "BENAR",
+    "item": [
+     "mulai pelan",
+     "konsisten berbulan-bulan"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Yang keliru: latihan keras seminggu sebelum tes. Yang benar: mulai pelan, tapi konsisten berbulan-bulan.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Yang keliru: latihan keras seminggu sebelum tes. Yang benar: mulai pelan, tapi konsisten berbulan-bulan."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "standar nilai beda"
+   ],
+   "hl": "tiap sekolah",
+   "maskot": "tegas",
+   "narasi": "Standar nilainya beda tiap sekolah. Kalau punya kondisi kesehatan, konsultasi dulu ke dokter.",
+   "ucapan": "[serious] Standar nilainya beda tiap sekolah. Kalau punya kondisi kesehatan, konsultasi dulu ke dokter.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Tes mana yang paling berat buat kamu?",
+   "opsi": [
+    "lari",
+    "pull up",
+    "push up & sit up",
+    "shuttle run"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Tes mana yang paling berat buat kamu? Lari, pull up, push up dan sit up, atau shuttle run? Tulis di kolom komentar!",
+   "ucapan": "[curious] Tes mana yang paling berat buat kamu? Lari, pull up, push up dan sit up, atau shuttle run? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: bela negara",
+   "label": "episode 48",
+   "baris": [
+    "latihan TWK",
+    "bela negara"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TWK bela negara. Follow ya!",
+   "ucapan": "Next, latihan TWK bela negara. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

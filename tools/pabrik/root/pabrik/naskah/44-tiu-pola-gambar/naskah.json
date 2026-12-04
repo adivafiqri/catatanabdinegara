@@ -1,0 +1,159 @@
+{
+ "judul": "Ep 44 — Latihan TIU: pola gambar",
+ "sampul": {
+  "ep": "EP 44",
+  "atas": [
+   "latihan TIU"
+  ],
+  "hl": "pola gambar",
+  "bawah": [
+   "3 soal +",
+   "cara baca pola"
+  ],
+  "stiker": "LATIHAN!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "LATIHAN!",
+   "teks": [
+    "soal TIU"
+   ],
+   "hl": "pola gambar",
+   "maskot": "mikir",
+   "narasi": "Soal pola gambar sering bikin bingung. Ini cara bacanya!",
+   "ucapan": "[curious] Soal pola gambar sering bikin bingung. [excited] Ini cara bacanya!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "checks",
+   "label": "cek 4 hal ini",
+   "item": [
+    "putaran",
+    "jumlah",
+    "warna",
+    "urutan bentuk"
+   ],
+   "maskot": "tegas",
+   "narasi": "Cek empat hal ini: putarannya, jumlahnya, warnanya, dan urutan bentuknya.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Cek empat hal ini: putarannya, jumlahnya, warnanya, dan urutan bentuknya."
+  },
+  {
+   "tipe": "pola",
+   "label": "SOAL 1",
+   "soal": "Gambar berikutnya?",
+   "deret": [
+    "panah:0",
+    "panah:90",
+    "panah:180",
+    "?"
+   ],
+   "opsi": [
+    "panah:0",
+    "panah:270",
+    "panah:180",
+    "panah:90"
+   ],
+   "maskot": "mikir",
+   "narasi": "Soal satu. Panah menghadap atas, kanan, lalu bawah. Berikutnya? Jawabannya: B, menghadap kiri.",
+   "jawab": 1,
+   "kunci_kata": "jawabannya",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Soal satu. Panah menghadap atas, kanan, lalu bawah. Berikutnya? Jawabannya: B, menghadap kiri."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "searah",
+    "jarum",
+    "jam"
+   ],
+   "maskot": "senyum",
+   "narasi": "Polanya berputar searah jarum jam, sembilan puluh derajat tiap langkah.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Polanya berputar searah jarum jam, sembilan puluh derajat tiap langkah."
+  },
+  {
+   "tipe": "pola",
+   "label": "SOAL 2",
+   "soal": "Gambar berikutnya?",
+   "deret": [
+    "titik:1",
+    "titik:3",
+    "titik:5",
+    "?"
+   ],
+   "opsi": [
+    "titik:6",
+    "titik:7",
+    "titik:8",
+    "titik:9"
+   ],
+   "maskot": "mikir",
+   "narasi": "Soal dua. Titiknya satu, tiga, lalu lima. Berikutnya? Jawabannya: B, tujuh titik, karena selalu bertambah dua.",
+   "jawab": 1,
+   "kunci_kata": "jawabannya",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Soal dua. Titiknya satu, tiga, lalu lima. Berikutnya? Jawabannya: B, tujuh titik, karena selalu bertambah dua."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "kalau buntu,"
+   ],
+   "hl": "jangan panik!",
+   "maskot": "tegas",
+   "narasi": "Kalau buntu, jangan panik. Cek satu per satu dari daftar tadi.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Kalau buntu, jangan panik. Cek satu per satu dari daftar tadi."
+  },
+  {
+   "tipe": "pola",
+   "label": "GILIRAN KAMU",
+   "soal": "Gambar berikutnya?",
+   "deret": [
+    "lingkaran:putih",
+    "kotak:hitam",
+    "segitiga:putih",
+    "lingkaran:hitam",
+    "kotak:putih",
+    "?"
+   ],
+   "opsi": [
+    "segitiga:putih",
+    "segitiga:hitam",
+    "lingkaran:hitam",
+    "kotak:hitam"
+   ],
+   "maskot": "mikir",
+   "narasi": "Giliran kamu. Bentuknya berganti, warnanya juga. Gambar berikutnya A, B, C, atau D? Tulis jawabanmu di kolom komentar!",
+   "kunci_kata": "komentar",
+   "ucapan": "[curious] Giliran kamu. Bentuknya berganti, warnanya juga. Gambar berikutnya A, B, C, atau D? [excited] Tulis jawabanmu di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: peran orang tua",
+   "label": "episode 45",
+   "baris": [
+    "anak mau daftar",
+    "peran ortu"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, peran orang tua saat anak mau daftar kedinasan. Follow ya!",
+   "ucapan": "Next, peran orang tua saat anak mau daftar kedinasan. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

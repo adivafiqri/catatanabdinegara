@@ -1,0 +1,142 @@
+{
+ "judul": "Ep 49 — Pelajaran yang nggak ada di kampus biasa",
+ "sampul": {
+  "ep": "EP 49",
+  "atas": [
+   "pelajaran taruna"
+  ],
+  "hl": "di luar kelas",
+  "bawah": [
+   "yang nggak ada",
+   "di kampus biasa"
+  ],
+  "stiker": "TARUNA",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "TARUNA",
+   "teks": [
+    "pelajaran yang nggak ada"
+   ],
+   "hl": "di kampus biasa",
+   "maskot": "senyum",
+   "narasi": "Di sekolah kedinasan, ada pelajaran yang nggak ada di kampus biasa.",
+   "ucapan": "[curious] Di sekolah kedinasan, ada pelajaran yang nggak ada di kampus biasa.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "checks",
+   "label": "belajar di luar kelas",
+   "item": [
+    "disiplin waktu",
+    "kepemimpinan",
+    "kerja tim",
+    "tanggung jawab",
+    "bicara di depan umum"
+   ],
+   "maskot": "tegas",
+   "narasi": "Di luar kelas, kamu belajar disiplin waktu, kepemimpinan, kerja tim, tanggung jawab, dan bicara di depan umum.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Di luar kelas, kamu belajar disiplin waktu, kepemimpinan, kerja tim, tanggung jawab, dan bicara di depan umum."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "memimpin"
+   ],
+   "maskot": "senyum",
+   "narasi": "Misalnya kepemimpinan. Taruna bisa bergiliran memimpin regu atau barisan, dan belajar mengambil keputusan.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Misalnya kepemimpinan. Taruna bisa bergiliran memimpin regu atau barisan, dan belajar mengambil keputusan."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Kalau satu orang salah?"
+    ],
+    [
+     "kanan",
+     "Sering satu regu ikut tanggung jawab."
+    ]
+   ],
+   "wajah": "kaget",
+   "maskot": "kaget",
+   "narasi": "Kalau satu orang salah? Sering satu regu ikut tanggung jawab. Dari situ kerja tim terbentuk.",
+   "ucapan": "[curious] Kalau satu orang salah? Sering satu regu ikut tanggung jawab. Dari situ kerja tim terbentuk.",
+   "id": 4,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "DI KELAS",
+    "item": [
+     "teori & ujian"
+    ]
+   },
+   "kanan": {
+    "judul": "DI ASRAMA",
+    "item": [
+     "kebiasaan",
+     "karakter"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Di kelas kamu dapat teori dan ujian. Di asrama kamu membentuk kebiasaan dan karakter.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Di kelas kamu dapat teori dan ujian. Di asrama kamu membentuk kebiasaan dan karakter."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "bekal kerja"
+   ],
+   "hl": "seumur hidup",
+   "maskot": "hormat",
+   "narasi": "Kebiasaan ini jadi bekal kerja seumur hidup. Cara pembinaannya beda di tiap sekolah.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Kebiasaan ini jadi bekal kerja seumur hidup. Cara pembinaannya beda di tiap sekolah."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Pelajaran mana yang paling kamu butuhkan?",
+   "opsi": [
+    "disiplin waktu",
+    "kepemimpinan",
+    "kerja tim",
+    "percaya diri bicara"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Pelajaran mana yang paling kamu butuhkan? Disiplin waktu, kepemimpinan, kerja tim, atau percaya diri bicara? Tulis di kolom komentar!",
+   "ucapan": "[curious] Pelajaran mana yang paling kamu butuhkan? Disiplin waktu, kepemimpinan, kerja tim, atau percaya diri bicara? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: mini tryout",
+   "label": "episode 50",
+   "baris": [
+    "mini tryout #1",
+    "10 soal"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, mini tryout sepuluh soal. Follow ya!",
+   "ucapan": "Next, mini tryout sepuluh soal. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

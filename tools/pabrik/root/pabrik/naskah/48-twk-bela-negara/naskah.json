@@ -1,0 +1,141 @@
+{
+ "judul": "Ep 48 — Latihan TWK: bela negara",
+ "sampul": {
+  "ep": "EP 48",
+  "atas": [
+   "latihan TWK"
+  ],
+  "hl": "bela negara",
+  "bawah": [
+   "3 soal +",
+   "pembahasan"
+  ],
+  "stiker": "LATIHAN!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "LATIHAN!",
+   "teks": [
+    "soal TWK"
+   ],
+   "hl": "bela negara",
+   "maskot": "mikir",
+   "narasi": "Soal TWK bela negara. Bisa jawab semuanya?",
+   "ucapan": "[curious] Soal TWK bela negara. Bisa jawab semuanya?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "checks",
+   "label": "5 nilai dasar bela negara",
+   "item": [
+    "cinta tanah air",
+    "sadar berbangsa & bernegara",
+    "setia pada Pancasila",
+    "rela berkorban",
+    "kemampuan awal bela negara"
+   ],
+   "maskot": "tegas",
+   "narasi": "Ada lima nilai dasar bela negara: cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Ada lima nilai dasar bela negara: cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara."
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TWK",
+   "soal": "Berikut nilai dasar bela negara, KECUALI...",
+   "opsi": [
+    "cinta tanah air",
+    "rela berkorban",
+    "setia pada Pancasila",
+    "utamakan golongan"
+   ],
+   "jawab": 3,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal satu. Berikut nilai dasar bela negara, kecuali? Cinta tanah air, rela berkorban, setia pada Pancasila, atau utamakan golongan? Jawabannya: D, utamakan golongan.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Soal satu. Berikut nilai dasar bela negara, kecuali? Cinta tanah air, rela berkorban, setia pada Pancasila, atau utamakan golongan? Jawabannya: D, utamakan golongan."
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TWK",
+   "soal": "Contoh bela negara seorang pelajar...",
+   "opsi": [
+    "ikut tawuran",
+    "bolos sekolah",
+    "belajar dan berprestasi",
+    "sebar berita viral"
+   ],
+   "jawab": 2,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal dua. Contoh bela negara seorang pelajar? Ikut tawuran, bolos sekolah, belajar dan berprestasi, atau sebar berita viral? Jawabannya: C, belajar dan berprestasi.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Soal dua. Contoh bela negara seorang pelajar? Ikut tawuran, bolos sekolah, belajar dan berprestasi, atau sebar berita viral? Jawabannya: C, belajar dan berprestasi."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "tidak",
+    "harus",
+    "angkat",
+    "senjata"
+   ],
+   "maskot": "senyum",
+   "narasi": "Ingat, bela negara tidak harus angkat senjata. Bisa lewat profesi dan perilaku sehari-hari.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Ingat, bela negara tidak harus angkat senjata. Bisa lewat profesi dan perilaku sehari-hari."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "Pasal 27 ayat 3"
+   ],
+   "hl": "hak & kewajiban",
+   "maskot": "hormat",
+   "narasi": "Dasarnya Pasal dua puluh tujuh ayat tiga: bela negara itu hak dan kewajiban setiap warga negara.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Dasarnya Pasal dua puluh tujuh ayat tiga: bela negara itu hak dan kewajiban setiap warga negara."
+  },
+  {
+   "tipe": "kuis",
+   "label": "GILIRAN KAMU",
+   "soal": "Contoh bela negara di era digital...",
+   "opsi": [
+    "sebar berita belum jelas",
+    "cek fakta sebelum membagikan",
+    "ikut perang komentar",
+    "abaikan saja"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Giliran kamu. Contoh bela negara di era digital? Sebar berita belum jelas, cek fakta sebelum membagikan, ikut perang komentar, atau abaikan saja? Tulis jawabanmu di kolom komentar!",
+   "ucapan": "[curious] Giliran kamu. Contoh bela negara di era digital? Sebar berita belum jelas, cek fakta sebelum membagikan, ikut perang komentar, atau abaikan saja? [excited] Tulis jawabanmu di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: pelajaran taruna",
+   "label": "episode 49",
+   "baris": [
+    "pelajaran taruna",
+    "di luar kelas"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, pelajaran yang nggak ada di kampus biasa. Follow ya!",
+   "ucapan": "Next, pelajaran yang nggak ada di kampus biasa. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "judul": "Ep 45 — Anak mau daftar kedinasan: peran ortu",
+ "sampul": {
+  "ep": "EP 45",
+  "atas": [
+   "anak mau daftar"
+  ],
+  "hl": "peran ortu",
+  "bawah": [
+   "belajar, fisik,",
+   "dokumen, mental"
+  ],
+  "stiker": "UNTUK ORTU",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "UNTUK ORTU",
+   "teks": [
+    "anak mau daftar?"
+   ],
+   "hl": "peran orang tua",
+   "maskot": "senyum",
+   "narasi": "Anak mau daftar kedinasan? Ini peran orang tua yang paling terasa.",
+   "ucapan": "[curious] Anak mau daftar kedinasan? Ini peran orang tua yang paling terasa.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "steps",
+   "judul": "4 dukungan utama",
+   "item": [
+    "temani jadwal belajar",
+    "jaga makan & fisik",
+    "siapkan dokumen",
+    "kuatkan mental"
+   ],
+   "maskot": "tegas",
+   "narasi": "Empat dukungan utama: temani jadwal belajarnya, jaga makan dan fisiknya, siapkan dokumen, dan kuatkan mentalnya.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Empat dukungan utama: temani jadwal belajarnya, jaga makan dan fisiknya, siapkan dokumen, dan kuatkan mentalnya."
+  },
+  {
+   "tipe": "checks",
+   "label": "dokumen yang biasa diminta",
+   "item": [
+    "KTP atau NIK",
+    "kartu keluarga",
+    "ijazah atau rapor",
+    "pas foto"
+   ],
+   "maskot": "mikir",
+   "narasi": "Dokumen yang biasa diminta: KTP atau NIK, kartu keluarga, ijazah atau rapor, dan pas foto. Cek ulang syarat tiap sekolah.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Dokumen yang biasa diminta: KTP atau NIK, kartu keluarga, ijazah atau rapor, dan pas foto. Cek ulang syarat tiap sekolah."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Kalau anak gagal tahun ini?"
+    ],
+    [
+     "kanan",
+     "Peluk dulu, evaluasi, lalu siapkan tahun depan."
+    ]
+   ],
+   "wajah": "mikir",
+   "maskot": "mikir",
+   "narasi": "Kalau anak gagal tahun ini? Peluk dulu, evaluasi, lalu siapkan tahun depan.",
+   "ucapan": "[curious] Kalau anak gagal tahun ini? [warm] Peluk dulu, evaluasi, lalu siapkan tahun depan.",
+   "id": 4,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "KURANG MEMBANTU",
+    "item": [
+     "membandingkan",
+     "menekan terus"
+    ]
+   },
+   "kanan": {
+    "judul": "MEMBANTU",
+    "item": [
+     "mendengarkan",
+     "merayakan progres"
+    ]
+   },
+   "maskot": "senyum",
+   "narasi": "Yang kurang membantu: membandingkan dan menekan terus. Yang membantu: mendengarkan dan merayakan progres kecil.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Yang kurang membantu: membandingkan dan menekan terus. Yang membantu: mendengarkan dan merayakan progres kecil."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "waspada janji"
+   ],
+   "hl": "lulus bayar!",
+   "maskot": "tegas",
+   "narasi": "Satu lagi: waspada janji lulus bayar. Pendaftaran resmi lewat SSCASN, tanpa jalur titipan.",
+   "ucapan": "[serious] Satu lagi: waspada janji lulus bayar. Pendaftaran resmi lewat SSCASN, tanpa jalur titipan.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Orang tuamu dukung kamu daftar kedinasan?",
+   "opsi": [
+    "dukung penuh",
+    "dukung, tapi khawatir",
+    "belum tahu",
+    "belum setuju"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Orang tuamu dukung kamu daftar kedinasan? Dukung penuh, dukung tapi khawatir, belum tahu, atau belum setuju? Tulis di kolom komentar!",
+   "ucapan": "[curious] Orang tuamu dukung kamu daftar kedinasan? Dukung penuh, dukung tapi khawatir, belum tahu, atau belum setuju? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: strategi waktu SKD",
+   "label": "episode 46",
+   "baris": [
+    "100 menit",
+    "110 soal"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, strategi seratus menit untuk seratus sepuluh soal. Follow ya!",
+   "ucapan": "Next, strategi seratus menit untuk seratus sepuluh soal. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}
