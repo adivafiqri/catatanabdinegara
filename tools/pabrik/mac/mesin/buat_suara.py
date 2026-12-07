@@ -19,6 +19,12 @@ ELEVEN_KEY_FILE = os.environ.get("ELEVEN_KEY_FILE") or os.path.join(FOLDER, "ele
 ELEVEN_VOICE_ID = "QC3gSHMyKh8m20lGyUNZ"              # tempel Voice ID dari ElevenLabs di sini
 ELEVEN_MODEL = "eleven_v3"
 ELEVEN_SETTINGS = {"stability": 0.5, "similarity_boost": 0.8}
+# ===== GEMINI TTS (dipakai bila file gemini-api-key.txt ada; gratis di free tier) =====
+GEMINI_KEY_FILE = os.environ.get("GEMINI_KEY_FILE") or os.path.join(os.path.dirname(os.path.dirname(FOLDER.rstrip("/"))), "gemini-api-key.txt")
+GEMINI_MODELS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]   # dicoba berurutan
+GEMINI_VOICE = os.environ.get("GEMINI_VOICE") or "Puck"   # suara pria ceria; alternatif: Charon, Fenrir, Orus, Sadaltager
+GEMINI_GAYA = ("Bacakan teks berikut dalam bahasa Indonesia sebagai narator video Reels edukasi: "
+               "energik, ramah, jelas, tempo cepat tapi tidak terburu-buru. Bacakan persis teksnya saja:")
 # ===== EDGE-TTS (cadangan gratis) =====
 SUARA = "id-ID-ArdiNeural"      # ganti ke "id-ID-GadisNeural" untuk suara wanita
 KECEPATAN = "+25%"              # tempo Reels; coba "+20%" atau "+30%"
@@ -75,6 +81,44 @@ def tts_eleven(teks, path, key):
         sys.exit(f"ElevenLabs menolak permintaan ({e.code}): {e.read().decode(errors='ignore')[:300]}")
 
 
+def gemini_key():
+    try:
+        k = open(GEMINI_KEY_FILE, encoding="utf-8").read().strip()
+        return k if len(k) > 20 else None
+    except OSError:
+        return None
+
+
+def tts_gemini(teks, key, out_mp3):
+    """Satu narasi utuh lewat Gemini TTS (generateContent, keluaran PCM 24 kHz mono 16-bit) -> mp3."""
+    import base64, urllib.request, urllib.error
+    teks = re.sub(r"\[[^\]]*\]\s*", "", teks)            # buang tag emosi gaya ElevenLabs, mis. [excited]
+    body = {"contents": [{"parts": [{"text": f"{GEMINI_GAYA}\n\n{teks}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
+    terakhir = ""
+    for model in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                     headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                data = json.loads(r.read())
+            part = data["candidates"][0]["content"]["parts"][0]["inlineData"]
+            pcm = os.path.join(os.path.dirname(out_mp3), "_gemini.pcm")
+            open(pcm, "wb").write(base64.b64decode(part["data"]))
+            rate = re.search(r"rate=(\d+)", part.get("mimeType", "")) 
+            run(["-f", "s16le", "-ar", rate.group(1) if rate else "24000", "-ac", "1", "-i", pcm,
+                 "-codec:a", "libmp3lame", "-b:a", "128k", out_mp3])
+            os.remove(pcm)
+            print(f"Mesin suara: Gemini ({model}, suara {GEMINI_VOICE})")
+            return model
+        except (urllib.error.HTTPError, KeyError, IndexError) as e:
+            terakhir = e.read().decode(errors="ignore")[:300] if hasattr(e, "read") else repr(e)
+            print(f"{model} gagal: {terakhir}", flush=True)
+    sys.exit(f"Gemini TTS gagal di semua model: {terakhir}")
+
+
 async def tts(teks, path, rate=None, pitch="+0Hz", volume="+0%"):
     import edge_tts
     await edge_tts.Communicate(teks, SUARA, rate=rate or KECEPATAN, pitch=pitch, volume=volume).save(path)
@@ -94,6 +138,15 @@ def main():
     potongan = []
     if "--narasi-utuh" in sys.argv:
         import base64, urllib.request, urllib.error
+        gk = gemini_key()
+        if gk:   # Gemini didahulukan bila key-nya ada
+            out = os.path.join(FOLDER, "suara-elevenlabs"); os.makedirs(out, exist_ok=True)   # nama folder dipertahankan agar pabrik tidak berubah
+            teks = " ".join(a.get("ucapan", a["narasi"]) for a in naskah["adegan"])
+            model = tts_gemini(teks, gk, os.path.join(out, "narasi-utuh.mp3"))
+            json.dump({"teks": teks, "alignment": None, "mesin": f"gemini:{model}:{GEMINI_VOICE}"},
+                      open(os.path.join(out, "narasi-utuh-waktu.json"), "w"), ensure_ascii=False)
+            print(f"\nSelesai. Narasi tersimpan di: {out}")
+            return
         if not (KEY and ELEVEN_VOICE_ID):
             sys.exit("API key / Voice ID ElevenLabs belum diisi.")
         out = os.path.join(FOLDER, "suara-elevenlabs"); os.makedirs(out, exist_ok=True)

@@ -14,3 +14,13 @@ Cara kerja: setiap folder `antrian/<key>/` yang berisi `naskah.json` tetapi belu
 - `stability` 0.5, `similarity_boost` 0.8
 
 Hasilnya `narasi-utuh.mp3` dan `narasi-utuh-waktu.json` (alignment per karakter). Folder yang sudah diproses diberi tanda `.sudah-diproses` dan tidak diproses ulang. Untuk menyuarakan ulang, pakai nama folder baru, misalnya `<key>-v2`. Log ada di `mesin/log.txt`.
+
+## Mesin suara: Gemini (gratis) atau ElevenLabs
+
+- **Gemini TTS didahulukan** bila file `~/Movies/pabrik-konten/gemini-api-key.txt` ada. Pemilik membuat key-nya sendiri di https://aistudio.google.com/apikey.
+  - Model dicoba berurutan: `gemini-3.1-flash-tts-preview`, lalu `gemini-2.5-flash-preview-tts` (keduanya gratis di free tier).
+  - Suara bawaan: `Puck`. Bisa diganti lewat variabel lingkungan `GEMINI_VOICE`, misalnya `Charon`, `Fenrir`, `Orus`, atau `Sadaltager`.
+  - Tag emosi `[..]` di `ucapan` dibuang. Gaya baca diatur oleh prompt `GEMINI_GAYA`.
+  - Keluaran PCM 24 kHz diubah menjadi `narasi-utuh.mp3`, sedangkan `narasi-utuh-waktu.json` diisi `alignment: null`. Pabrik tetap sinkron karena menyelaraskan teks dari jeda bicara di mp3, bukan dari data waktu.
+- **Bila file key Gemini tidak ada**, worker memakai ElevenLabs seperti sebelumnya.
+- Jangan pernah membaca, menampilkan, atau meminta isi file key mana pun.
