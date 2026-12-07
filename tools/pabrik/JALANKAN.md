@@ -136,8 +136,11 @@ Untuk setiap episode berstatus `Naskah OK`, urut dari nomor Ep terkecil:
   - `jadwal {label, item:[[waktu, teks]]}`
   - `skala {opsi:[[teks, skor]]}`
   - `pohon {akar, anak}`
-  - `kuis {label, soal, opsi:[4], kunci_kata: "komentar"}`
+  - `kuis {label, soal, opsi:[4], kunci_kata: "komentar"}`. Tambahkan `"tanpa_stiker": true` untuk soal beruntun, misalnya mini tryout, agar stiker "JAWAB DI KOMENTAR" tidak muncul di tiap soal.
+  - `pola {label, soal, deret:[..], opsi:[4], jawab|kunci_kata, kata_deret:[..]}` untuk soal TIU gambar. Bentuk yang tersedia: `panah:<derajat 0/90/180/270>`, `titik:<n>`, `lingkaran|kotak|segitiga:putih|hitam`, dan `?`. `kata_deret` adalah kata yang diucapkan saat tiap gambar muncul.
   - `cta {judul: "next: ...", label: "episode N", baris:[2], stiker: "FOLLOW!", maskot: "hormat"}`
 - Kata yang disorot (`hl`) harus muncul persis dalam narasi. Untuk adegan `kata`, tulis tanpa tanda baca.
 - Judul kartu VS yang tidak diucapkan akan otomatis muncul bersama butir pertamanya.
+- Batas panjang teks sorot: `hl` di stempel dan hook sebaiknya maksimal ±15 karakter (18 karakter sudah terpotong). Kata panjang di kartu VS (misalnya "membandingkan") bisa terpotong, jadi pakai kata yang lebih pendek.
+- Suara: lihat `tools/pabrik/mac/README.md`.
 - Angka di layar boleh berupa digit; di narasi, tulis dengan huruf bila perlu diucapkan jelas.
