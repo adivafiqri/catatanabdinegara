@@ -1,0 +1,147 @@
+{
+ "judul": "Ep 66 — Kenapa domisili bisa berpengaruh?",
+ "sampul": {
+  "ep": "EP 66",
+  "atas": [
+   "daftar IPDN?"
+  ],
+  "hl": "cek domisili",
+  "bawah": [
+   "kuota dibagi",
+   "per provinsi"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "daftar IPDN?"
+   ],
+   "hl": "cek domisilimu",
+   "maskot": "mikir",
+   "narasi": "Mau daftar IPDN? Cek domisilimu dulu.",
+   "ucapan": "[curious] Mau daftar IPDN? Cek domisilimu dulu.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "per",
+    "provinsi"
+   ],
+   "maskot": "tegas",
+   "narasi": "Kuota IPDN dibagi per provinsi. Jadi kamu bersaing dengan pendaftar dari provinsi yang sama.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Kuota IPDN dibagi per provinsi. Jadi kamu bersaing dengan pendaftar dari provinsi yang sama."
+  },
+  {
+   "tipe": "big",
+   "label": "minimal domisili",
+   "angka": "1",
+   "sub": "tahun, dibuktikan KK & KTP/KIA",
+   "maskot": "kaget",
+   "narasi": "Syaratnya, berdomisili minimal satu tahun di kabupaten atau kota pada provinsi tempat mendaftar, dibuktikan dengan KK dan KTP atau KIA.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Syaratnya, berdomisili minimal satu tahun di kabupaten atau kota pada provinsi tempat mendaftar, dibuktikan dengan KK dan KTP atau KIA."
+  },
+  {
+   "tipe": "checks",
+   "label": "pengecualian",
+   "item": [
+    "sekolah SMA/MA di provinsi itu",
+    "orang tua kandung dari sana",
+    "orang tua tugas negara di sana"
+   ],
+   "maskot": "mikir",
+   "narasi": "Ada pengecualian: kalau kamu sekolah SMA atau MA di provinsi itu, orang tua kandung berasal dari sana, atau orang tua bertugas negara di sana.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Ada pengecualian: kalau kamu sekolah SMA atau MA di provinsi itu, orang tua kandung berasal dari sana, atau orang tua bertugas negara di sana."
+  },
+  {
+   "tipe": "chips",
+   "judul": "contoh kuota IPDN 2024",
+   "item": [
+    [
+     "Jawa Timur",
+     "41 kursi"
+    ],
+    [
+     "Jawa Tengah",
+     "38 kursi"
+    ],
+    [
+     "Jawa Barat",
+     "30 kursi"
+    ]
+   ],
+   "maskot": "tegas",
+   "narasi": "Contoh tahun dua ribu dua puluh empat: Jawa Timur empat puluh satu kursi, Jawa Tengah tiga puluh delapan, Jawa Barat tiga puluh.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Contoh tahun dua ribu dua puluh empat: Jawa Timur empat puluh satu kursi, Jawa Tengah tiga puluh delapan, Jawa Barat tiga puluh."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "jangan pindah KK"
+   ],
+   "hl": "dadakan!",
+   "maskot": "tegas",
+   "narasi": "Jangan pindah KK dadakan demi kuota. Domisili dihitung minimal satu tahun.",
+   "ucapan": "[serious] Jangan pindah KK dadakan demi kuota. Domisili dihitung minimal satu tahun.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "aturan",
+    "berbeda"
+   ],
+   "maskot": "senyum",
+   "narasi": "Sekolah lain bisa punya aturan berbeda, jadi cek pengumuman resminya.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Sekolah lain bisa punya aturan berbeda, jadi cek pengumuman resminya."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu daftar dari pulau mana?",
+   "opsi": [
+    "Jawa",
+    "Sumatra",
+    "Kalimantan / Sulawesi",
+    "Bali sampai Papua"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu daftar dari mana? Jawa, Sumatra, Kalimantan atau Sulawesi, atau Bali sampai Papua? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu daftar dari mana? Jawa, Sumatra, Kalimantan atau Sulawesi, atau Bali sampai Papua? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: integritas",
+   "label": "episode 67",
+   "baris": [
+    "latihan TWK",
+    "integritas"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TWK integritas. Follow ya!",
+   "ucapan": "Next, latihan TWK integritas. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

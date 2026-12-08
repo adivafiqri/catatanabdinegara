@@ -1,0 +1,159 @@
+{
+ "judul": "Ep 55 — Belajar SKD pakai AI",
+ "sampul": {
+  "ep": "EP 55",
+  "atas": [
+   "belajar SKD"
+  ],
+  "hl": "pakai AI",
+  "bawah": [
+   "contoh prompt",
+   "latihan soal"
+  ],
+  "stiker": "TIPS AI",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "TIPS AI",
+   "teks": [
+    "belajar SKD"
+   ],
+   "hl": "pakai AI?",
+   "maskot": "senyum",
+   "narasi": "Belajar SKD pakai AI? Bisa, asal caranya benar.",
+   "ucapan": "[curious] Belajar SKD pakai AI? [excited] Bisa, asal caranya benar.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Buatkan 5 soal TIU deret angka + pembahasan"
+    ],
+    [
+     "kanan",
+     "Siap! Soal 1: 3, 6, 12, 24, ..."
+    ]
+   ],
+   "wajah": "senyum",
+   "maskot": "senyum",
+   "narasi": "Contoh perintahnya: buatkan lima soal TIU deret angka, lengkap dengan pembahasan. AI langsung membuatkan soalnya.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Contoh perintahnya: buatkan lima soal TIU deret angka, lengkap dengan pembahasan. AI langsung membuatkan soalnya."
+  },
+  {
+   "tipe": "steps",
+   "judul": "prompt yang bagus",
+   "item": [
+    "sebut jenis soal",
+    "minta tingkat kesulitan",
+    "minta pembahasan",
+    "minta soal baru tiap hari"
+   ],
+   "maskot": "senyum",
+   "narasi": "Prompt yang bagus: sebut jenis soalnya, minta tingkat kesulitan, minta pembahasan, dan minta soal baru tiap hari.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Prompt yang bagus: sebut jenis soalnya, minta tingkat kesulitan, minta pembahasan, dan minta soal baru tiap hari."
+  },
+  {
+   "tipe": "checks",
+   "label": "AI bisa bantu",
+   "item": [
+    "bikin latihan soal",
+    "jelaskan materi sulit",
+    "susun jadwal belajar",
+    "cek alasan jawabanmu"
+   ],
+   "maskot": "senyum",
+   "narasi": "AI bisa bantu bikin latihan soal, menjelaskan materi sulit, menyusun jadwal belajar, dan mengecek alasan jawabanmu.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "AI bisa bantu bikin latihan soal, menjelaskan materi sulit, menyusun jadwal belajar, dan mengecek alasan jawabanmu."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "PAKAI AI UNTUK",
+    "item": [
+     "latihan",
+     "penjelasan"
+    ]
+   },
+   "kanan": {
+    "judul": "TETAP CEK",
+    "item": [
+     "pasal & angka",
+     "aturan terbaru"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Pakai AI untuk latihan dan penjelasan. Tapi pasal, angka, dan aturan terbaru tetap harus dicek.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Pakai AI untuk latihan dan penjelasan. Tapi pasal, angka, dan aturan terbaru tetap harus dicek."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "selalu cek"
+   ],
+   "hl": "jawaban AI!",
+   "maskot": "tegas",
+   "narasi": "Selalu cek jawaban AI. AI bisa salah, terutama soal hitungan dan pasal.",
+   "ucapan": "[serious] Selalu cek jawaban AI. AI bisa salah, terutama soal hitungan dan pasal.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "di",
+    "balik",
+    "layar"
+   ],
+   "maskot": "senyum",
+   "narasi": "Video ini juga dibuat dengan bantuan AI di balik layar, tapi faktanya tetap kami cek.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Video ini juga dibuat dengan bantuan AI di balik layar, tapi faktanya tetap kami cek."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu sudah pernah belajar pakai AI?",
+   "opsi": [
+    "sering",
+    "kadang-kadang",
+    "belum pernah",
+    "nggak percaya AI"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu sudah pernah belajar pakai AI? Sering, kadang-kadang, belum pernah, atau nggak percaya AI? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu sudah pernah belajar pakai AI? Sering, kadang-kadang, belum pernah, atau nggak percaya AI? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: telat sedikit",
+   "label": "episode 56",
+   "baris": [
+    "telat sedikit,",
+    "hukumannya apa?"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, telat sedikit, hukumannya apa. Follow ya!",
+   "ucapan": "Next, telat sedikit, hukumannya apa. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

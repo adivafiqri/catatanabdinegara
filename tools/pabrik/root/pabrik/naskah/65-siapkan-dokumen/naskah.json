@@ -1,0 +1,141 @@
+{
+ "judul": "Ep 65 — Siapkan dokumen dari sekarang",
+ "sampul": {
+  "ep": "EP 65",
+  "atas": [
+   "dokumen daftar"
+  ],
+  "hl": "dari sekarang",
+  "bawah": [
+   "biar nggak",
+   "kena TMS"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "siapkan dokumen"
+   ],
+   "hl": "dari sekarang!",
+   "maskot": "tegas",
+   "narasi": "Pendaftaran masih nanti? Siapkan dokumen dari sekarang!",
+   "ucapan": "[curious] Pendaftaran masih nanti? [excited] Siapkan dokumen dari sekarang!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "checks",
+   "label": "dokumen umum",
+   "item": [
+    "KTP atau KIA",
+    "kartu keluarga",
+    "ijazah atau SKL",
+    "transkrip atau rapor",
+    "pas foto"
+   ],
+   "maskot": "tegas",
+   "narasi": "Dokumen umum yang biasa diminta: KTP atau KIA, kartu keluarga, ijazah atau surat keterangan lulus, transkrip atau rapor, dan pas foto.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Dokumen umum yang biasa diminta: KTP atau KIA, kartu keluarga, ijazah atau surat keterangan lulus, transkrip atau rapor, dan pas foto."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "NIK",
+    "KK"
+   ],
+   "maskot": "mikir",
+   "narasi": "Akun SSCASN dibuat dengan NIK dan nomor KK yang sudah valid di Dukcapil. Cek datanya dari sekarang.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Akun SSCASN dibuat dengan NIK dan nomor KK yang sudah valid di Dukcapil. Cek datanya dari sekarang."
+  },
+  {
+   "tipe": "chips",
+   "judul": "bisa diminta juga",
+   "item": [
+    [
+     "bebas narkoba",
+     "surat keterangan"
+    ],
+    [
+     "tidak buta warna",
+     "surat keterangan"
+    ],
+    [
+     "pakta integritas",
+     "tergantung sekolah"
+    ]
+   ],
+   "maskot": "tegas",
+   "narasi": "Tergantung sekolah, bisa diminta juga surat bebas narkoba, surat tidak buta warna, dan pakta integritas.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Tergantung sekolah, bisa diminta juga surat bebas narkoba, surat tidak buta warna, dan pakta integritas."
+  },
+  {
+   "tipe": "steps",
+   "judul": "persiapan",
+   "item": [
+    "scan rapi & jelas",
+    "nama sama di semua dokumen",
+    "simpan di satu folder",
+    "ukuran file ikuti pengumuman"
+   ],
+   "maskot": "senyum",
+   "narasi": "Persiapannya: scan rapi dan jelas, pastikan nama sama di semua dokumen, simpan di satu folder, dan ikuti ukuran file dari pengumuman.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Persiapannya: scan rapi dan jelas, pastikan nama sama di semua dokumen, simpan di satu folder, dan ikuti ukuran file dari pengumuman."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "nama beda satu huruf"
+   ],
+   "hl": "bisa TMS!",
+   "maskot": "kaget",
+   "narasi": "Nama beda satu huruf antara ijazah dan KTP bisa bikin TMS, alias tidak memenuhi syarat.",
+   "ucapan": "[serious] Nama beda satu huruf antara ijazah dan KTP bisa bikin TMS, alias tidak memenuhi syarat.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Dokumen mana yang belum kamu siapkan?",
+   "opsi": [
+    "KTP atau KIA",
+    "ijazah atau SKL",
+    "pas foto",
+    "sudah lengkap"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Dokumen mana yang belum kamu siapkan? KTP atau KIA, ijazah atau SKL, pas foto, atau sudah lengkap? Tulis di kolom komentar!",
+   "ucapan": "[curious] Dokumen mana yang belum kamu siapkan? KTP atau KIA, ijazah atau SKL, pas foto, atau sudah lengkap? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: soal domisili",
+   "label": "episode 66",
+   "baris": [
+    "kenapa domisili",
+    "berpengaruh?"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, kenapa domisili bisa berpengaruh. Follow ya!",
+   "ucapan": "Next, kenapa domisili bisa berpengaruh. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

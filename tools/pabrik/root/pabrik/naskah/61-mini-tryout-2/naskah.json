@@ -1,0 +1,228 @@
+{
+ "judul": "Ep 61 — Mini tryout #2 (10 soal)",
+ "sampul": {
+  "ep": "EP 61",
+  "atas": [
+   "mini tryout #2"
+  ],
+  "hl": "10 soal",
+  "bawah": [
+   "jawab di",
+   "komentar!"
+  ],
+  "stiker": "TRYOUT",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "TRYOUT",
+   "teks": [
+    "mini tryout #2:"
+   ],
+   "hl": "10 soal!",
+   "maskot": "tegas",
+   "narasi": "Mini tryout kedua: sepuluh soal. Siapkan kertas, catat jawabanmu!",
+   "ucapan": "[excited] Mini tryout kedua: sepuluh soal. Siapkan kertas, catat jawabanmu!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 1/10",
+   "soal": "Pembukaan UUD 1945 terdiri dari ... alinea",
+   "opsi": [
+    "3",
+    "5",
+    "4",
+    "6"
+   ],
+   "maskot": "mikir",
+   "narasi": "Satu. Pembukaan UUD 1945 terdiri dari berapa alinea? Tiga, lima, empat, atau enam?",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Satu. Pembukaan UUD 1945 terdiri dari berapa alinea? Tiga, lima, empat, atau enam?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 2/10",
+   "soal": "Proklamasi kemerdekaan dibacakan tanggal...",
+   "opsi": [
+    "17 Agustus 1945",
+    "16 Agustus 1945",
+    "18 Agustus 1945",
+    "1 Juni 1945"
+   ],
+   "maskot": "mikir",
+   "narasi": "Dua. Proklamasi kemerdekaan dibacakan tanggal? Tujuh belas Agustus, enam belas Agustus, delapan belas Agustus, atau satu Juni?",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Dua. Proklamasi kemerdekaan dibacakan tanggal? Tujuh belas Agustus, enam belas Agustus, delapan belas Agustus, atau satu Juni?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 3/10",
+   "soal": "Lambang negara Indonesia...",
+   "opsi": [
+    "Garuda Pancasila",
+    "Bendera Merah Putih",
+    "Bhinneka Tunggal Ika",
+    "Indonesia Raya"
+   ],
+   "maskot": "mikir",
+   "narasi": "Tiga. Lambang negara Indonesia? Garuda Pancasila, Bendera Merah Putih, Bhinneka Tunggal Ika, atau Indonesia Raya?",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Tiga. Lambang negara Indonesia? Garuda Pancasila, Bendera Merah Putih, Bhinneka Tunggal Ika, atau Indonesia Raya?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 4/10",
+   "soal": "5, 10, 20, 40, ...",
+   "opsi": [
+    "60",
+    "70",
+    "80",
+    "90"
+   ],
+   "maskot": "mikir",
+   "narasi": "Empat. Lima, sepuluh, dua puluh, empat puluh. Berikutnya? Enam puluh, tujuh puluh, delapan puluh, atau sembilan puluh?",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Empat. Lima, sepuluh, dua puluh, empat puluh. Berikutnya? Enam puluh, tujuh puluh, delapan puluh, atau sembilan puluh?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 5/10",
+   "soal": "Persamaan kata CERMAT...",
+   "opsi": [
+    "teliti",
+    "cepat",
+    "ceroboh",
+    "cerdas"
+   ],
+   "maskot": "mikir",
+   "narasi": "Lima. Persamaan kata cermat? Teliti, cepat, ceroboh, atau cerdas?",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Lima. Persamaan kata cermat? Teliti, cepat, ceroboh, atau cerdas?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 6/10",
+   "soal": "20% dari 150 = ...",
+   "opsi": [
+    "20",
+    "25",
+    "30",
+    "35"
+   ],
+   "maskot": "mikir",
+   "narasi": "Enam. Dua puluh persen dari seratus lima puluh? Dua puluh, dua puluh lima, tiga puluh, atau tiga puluh lima?",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Enam. Dua puluh persen dari seratus lima puluh? Dua puluh, dua puluh lima, tiga puluh, atau tiga puluh lima?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 7/10",
+   "soal": "AIR : HAUS = MAKANAN : ...",
+   "opsi": [
+    "kenyang",
+    "lapar",
+    "minum",
+    "piring"
+   ],
+   "maskot": "mikir",
+   "narasi": "Tujuh. Air berbanding haus, sama dengan makanan berbanding? Kenyang, lapar, minum, atau piring?",
+   "id": 8,
+   "durasi": 3.0,
+   "ucapan": "Tujuh. Air berbanding haus, sama dengan makanan berbanding? Kenyang, lapar, minum, atau piring?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 8/10",
+   "soal": "Lawan kata OPTIMIS...",
+   "opsi": [
+    "yakin",
+    "pesimis",
+    "ragu",
+    "senang"
+   ],
+   "maskot": "mikir",
+   "narasi": "Delapan. Lawan kata optimis? Yakin, pesimis, ragu, atau senang?",
+   "id": 9,
+   "durasi": 3.0,
+   "ucapan": "Delapan. Lawan kata optimis? Yakin, pesimis, ragu, atau senang?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 9/10",
+   "soal": "Atasan memberi tugas mendadak di luar bidangmu. Kamu...",
+   "opsi": [
+    "tolak halus",
+    "serahkan ke rekan",
+    "tunda dulu",
+    "kerjakan sambil belajar"
+   ],
+   "maskot": "mikir",
+   "narasi": "Sembilan. Atasan memberi tugas mendadak di luar bidangmu. Tolak halus, serahkan ke rekan, tunda dulu, atau kerjakan sambil belajar?",
+   "id": 10,
+   "durasi": 3.0,
+   "ucapan": "Sembilan. Atasan memberi tugas mendadak di luar bidangmu. Tolak halus, serahkan ke rekan, tunda dulu, atau kerjakan sambil belajar?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 10/10",
+   "soal": "Warga minta didahulukan karena kenal pimpinan. Kamu...",
+   "opsi": [
+    "dahulukan saja",
+    "tetap sesuai antrean",
+    "abaikan saja",
+    "suruh lapor pimpinan"
+   ],
+   "maskot": "mikir",
+   "narasi": "Sepuluh. Warga minta didahulukan karena kenal pimpinan. Dahulukan saja, tetap sesuai antrean, abaikan saja, atau suruh lapor pimpinan?",
+   "id": 11,
+   "durasi": 3.0,
+   "ucapan": "Sepuluh. Warga minta didahulukan karena kenal pimpinan. Dahulukan saja, tetap sesuai antrean, abaikan saja, atau suruh lapor pimpinan?",
+   "tanpa_stiker": true
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "tulis jawabanmu"
+   ],
+   "hl": "di komentar!",
+   "maskot": "hormat",
+   "narasi": "Tulis sepuluh jawabanmu di kolom komentar. Kunci jawaban kami sematkan di komentar!",
+   "ucapan": "[excited] Tulis sepuluh jawabanmu di kolom komentar. Kunci jawaban kami sematkan di komentar!",
+   "id": 12,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: penempatan lulusan",
+   "label": "episode 62",
+   "baris": [
+    "lulus nanti",
+    "kerja di mana?"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, lulus nanti ditempatkan di mana. Follow ya!",
+   "ucapan": "Next, lulus nanti ditempatkan di mana. [excited] Follow ya!",
+   "id": 13,
+   "durasi": 3.0
+  }
+ ]
+}

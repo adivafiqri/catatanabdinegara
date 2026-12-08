@@ -1,0 +1,157 @@
+{
+ "judul": "Ep 63 — Latihan TKP: teknologi informasi",
+ "sampul": {
+  "ep": "EP 63",
+  "atas": [
+   "latihan TKP"
+  ],
+  "hl": "teknologi",
+  "bawah": [
+   "2 soal +",
+   "pembahasan"
+  ],
+  "stiker": "LATIHAN!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "LATIHAN!",
+   "teks": [
+    "soal TKP"
+   ],
+   "hl": "teknologi",
+   "maskot": "mikir",
+   "narasi": "Soal TKP teknologi informasi. Pilihanmu skornya berapa?",
+   "ucapan": "[curious] Soal TKP teknologi informasi. Pilihanmu skornya berapa?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "teknologi",
+    "informasi"
+   ],
+   "maskot": "senyum",
+   "narasi": "Aspek teknologi informasi menilai sikapmu memakai teknologi untuk kerja dan pelayanan.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Aspek teknologi informasi menilai sikapmu memakai teknologi untuk kerja dan pelayanan."
+  },
+  {
+   "tipe": "skala",
+   "label": "SOAL 1",
+   "soal": "Kantormu beralih ke aplikasi baru, dan kamu belum paham. Kamu...",
+   "opsi": [
+    [
+     "minta tetap cara lama",
+     1
+    ],
+    [
+     "tunggu diajari",
+     3
+    ],
+    [
+     "pelajari mandiri & tanya",
+     5
+    ]
+   ],
+   "maskot": "mikir",
+   "narasi": "Soal satu. Kantormu beralih ke aplikasi baru, dan kamu belum paham. Minta tetap cara lama, skornya kecil. Tunggu diajari, sedang. Pelajari mandiri dan bertanya, skornya paling tinggi.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Soal satu. Kantormu beralih ke aplikasi baru, dan kamu belum paham. Minta tetap cara lama, skornya kecil. Tunggu diajari, sedang. Pelajari mandiri dan bertanya, skornya paling tinggi."
+  },
+  {
+   "tipe": "skala",
+   "label": "SOAL 2",
+   "soal": "Rekan minta password akun kerjamu untuk urusan mendesak. Kamu...",
+   "opsi": [
+    [
+     "berikan saja",
+     1
+    ],
+    [
+     "berikan, lalu ganti",
+     2
+    ],
+    [
+     "tolak sopan, bantu cara lain",
+     5
+    ]
+   ],
+   "maskot": "mikir",
+   "narasi": "Soal dua. Rekan minta password akun kerjamu untuk urusan mendesak. Berikan saja, skornya kecil. Berikan lalu ganti, masih kecil. Tolak dengan sopan dan bantu dengan cara lain, skornya paling tinggi.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Soal dua. Rekan minta password akun kerjamu untuk urusan mendesak. Berikan saja, skornya kecil. Berikan lalu ganti, masih kecil. Tolak dengan sopan dan bantu dengan cara lain, skornya paling tinggi."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "SKOR KECIL",
+    "item": [
+     "menolak perubahan",
+     "abai keamanan data"
+    ]
+   },
+   "kanan": {
+    "judul": "SKOR TINGGI",
+    "item": [
+     "mau belajar",
+     "jaga data"
+    ]
+   },
+   "maskot": "tegas",
+   "narasi": "Pola skor kecil: menolak perubahan dan abai keamanan data. Skor tinggi: mau belajar dan menjaga data.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Pola skor kecil: menolak perubahan dan abai keamanan data. Skor tinggi: mau belajar dan menjaga data."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "password itu"
+   ],
+   "hl": "rahasia pribadi",
+   "maskot": "hormat",
+   "narasi": "Ingat, password itu rahasia pribadi.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Ingat, password itu rahasia pribadi."
+  },
+  {
+   "tipe": "kuis",
+   "label": "GILIRAN KAMU",
+   "soal": "Ada link berhadiah mencurigakan di grup kantor. Kamu...",
+   "opsi": [
+    "klik saja",
+    "teruskan ke grup lain",
+    "abaikan & ingatkan rekan",
+    "balas minta hadiah"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Giliran kamu. Ada link berhadiah mencurigakan di grup kantor. Klik saja, teruskan ke grup lain, abaikan dan ingatkan rekan, atau balas minta hadiah? Tulis jawabanmu di kolom komentar!",
+   "ucapan": "[curious] Giliran kamu. Ada link berhadiah mencurigakan di grup kantor. Klik saja, teruskan ke grup lain, abaikan dan ingatkan rekan, atau balas minta hadiah? [excited] Tulis jawabanmu di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: olahraga pagi",
+   "label": "episode 64",
+   "baris": [
+    "olahraga pagi",
+    "paling berat"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, olahraga pagi taruna yang paling berat. Follow ya!",
+   "ucapan": "Next, olahraga pagi taruna yang paling berat. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

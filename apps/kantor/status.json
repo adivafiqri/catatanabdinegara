@@ -5,9 +5,9 @@
     "catatan": "Tim AI pembuat konten sekolah kedinasan, dari topik sampai siap upload."
   },
   "agen": {
-    "boss":  {"status": "kerja", "tugas": "Upload & sematkan kunci tryout", "bubble": "Upload Ep39–53", "hasil": "Menyetujui naskah Ep44–53", "update": "2026-12-04T18:20:00+07:00"},
-    "rena":  {"status": "selesai", "tugas": "Rencana harian", "bubble": "Berikutnya Ep38 & Ep54", "hasil": "Ep0–37 dan Ep39–53 sudah jadi", "update": "2026-12-04T18:20:00+07:00"},
-    "nasa":  {"status": "selesai", "tugas": "Naskah Ep44–53", "bubble": "Naskah disetujui Boss", "hasil": "Ep44–53 sudah jadi video", "update": "2026-12-04T18:20:00+07:00"},
+    "boss":  {"status": "kerja", "tugas": "Cek naskah Ep54–73", "bubble": "Baca 20 naskah", "hasil": "Ep39–53 siap upload", "update": "2026-12-08T14:30:00+07:00"},
+    "rena":  {"status": "tunggu", "tugas": "Rencana harian", "bubble": "Menunggu Boss cek naskah Ep54–73", "hasil": "Ep38 dan Ep54–73 berstatus Naskah", "update": "2026-12-08T14:30:00+07:00"},
+    "nasa":  {"status": "selesai", "tugas": "Naskah Ep54–73", "bubble": "20 naskah beres", "hasil": "Dokumen Naskah Ep54–73, menunggu cek Boss", "update": "2026-12-08T14:30:00+07:00"},
     "suara": {"status": "selesai", "tugas": "Suara Ep44–53", "bubble": "Antrian suara kosong", "hasil": "10 narasi ElevenLabs, sekitar 8.900 karakter", "update": "2026-12-04T18:20:00+07:00"},
     "edo":   {"status": "selesai", "tugas": "Render Ep44–53", "bubble": "10 video di siap-upload", "hasil": "Ep44–53 + sampul + caption; adegan baru pola gambar", "update": "2026-12-04T18:20:00+07:00"},
     "qiqi":  {"status": "selesai", "tugas": "Cek sinkron Ep44–53", "bubble": "Teks & suara sinkron", "hasil": "Stiker komentar, stempel Ep48, kartu Ep45 dirapikan", "update": "2026-12-04T18:20:00+07:00"},
@@ -40,6 +40,8 @@
     {"dari": "rena",  "teks": "menunggu Boss cek naskah Ep44–53", "waktu": "2026-12-04T17:40:00+07:00", "dibaca": false},
     {"dari": "suara", "teks": "selesai merekam 10 narasi Ep44–53", "waktu": "2026-12-04T18:20:00+07:00", "dibaca": false},
     {"dari": "qiqi",  "teks": "merapikan stiker komentar dan stempel Ep44–53", "waktu": "2026-12-04T18:20:00+07:00", "dibaca": false},
-    {"dari": "edo",   "teks": "mengirim Ep44–53 ke siap-upload", "waktu": "2026-12-04T18:20:00+07:00", "dibaca": false}
+    {"dari": "edo",   "teks": "mengirim Ep44–53 ke siap-upload", "waktu": "2026-12-04T18:20:00+07:00", "dibaca": false},
+    {"dari": "nasa",  "teks": "menyelesaikan 20 naskah Ep54–73 untuk direview", "waktu": "2026-12-08T14:30:00+07:00", "dibaca": false},
+    {"dari": "rena",  "teks": "menunggu Boss cek naskah Ep54–73", "waktu": "2026-12-08T14:30:00+07:00", "dibaca": false}
   ]
 }

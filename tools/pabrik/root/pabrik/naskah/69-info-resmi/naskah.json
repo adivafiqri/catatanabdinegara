@@ -1,0 +1,134 @@
+{
+ "judul": "Ep 69 — Cara cek info resmi, hindari hoaks",
+ "sampul": {
+  "ep": "EP 69",
+  "atas": [
+   "link pendaftaran"
+  ],
+  "hl": "asli atau palsu?",
+  "bawah": [
+   "cara cek",
+   "info resmi"
+  ],
+  "stiker": "CEK FAKTA",
+  "maskot": "kaget"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "CEK FAKTA",
+   "teks": [
+    "link pendaftaran"
+   ],
+   "hl": "dari mana?",
+   "maskot": "kaget",
+   "narasi": "Dapat link pendaftaran sekolah kedinasan dari grup? Cek dulu!",
+   "ucapan": "[curious] Dapat link pendaftaran sekolah kedinasan dari grup? [serious] Cek dulu!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "card",
+   "label": "cek fakta",
+   "ikon": "16-ikon-kalender",
+   "baris": [
+    "link daftar di medsos",
+    "bukan saluran resmi"
+   ],
+   "sub": [
+    "September 2026"
+   ],
+   "maskot": "kaget",
+   "narasi": "September lalu beredar tautan pendaftaran sekolah kedinasan di Facebook. Faktanya, itu bukan saluran resmi dan berpotensi penipuan.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "September lalu beredar tautan pendaftaran sekolah kedinasan di Facebook. Faktanya, itu bukan saluran resmi dan berpotensi penipuan."
+  },
+  {
+   "tipe": "checks",
+   "label": "sumber resmi",
+   "item": [
+    "sscasn.bkn.go.id",
+    "situs resmi sekolah",
+    "akun resmi instansi",
+    "situs BKN & KemenPANRB"
+   ],
+   "maskot": "senyum",
+   "narasi": "Sumber resmi: portal SSCASN BKN, situs resmi sekolah, akun resmi instansi, serta situs BKN dan KemenPANRB.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Sumber resmi: portal SSCASN BKN, situs resmi sekolah, akun resmi instansi, serta situs BKN dan KemenPANRB."
+  },
+  {
+   "tipe": "steps",
+   "judul": "cara cek",
+   "item": [
+    "lihat alamat situsnya",
+    "cocokkan dengan pengumuman resmi",
+    "jangan isi data di link asing",
+    "tanya call center resmi"
+   ],
+   "maskot": "tegas",
+   "narasi": "Cara ceknya: lihat alamat situsnya, cocokkan dengan pengumuman resmi, jangan isi data di link asing, dan tanya call center resmi.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Cara ceknya: lihat alamat situsnya, cocokkan dengan pengumuman resmi, jangan isi data di link asing, dan tanya call center resmi."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "link",
+    "pendek"
+   ],
+   "maskot": "mikir",
+   "narasi": "Hati-hati dengan link pendek atau alamat yang mirip tapi beda satu huruf.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Hati-hati dengan link pendek atau alamat yang mirip tapi beda satu huruf."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "ragu?"
+   ],
+   "hl": "jangan klik!",
+   "maskot": "tegas",
+   "narasi": "Ragu? Jangan klik, dan jangan isi data pribadi.",
+   "ucapan": "[serious] Ragu? Jangan klik, dan jangan isi data pribadi.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu pernah dapat link pendaftaran palsu?",
+   "opsi": [
+    "pernah",
+    "hampir ketipu",
+    "belum pernah",
+    "nggak tahu"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu pernah dapat link pendaftaran palsu? Pernah, hampir ketipu, belum pernah, atau nggak tahu? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu pernah dapat link pendaftaran palsu? Pernah, hampir ketipu, belum pernah, atau nggak tahu? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: logika urutan",
+   "label": "episode 70",
+   "baris": [
+    "latihan TIU",
+    "logika urutan"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TIU logika urutan. Follow ya!",
+   "ucapan": "Next, latihan TIU logika urutan. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

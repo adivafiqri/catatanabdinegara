@@ -1,0 +1,157 @@
+{
+ "judul": "Ep 54 — Latihan TKP: sosial budaya",
+ "sampul": {
+  "ep": "EP 54",
+  "atas": [
+   "latihan TKP"
+  ],
+  "hl": "sosial budaya",
+  "bawah": [
+   "2 soal +",
+   "pembahasan"
+  ],
+  "stiker": "LATIHAN!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "LATIHAN!",
+   "teks": [
+    "soal TKP"
+   ],
+   "hl": "sosial budaya",
+   "maskot": "mikir",
+   "narasi": "Soal TKP sosial budaya. Pilihanmu skornya berapa?",
+   "ucapan": "[curious] Soal TKP sosial budaya. Pilihanmu skornya berapa?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "sosial",
+    "budaya"
+   ],
+   "maskot": "senyum",
+   "narasi": "Aspek sosial budaya menilai cara kamu menghargai perbedaan dan bergaul dengan semua orang.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Aspek sosial budaya menilai cara kamu menghargai perbedaan dan bergaul dengan semua orang."
+  },
+  {
+   "tipe": "skala",
+   "label": "SOAL 1",
+   "soal": "Rekan baru dari daerah lain ditertawakan karena logatnya. Kamu...",
+   "opsi": [
+    [
+     "ikut tertawa",
+     1
+    ],
+    [
+     "diam saja",
+     2
+    ],
+    [
+     "ajak gabung, hentikan candaan",
+     5
+    ]
+   ],
+   "maskot": "mikir",
+   "narasi": "Soal satu. Rekan baru dari daerah lain ditertawakan karena logatnya. Ikut tertawa, skornya kecil. Diam saja, masih kecil. Ajak dia gabung dan hentikan candaannya, skornya paling tinggi.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Soal satu. Rekan baru dari daerah lain ditertawakan karena logatnya. Ikut tertawa, skornya kecil. Diam saja, masih kecil. Ajak dia gabung dan hentikan candaannya, skornya paling tinggi."
+  },
+  {
+   "tipe": "skala",
+   "label": "SOAL 2",
+   "soal": "Kamu ditugaskan di daerah dengan adat yang belum kamu kenal. Kamu...",
+   "opsi": [
+    [
+     "minta pindah tugas",
+     1
+    ],
+    [
+     "jalani tanpa peduli adat",
+     3
+    ],
+    [
+     "pelajari & hormati adat",
+     5
+    ]
+   ],
+   "maskot": "mikir",
+   "narasi": "Soal dua. Kamu ditugaskan di daerah dengan adat yang belum kamu kenal. Minta pindah tugas, skornya kecil. Jalani tanpa peduli adat, sedang. Pelajari dan hormati adat setempat, skornya paling tinggi.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Soal dua. Kamu ditugaskan di daerah dengan adat yang belum kamu kenal. Minta pindah tugas, skornya kecil. Jalani tanpa peduli adat, sedang. Pelajari dan hormati adat setempat, skornya paling tinggi."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "SKOR KECIL",
+    "item": [
+     "ikut-ikutan",
+     "menghindari perbedaan"
+    ]
+   },
+   "kanan": {
+    "judul": "SKOR TINGGI",
+    "item": [
+     "menghargai",
+     "merangkul"
+    ]
+   },
+   "maskot": "tegas",
+   "narasi": "Pola skor kecil: ikut-ikutan dan menghindari perbedaan. Skor tinggi: menghargai dan merangkul.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Pola skor kecil: ikut-ikutan dan menghindari perbedaan. Skor tinggi: menghargai dan merangkul."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "beda itu"
+   ],
+   "hl": "bukan masalah!",
+   "maskot": "hormat",
+   "narasi": "Ingat, beda itu bukan masalah.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Ingat, beda itu bukan masalah."
+  },
+  {
+   "tipe": "kuis",
+   "label": "GILIRAN KAMU",
+   "soal": "Jadwal kerja kelompok bentrok dengan waktu ibadah temanmu. Kamu...",
+   "opsi": [
+    "tetap sesuai jadwal",
+    "atur ulang jadwal bersama",
+    "suruh dia izin",
+    "kerjakan tanpa dia"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Giliran kamu. Jadwal kerja kelompok bentrok dengan waktu ibadah temanmu. Tetap sesuai jadwal, atur ulang jadwal bersama, suruh dia izin, atau kerjakan tanpa dia? Tulis jawabanmu di kolom komentar!",
+   "ucapan": "[curious] Giliran kamu. Jadwal kerja kelompok bentrok dengan waktu ibadah temanmu. Tetap sesuai jadwal, atur ulang jadwal bersama, suruh dia izin, atau kerjakan tanpa dia? [excited] Tulis jawabanmu di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: belajar pakai AI",
+   "label": "episode 55",
+   "baris": [
+    "belajar SKD",
+    "pakai AI"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, belajar SKD pakai AI. Follow ya!",
+   "ucapan": "Next, belajar SKD pakai AI. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}
