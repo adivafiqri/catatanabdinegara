@@ -1,157 +1,157 @@
 {
- "judul": "Ep 64 — Olahraga pagi paling berat",
- "sampul": {
-  "ep": "EP 64",
-  "atas": [
-   "olahraga pagi"
-  ],
-  "hl": "paling berat?",
-  "bawah": [
-   "cerita &",
-   "tips fisik"
-  ],
-  "stiker": "TARUNA",
-  "maskot": "kaget"
- },
- "adegan": [
-  {
-   "tipe": "hook",
-   "stiker": "TARUNA",
-   "teks": [
-    "olahraga pagi"
-   ],
-   "hl": "paling berat?",
-   "maskot": "kaget",
-   "narasi": "Olahraga pagi taruna, bagian yang paling berat?",
-   "ucapan": "[curious] Olahraga pagi taruna, bagian yang paling berat?",
-   "id": 1,
-   "durasi": 3.0
-  },
-  {
-   "tipe": "kata",
-   "hl": [
-    "masih",
-    "gelap"
-   ],
-   "maskot": "kaget",
-   "narasi": "Di banyak sekolah, olahraga dimulai pagi sekali, kadang saat langit masih gelap.",
-   "id": 2,
-   "durasi": 3.0,
-   "ucapan": "Di banyak sekolah, olahraga dimulai pagi sekali, kadang saat langit masih gelap."
-  },
-  {
-   "tipe": "checks",
-   "label": "biasanya ada",
-   "item": [
-    "lari pagi bersama",
-    "senam & peregangan",
-    "push up & sit up",
-    "lari sambil yel-yel"
-   ],
-   "maskot": "tegas",
-   "narasi": "Bentuknya beda tiap sekolah, biasanya ada lari pagi bersama, senam dan peregangan, push up dan sit up, sampai lari sambil yel-yel.",
-   "id": 3,
-   "durasi": 3.0,
-   "ucapan": "Bentuknya beda tiap sekolah, biasanya ada lari pagi bersama, senam dan peregangan, push up dan sit up, sampai lari sambil yel-yel."
-  },
-  {
-   "tipe": "chat",
-   "item": [
-    [
-     "kiri",
-     "Kaki pegal tiap hari?"
+  "judul": "Ep 64 — Olahraga pagi paling berat",
+  "sampul": {
+    "ep": "EP 64",
+    "atas": [
+      "olahraga pagi"
     ],
-    [
-     "kanan",
-     "Minggu pertama iya. Lama-lama terbiasa."
-    ]
-   ],
-   "wajah": "senyum",
-   "maskot": "senyum",
-   "narasi": "Kaki pegal tiap hari? Minggu pertama iya. Lama-lama tubuh terbiasa.",
-   "id": 4,
-   "durasi": 3.0,
-   "ucapan": "Kaki pegal tiap hari? Minggu pertama iya. Lama-lama tubuh terbiasa."
+    "hl": "paling berat?",
+    "bawah": [
+      "cerita &",
+      "tips fisik"
+    ],
+    "stiker": "TARUNA",
+    "maskot": "kaget"
   },
-  {
-   "tipe": "steps",
-   "judul": "persiapan dari sekarang",
-   "item": [
-    "lari 3 kali seminggu",
-    "peregangan sebelum & sesudah",
-    "tidur cukup",
-    "minum air cukup"
-   ],
-   "maskot": "senyum",
-   "narasi": "Persiapan dari sekarang: lari tiga kali seminggu, peregangan sebelum dan sesudah, tidur cukup, dan minum air yang cukup.",
-   "id": 5,
-   "durasi": 3.0,
-   "ucapan": "Persiapan dari sekarang: lari tiga kali seminggu, peregangan sebelum dan sesudah, tidur cukup, dan minum air yang cukup."
-  },
-  {
-   "tipe": "vs",
-   "kiri": {
-    "judul": "KELIRU",
-    "item": [
-     "langsung latihan keras"
-    ]
-   },
-   "kanan": {
-    "judul": "BENAR",
-    "item": [
-     "naik bertahap",
-     "konsisten"
-    ]
-   },
-   "maskot": "mikir",
-   "narasi": "Yang keliru: langsung latihan keras. Yang benar: naik bertahap dan konsisten.",
-   "id": 6,
-   "durasi": 3.0,
-   "ucapan": "Yang keliru: langsung latihan keras. Yang benar: naik bertahap dan konsisten."
-  },
-  {
-   "tipe": "stamp",
-   "teks": [
-    "konsisten"
-   ],
-   "hl": "lebih penting",
-   "maskot": "hormat",
-   "narasi": "Konsisten lebih penting daripada langsung keras. Kalau punya kondisi kesehatan, konsultasi ke dokter dulu.",
-   "id": 7,
-   "durasi": 3.0,
-   "ucapan": "Konsisten lebih penting daripada langsung keras. Kalau punya kondisi kesehatan, konsultasi ke dokter dulu."
-  },
-  {
-   "tipe": "kuis",
-   "label": "TANYA KAMU",
-   "soal": "Sekarang kamu kuat lari berapa lama?",
-   "opsi": [
-    "kurang dari 5 menit",
-    "5 sampai 10 menit",
-    "10 sampai 20 menit",
-    "lebih dari 20 menit"
-   ],
-   "kunci_kata": "komentar",
-   "maskot": "mikir",
-   "narasi": "Sekarang kamu kuat lari berapa lama? Kurang dari lima menit, lima sampai sepuluh menit, sepuluh sampai dua puluh menit, atau lebih dari dua puluh menit? Tulis di kolom komentar!",
-   "ucapan": "[curious] Sekarang kamu kuat lari berapa lama? Kurang dari lima menit, lima sampai sepuluh menit, sepuluh sampai dua puluh menit, atau lebih dari dua puluh menit? [excited] Tulis di kolom komentar!",
-   "id": 8,
-   "durasi": 3.0
-  },
-  {
-   "tipe": "cta",
-   "judul": "next: siapkan dokumen",
-   "label": "episode 65",
-   "baris": [
-    "siapkan dokumen",
-    "dari sekarang"
-   ],
-   "stiker": "FOLLOW!",
-   "maskot": "hormat",
-   "narasi": "Next, siapkan dokumen dari sekarang. Follow ya!",
-   "ucapan": "Next, siapkan dokumen dari sekarang. [excited] Follow ya!",
-   "id": 9,
-   "durasi": 3.0
-  }
- ]
+  "adegan": [
+    {
+      "tipe": "hook",
+      "stiker": "TARUNA",
+      "teks": [
+        "olahraga pagi"
+      ],
+      "hl": "paling berat?",
+      "maskot": "kaget",
+      "narasi": "Olahraga pagi taruna, bagian yang paling berat?",
+      "ucapan": "[curious] Olahraga pagi taruna, bagian yang paling berat?",
+      "id": 1,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "kata",
+      "hl": [
+        "masih",
+        "gelap"
+      ],
+      "maskot": "kaget",
+      "narasi": "Di banyak sekolah, olahraga dimulai pagi sekali, kadang saat langit masih gelap.",
+      "id": 2,
+      "durasi": 3.0,
+      "ucapan": "Di banyak sekolah, olahraga dimulai pagi sekali, kadang saat langit masih gelap."
+    },
+    {
+      "tipe": "checks",
+      "label": "biasanya ada",
+      "item": [
+        "lari pagi bersama",
+        "senam & peregangan",
+        "push up & sit up",
+        "lari sambil yel-yel"
+      ],
+      "maskot": "tegas",
+      "narasi": "Bentuknya beda tiap sekolah, biasanya ada lari pagi bersama, senam dan peregangan, push up dan sit up, sampai lari sambil yel-yel.",
+      "id": 3,
+      "durasi": 3.0,
+      "ucapan": "Bentuknya beda tiap sekolah, biasanya ada lari pagi bersama, senam dan peregangan, push up dan sit up, sampai lari sambil yel-yel."
+    },
+    {
+      "tipe": "chat",
+      "item": [
+        [
+          "kiri",
+          "Kaki pegal tiap hari?"
+        ],
+        [
+          "kanan",
+          "Minggu pertama iya. Lama-lama terbiasa."
+        ]
+      ],
+      "wajah": "senyum",
+      "maskot": "senyum",
+      "narasi": "Kaki pegal tiap hari? Minggu pertama iya. Lama-lama tubuh terbiasa.",
+      "id": 4,
+      "durasi": 3.0,
+      "ucapan": "Kaki pegal tiap hari? Minggu pertama iya. Lama-lama tubuh terbiasa."
+    },
+    {
+      "tipe": "steps",
+      "judul": "persiapan dari sekarang",
+      "item": [
+        "lari 3 kali seminggu",
+        "peregangan sebelum & sesudah",
+        "tidur cukup",
+        "minum air cukup"
+      ],
+      "maskot": "senyum",
+      "narasi": "Persiapan dari sekarang: lari tiga kali seminggu, peregangan sebelum dan sesudah, tidur cukup, dan minum air yang cukup.",
+      "id": 5,
+      "durasi": 3.0,
+      "ucapan": "Persiapan dari sekarang: lari tiga kali seminggu, peregangan sebelum dan sesudah, tidur cukup, dan minum air yang cukup."
+    },
+    {
+      "tipe": "vs",
+      "kiri": {
+        "judul": "KELIRU",
+        "item": [
+          "langsung latihan keras"
+        ]
+      },
+      "kanan": {
+        "judul": "BENAR",
+        "item": [
+          "naik bertahap",
+          "konsisten"
+        ]
+      },
+      "maskot": "mikir",
+      "narasi": "Yang keliru: langsung latihan keras. Yang benar: naik bertahap dan konsisten.",
+      "id": 6,
+      "durasi": 3.0,
+      "ucapan": "Yang keliru: langsung latihan keras. Yang benar: naik bertahap dan konsisten."
+    },
+    {
+      "tipe": "stamp",
+      "teks": [
+        "konsisten lebih"
+      ],
+      "hl": "penting",
+      "maskot": "hormat",
+      "narasi": "Konsisten lebih penting daripada langsung keras. Kalau punya kondisi kesehatan, konsultasi ke dokter dulu.",
+      "id": 7,
+      "durasi": 3.0,
+      "ucapan": "Konsisten lebih penting daripada langsung keras. Kalau punya kondisi kesehatan, konsultasi ke dokter dulu."
+    },
+    {
+      "tipe": "kuis",
+      "label": "TANYA KAMU",
+      "soal": "Sekarang kamu kuat lari berapa lama?",
+      "opsi": [
+        "kurang dari 5 menit",
+        "5 sampai 10 menit",
+        "10 sampai 20 menit",
+        "lebih dari 20 menit"
+      ],
+      "kunci_kata": "komentar",
+      "maskot": "mikir",
+      "narasi": "Sekarang kamu kuat lari berapa lama? Kurang dari lima menit, lima sampai sepuluh menit, sepuluh sampai dua puluh menit, atau lebih dari dua puluh menit? Tulis di kolom komentar!",
+      "ucapan": "[curious] Sekarang kamu kuat lari berapa lama? Kurang dari lima menit, lima sampai sepuluh menit, sepuluh sampai dua puluh menit, atau lebih dari dua puluh menit? [excited] Tulis di kolom komentar!",
+      "id": 8,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "cta",
+      "judul": "next: siapkan dokumen",
+      "label": "episode 65",
+      "baris": [
+        "siapkan dokumen",
+        "dari sekarang"
+      ],
+      "stiker": "FOLLOW!",
+      "maskot": "hormat",
+      "narasi": "Next, siapkan dokumen dari sekarang. Follow ya!",
+      "ucapan": "Next, siapkan dokumen dari sekarang. [excited] Follow ya!",
+      "id": 9,
+      "durasi": 3.0
+    }
+  ]
 }

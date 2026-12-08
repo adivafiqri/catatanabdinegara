@@ -1,157 +1,157 @@
 {
- "judul": "Ep 73 — Latihan TKP: profesionalisme",
- "sampul": {
-  "ep": "EP 73",
-  "atas": [
-   "latihan TKP"
-  ],
-  "hl": "profesional",
-  "bawah": [
-   "2 soal +",
-   "pembahasan"
-  ],
-  "stiker": "LATIHAN!",
-  "maskot": "mikir"
- },
- "adegan": [
-  {
-   "tipe": "hook",
-   "stiker": "LATIHAN!",
-   "teks": [
-    "soal TKP"
-   ],
-   "hl": "profesionalisme",
-   "maskot": "mikir",
-   "narasi": "Soal TKP profesionalisme. Pilihanmu skornya berapa?",
-   "ucapan": "[curious] Soal TKP profesionalisme. Pilihanmu skornya berapa?",
-   "id": 1,
-   "durasi": 3.0
-  },
-  {
-   "tipe": "kata",
-   "hl": [
-    "tanggung",
-    "jawab"
-   ],
-   "maskot": "senyum",
-   "narasi": "Aspek profesionalisme menilai tanggung jawab, kualitas kerja, dan sikap mengutamakan tugas.",
-   "id": 2,
-   "durasi": 3.0,
-   "ucapan": "Aspek profesionalisme menilai tanggung jawab, kualitas kerja, dan sikap mengutamakan tugas."
-  },
-  {
-   "tipe": "skala",
-   "label": "SOAL 1",
-   "soal": "Pekerjaanmu ternyata salah setelah dikirim ke atasan. Kamu...",
-   "opsi": [
-    [
-     "diam saja",
-     1
+  "judul": "Ep 73 — Latihan TKP: profesionalisme",
+  "sampul": {
+    "ep": "EP 73",
+    "atas": [
+      "latihan TKP"
     ],
-    [
-     "salahkan sistem",
-     2
+    "hl": "profesional",
+    "bawah": [
+      "2 soal +",
+      "pembahasan"
     ],
-    [
-     "akui, segera perbaiki",
-     5
-    ]
-   ],
-   "maskot": "mikir",
-   "narasi": "Soal satu. Pekerjaanmu ternyata salah setelah dikirim ke atasan. Diam saja, skornya kecil. Salahkan sistem, masih kecil. Akui dan segera perbaiki, skornya paling tinggi.",
-   "id": 3,
-   "durasi": 3.0,
-   "ucapan": "Soal satu. Pekerjaanmu ternyata salah setelah dikirim ke atasan. Diam saja, skornya kecil. Salahkan sistem, masih kecil. Akui dan segera perbaiki, skornya paling tinggi."
+    "stiker": "LATIHAN!",
+    "maskot": "mikir"
   },
-  {
-   "tipe": "skala",
-   "label": "SOAL 2",
-   "soal": "Saudaramu minta didahulukan dalam layanan yang kamu tangani. Kamu...",
-   "opsi": [
-    [
-     "dahulukan saja",
-     1
-    ],
-    [
-     "minta rekan melayani",
-     3
-    ],
-    [
-     "layani sesuai prosedur",
-     5
-    ]
-   ],
-   "maskot": "mikir",
-   "narasi": "Soal dua. Saudaramu minta didahulukan dalam layanan yang kamu tangani. Dahulukan saja, skornya kecil. Minta rekan yang melayani, sedang. Layani sesuai prosedur, skornya paling tinggi.",
-   "id": 4,
-   "durasi": 3.0,
-   "ucapan": "Soal dua. Saudaramu minta didahulukan dalam layanan yang kamu tangani. Dahulukan saja, skornya kecil. Minta rekan yang melayani, sedang. Layani sesuai prosedur, skornya paling tinggi."
-  },
-  {
-   "tipe": "vs",
-   "kiri": {
-    "judul": "SKOR KECIL",
-    "item": [
-     "menunda",
-     "cari kambing hitam"
-    ]
-   },
-   "kanan": {
-    "judul": "SKOR TINGGI",
-    "item": [
-     "tanggung jawab",
-     "sesuai prosedur"
-    ]
-   },
-   "maskot": "tegas",
-   "narasi": "Pola skor kecil: menunda dan mencari kambing hitam. Skor tinggi: bertanggung jawab dan sesuai prosedur.",
-   "id": 5,
-   "durasi": 3.0,
-   "ucapan": "Pola skor kecil: menunda dan mencari kambing hitam. Skor tinggi: bertanggung jawab dan sesuai prosedur."
-  },
-  {
-   "tipe": "stamp",
-   "teks": [
-    "kerja sesuai"
-   ],
-   "hl": "prosedur!",
-   "maskot": "hormat",
-   "narasi": "Ingat: kerja sesuai prosedur, siapa pun yang dilayani.",
-   "id": 6,
-   "durasi": 3.0,
-   "ucapan": "Ingat: kerja sesuai prosedur, siapa pun yang dilayani."
-  },
-  {
-   "tipe": "kuis",
-   "label": "GILIRAN KAMU",
-   "soal": "Laporan harus selesai besok, tapi data dari rekan belum masuk. Kamu...",
-   "opsi": [
-    "tunggu saja",
-    "pakai data kira-kira",
-    "hubungi rekan, lapor atasan",
-    "minta tenggat mundur"
-   ],
-   "kunci_kata": "komentar",
-   "maskot": "mikir",
-   "narasi": "Giliran kamu. Laporan harus selesai besok, tapi data dari rekan belum masuk. Tunggu saja, pakai data kira-kira, hubungi rekan lalu lapor atasan, atau minta tenggat mundur? Tulis jawabanmu di kolom komentar!",
-   "ucapan": "[curious] Giliran kamu. Laporan harus selesai besok, tapi data dari rekan belum masuk. Tunggu saja, pakai data kira-kira, hubungi rekan lalu lapor atasan, atau minta tenggat mundur? [excited] Tulis jawabanmu di kolom komentar!",
-   "id": 7,
-   "durasi": 3.0
-  },
-  {
-   "tipe": "cta",
-   "judul": "next: jenjang karier",
-   "label": "episode 74",
-   "baris": [
-    "jenjang karier",
-    "lulusan kedinasan"
-   ],
-   "stiker": "FOLLOW!",
-   "maskot": "hormat",
-   "narasi": "Next, jenjang karier lulusan kedinasan. Follow ya!",
-   "ucapan": "Next, jenjang karier lulusan kedinasan. [excited] Follow ya!",
-   "id": 8,
-   "durasi": 3.0
-  }
- ]
+  "adegan": [
+    {
+      "tipe": "hook",
+      "stiker": "LATIHAN!",
+      "teks": [
+        "soal TKP"
+      ],
+      "hl": "profesionalisme",
+      "maskot": "mikir",
+      "narasi": "Soal TKP profesionalisme. Pilihanmu skornya berapa?",
+      "ucapan": "[curious] Soal TKP profesionalisme. Pilihanmu skornya berapa?",
+      "id": 1,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "kata",
+      "hl": [
+        "tanggung",
+        "jawab"
+      ],
+      "maskot": "senyum",
+      "narasi": "Aspek profesionalisme menilai tanggung jawab, kualitas kerja, dan sikap mengutamakan tugas.",
+      "id": 2,
+      "durasi": 3.0,
+      "ucapan": "Aspek profesionalisme menilai tanggung jawab, kualitas kerja, dan sikap mengutamakan tugas."
+    },
+    {
+      "tipe": "skala",
+      "label": "SOAL 1",
+      "soal": "Pekerjaanmu ternyata salah setelah dikirim ke atasan. Kamu...",
+      "opsi": [
+        [
+          "diam saja",
+          1
+        ],
+        [
+          "salahkan sistem",
+          2
+        ],
+        [
+          "akui, segera perbaiki",
+          5
+        ]
+      ],
+      "maskot": "mikir",
+      "narasi": "Soal satu. Pekerjaanmu ternyata salah setelah dikirim ke atasan. Diam saja, skornya kecil. Salahkan sistem, masih kecil. Akui dan segera perbaiki, skornya paling tinggi.",
+      "id": 3,
+      "durasi": 3.0,
+      "ucapan": "Soal satu. Pekerjaanmu ternyata salah setelah dikirim ke atasan. Diam saja, skornya kecil. Salahkan sistem, masih kecil. Akui dan segera perbaiki, skornya paling tinggi."
+    },
+    {
+      "tipe": "skala",
+      "label": "SOAL 2",
+      "soal": "Saudaramu minta didahulukan dalam layanan yang kamu tangani. Kamu...",
+      "opsi": [
+        [
+          "dahulukan saja",
+          1
+        ],
+        [
+          "minta rekan melayani",
+          3
+        ],
+        [
+          "layani sesuai prosedur",
+          5
+        ]
+      ],
+      "maskot": "mikir",
+      "narasi": "Soal dua. Saudaramu minta didahulukan dalam layanan yang kamu tangani. Dahulukan saja, skornya kecil. Minta rekan yang melayani, sedang. Layani sesuai prosedur, skornya paling tinggi.",
+      "id": 4,
+      "durasi": 3.0,
+      "ucapan": "Soal dua. Saudaramu minta didahulukan dalam layanan yang kamu tangani. Dahulukan saja, skornya kecil. Minta rekan yang melayani, sedang. Layani sesuai prosedur, skornya paling tinggi."
+    },
+    {
+      "tipe": "vs",
+      "kiri": {
+        "judul": "SKOR KECIL",
+        "item": [
+          "menunda",
+          "cari kambing hitam"
+        ]
+      },
+      "kanan": {
+        "judul": "SKOR TINGGI",
+        "item": [
+          "tanggung jawab",
+          "sesuai prosedur"
+        ]
+      },
+      "maskot": "tegas",
+      "narasi": "Pola skor kecil: menunda dan mencari kambing hitam. Skor tinggi: bertanggung jawab dan sesuai prosedur.",
+      "id": 5,
+      "durasi": 3.0,
+      "ucapan": "Pola skor kecil: menunda dan mencari kambing hitam. Skor tinggi: bertanggung jawab dan sesuai prosedur."
+    },
+    {
+      "tipe": "stamp",
+      "teks": [
+        "kerja sesuai"
+      ],
+      "hl": "prosedur!",
+      "maskot": "hormat",
+      "narasi": "Ingat: kerja sesuai prosedur, siapa pun yang dilayani.",
+      "id": 6,
+      "durasi": 3.0,
+      "ucapan": "Ingat: kerja sesuai prosedur, siapa pun yang dilayani."
+    },
+    {
+      "tipe": "kuis",
+      "label": "GILIRAN KAMU",
+      "soal": "Data rekan untuk laporan besok belum masuk. Kamu...",
+      "opsi": [
+        "tunggu saja",
+        "pakai data kira-kira",
+        "hubungi rekan, lapor atasan",
+        "minta tenggat mundur"
+      ],
+      "kunci_kata": "komentar",
+      "maskot": "mikir",
+      "narasi": "Giliran kamu. Laporan harus selesai besok, tapi data dari rekan belum masuk. Tunggu saja, pakai data kira-kira, hubungi rekan lalu lapor atasan, atau minta tenggat mundur? Tulis jawabanmu di kolom komentar!",
+      "ucapan": "[curious] Giliran kamu. Laporan harus selesai besok, tapi data dari rekan belum masuk. Tunggu saja, pakai data kira-kira, hubungi rekan lalu lapor atasan, atau minta tenggat mundur? [excited] Tulis jawabanmu di kolom komentar!",
+      "id": 7,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "cta",
+      "judul": "next: jenjang karier",
+      "label": "episode 74",
+      "baris": [
+        "jenjang karier",
+        "lulusan kedinasan"
+      ],
+      "stiker": "FOLLOW!",
+      "maskot": "hormat",
+      "narasi": "Next, jenjang karier lulusan kedinasan. Follow ya!",
+      "ucapan": "Next, jenjang karier lulusan kedinasan. [excited] Follow ya!",
+      "id": 8,
+      "durasi": 3.0
+    }
+  ]
 }

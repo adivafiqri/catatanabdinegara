@@ -1,163 +1,163 @@
 {
- "judul": "Ep 58 — Psikotes: jenis tes & tips",
- "sampul": {
-  "ep": "EP 58",
-  "atas": [
-   "psikotes"
-  ],
-  "hl": "jujur saja!",
-  "bawah": [
-   "jenis tes",
-   "& tips"
-  ],
-  "stiker": "SAVE!",
-  "maskot": "senyum"
- },
- "adegan": [
-  {
-   "tipe": "hook",
-   "stiker": "SAVE!",
-   "teks": [
-    "psikotes:"
-   ],
-   "hl": "jujur saja!",
-   "maskot": "senyum",
-   "narasi": "Psikotes itu bukan tes pintar-pintaran. Kuncinya: jujur saja!",
-   "ucapan": "[curious] Psikotes itu bukan tes pintar-pintaran. [excited] Kuncinya: jujur saja!",
-   "id": 1,
-   "durasi": 3.0
-  },
-  {
-   "tipe": "chips",
-   "judul": "jenis yang sering ada",
-   "item": [
-    [
-     "kecerdasan",
-     "logika, angka, gambar"
+  "judul": "Ep 58 — Psikotes: jenis tes & tips",
+  "sampul": {
+    "ep": "EP 58",
+    "atas": [
+      "psikotes"
     ],
-    [
-     "kepribadian",
-     "kuesioner"
+    "hl": "jujur saja!",
+    "bawah": [
+      "jenis tes",
+      "& tips"
     ],
-    [
-     "ketahanan kerja",
-     "jumlah angka cepat"
-    ],
-    [
-     "menggambar",
-     "orang, pohon"
-    ]
-   ],
-   "maskot": "tegas",
-   "narasi": "Jenis yang sering ada: tes kecerdasan, tes kepribadian berupa kuesioner, tes ketahanan kerja seperti menjumlah angka cepat, dan tes menggambar.",
-   "id": 2,
-   "durasi": 3.0,
-   "ucapan": "Jenis yang sering ada: tes kecerdasan, tes kepribadian berupa kuesioner, tes ketahanan kerja seperti menjumlah angka cepat, dan tes menggambar."
+    "stiker": "SAVE!",
+    "maskot": "senyum"
   },
-  {
-   "tipe": "vs",
-   "kiri": {
-    "judul": "KELIRU",
-    "item": [
-     "jawab yang dikira ideal"
-    ]
-   },
-   "kanan": {
-    "judul": "BENAR",
-    "item": [
-     "jawab jujur",
-     "jawab konsisten"
-    ]
-   },
-   "maskot": "mikir",
-   "narasi": "Yang keliru: menjawab yang dikira ideal. Kuesioner sering punya pertanyaan mirip untuk mengecek konsistensi.",
-   "id": 3,
-   "durasi": 3.0,
-   "ucapan": "Yang keliru: menjawab yang dikira ideal. Kuesioner sering punya pertanyaan mirip untuk mengecek konsistensi."
-  },
-  {
-   "tipe": "kata",
-   "hl": [
-    "jujur",
-    "konsisten"
-   ],
-   "maskot": "senyum",
-   "narasi": "Jadi, jawab jujur dan konsisten dari awal sampai akhir.",
-   "id": 4,
-   "durasi": 3.0,
-   "ucapan": "Jadi, jawab jujur dan konsisten dari awal sampai akhir."
-  },
-  {
-   "tipe": "steps",
-   "judul": "tips hari H",
-   "item": [
-    "tidur cukup",
-    "sarapan",
-    "baca instruksi sampai habis",
-    "jaga ritme, jangan panik"
-   ],
-   "maskot": "senyum",
-   "narasi": "Tips hari H: tidur cukup, sarapan, baca instruksi sampai habis, dan jaga ritme, jangan panik.",
-   "id": 5,
-   "durasi": 3.0,
-   "ucapan": "Tips hari H: tidur cukup, sarapan, baca instruksi sampai habis, dan jaga ritme, jangan panik."
-  },
-  {
-   "tipe": "stamp",
-   "teks": [
-    "tes menggambar:"
-   ],
-   "hl": "bukan lomba seni",
-   "maskot": "tegas",
-   "narasi": "Tes menggambar itu bukan lomba seni. Gambar dengan tenang dan lengkap.",
-   "id": 6,
-   "durasi": 3.0,
-   "ucapan": "Tes menggambar itu bukan lomba seni. Gambar dengan tenang dan lengkap."
-  },
-  {
-   "tipe": "kata",
-   "hl": [
-    "beda",
-    "tiap",
-    "sekolah"
-   ],
-   "maskot": "mikir",
-   "narasi": "Bentuk psikotes beda tiap sekolah, jadi ikuti petunjuk panitia.",
-   "id": 7,
-   "durasi": 3.0,
-   "ucapan": "Bentuk psikotes beda tiap sekolah, jadi ikuti petunjuk panitia."
-  },
-  {
-   "tipe": "kuis",
-   "label": "TANYA KAMU",
-   "soal": "Jenis psikotes mana yang bikin kamu deg-degan?",
-   "opsi": [
-    "kecerdasan",
-    "kepribadian",
-    "hitung cepat",
-    "menggambar"
-   ],
-   "kunci_kata": "komentar",
-   "maskot": "mikir",
-   "narasi": "Jenis psikotes mana yang bikin kamu deg-degan? Kecerdasan, kepribadian, hitung cepat, atau menggambar? Tulis di kolom komentar!",
-   "ucapan": "[curious] Jenis psikotes mana yang bikin kamu deg-degan? Kecerdasan, kepribadian, hitung cepat, atau menggambar? [excited] Tulis di kolom komentar!",
-   "id": 8,
-   "durasi": 3.0
-  },
-  {
-   "tipe": "cta",
-   "judul": "next: hitung cepat",
-   "label": "episode 59",
-   "baris": [
-    "hitung cepat",
-    "tanpa kalkulator"
-   ],
-   "stiker": "FOLLOW!",
-   "maskot": "hormat",
-   "narasi": "Next, trik hitung cepat tanpa kalkulator. Follow ya!",
-   "ucapan": "Next, trik hitung cepat tanpa kalkulator. [excited] Follow ya!",
-   "id": 9,
-   "durasi": 3.0
-  }
- ]
+  "adegan": [
+    {
+      "tipe": "hook",
+      "stiker": "SAVE!",
+      "teks": [
+        "psikotes:"
+      ],
+      "hl": "jujur saja!",
+      "maskot": "senyum",
+      "narasi": "Psikotes itu bukan tes pintar-pintaran. Kuncinya: jujur saja!",
+      "ucapan": "[curious] Psikotes itu bukan tes pintar-pintaran. [excited] Kuncinya: jujur saja!",
+      "id": 1,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "chips",
+      "judul": "jenis yang sering ada",
+      "item": [
+        [
+          "kecerdasan",
+          "logika, angka, gambar"
+        ],
+        [
+          "kepribadian",
+          "kuesioner"
+        ],
+        [
+          "ketahanan kerja",
+          "jumlah angka cepat"
+        ],
+        [
+          "menggambar",
+          "orang, pohon"
+        ]
+      ],
+      "maskot": "tegas",
+      "narasi": "Jenis yang sering ada: tes kecerdasan, tes kepribadian berupa kuesioner, tes ketahanan kerja seperti menjumlah angka cepat, dan tes menggambar.",
+      "id": 2,
+      "durasi": 3.0,
+      "ucapan": "Jenis yang sering ada: tes kecerdasan, tes kepribadian berupa kuesioner, tes ketahanan kerja seperti menjumlah angka cepat, dan tes menggambar."
+    },
+    {
+      "tipe": "vs",
+      "kiri": {
+        "judul": "KELIRU",
+        "item": [
+          "jawab yang dikira ideal"
+        ]
+      },
+      "kanan": {
+        "judul": "BENAR",
+        "item": [
+          "jawab jujur",
+          "jawab konsisten"
+        ]
+      },
+      "maskot": "mikir",
+      "narasi": "Yang keliru: menjawab yang dikira ideal. Kuesioner sering punya pertanyaan mirip untuk mengecek konsistensi.",
+      "id": 3,
+      "durasi": 3.0,
+      "ucapan": "Yang keliru: menjawab yang dikira ideal. Kuesioner sering punya pertanyaan mirip untuk mengecek konsistensi."
+    },
+    {
+      "tipe": "kata",
+      "hl": [
+        "jujur",
+        "konsisten"
+      ],
+      "maskot": "senyum",
+      "narasi": "Jadi, jawab jujur dan konsisten dari awal sampai akhir.",
+      "id": 4,
+      "durasi": 3.0,
+      "ucapan": "Jadi, jawab jujur dan konsisten dari awal sampai akhir."
+    },
+    {
+      "tipe": "steps",
+      "judul": "tips hari H",
+      "item": [
+        "tidur cukup",
+        "sarapan",
+        "baca instruksi sampai habis",
+        "jaga ritme, jangan panik"
+      ],
+      "maskot": "senyum",
+      "narasi": "Tips hari H: tidur cukup, sarapan, baca instruksi sampai habis, dan jaga ritme, jangan panik.",
+      "id": 5,
+      "durasi": 3.0,
+      "ucapan": "Tips hari H: tidur cukup, sarapan, baca instruksi sampai habis, dan jaga ritme, jangan panik."
+    },
+    {
+      "tipe": "stamp",
+      "teks": [
+        "tes menggambar bukan"
+      ],
+      "hl": "lomba seni",
+      "maskot": "tegas",
+      "narasi": "Tes menggambar itu bukan lomba seni. Gambar dengan tenang dan lengkap.",
+      "id": 6,
+      "durasi": 3.0,
+      "ucapan": "Tes menggambar itu bukan lomba seni. Gambar dengan tenang dan lengkap."
+    },
+    {
+      "tipe": "kata",
+      "hl": [
+        "beda",
+        "tiap",
+        "sekolah"
+      ],
+      "maskot": "mikir",
+      "narasi": "Bentuk psikotes beda tiap sekolah, jadi ikuti petunjuk panitia.",
+      "id": 7,
+      "durasi": 3.0,
+      "ucapan": "Bentuk psikotes beda tiap sekolah, jadi ikuti petunjuk panitia."
+    },
+    {
+      "tipe": "kuis",
+      "label": "TANYA KAMU",
+      "soal": "Jenis psikotes mana yang bikin kamu deg-degan?",
+      "opsi": [
+        "kecerdasan",
+        "kepribadian",
+        "hitung cepat",
+        "menggambar"
+      ],
+      "kunci_kata": "komentar",
+      "maskot": "mikir",
+      "narasi": "Jenis psikotes mana yang bikin kamu deg-degan? Kecerdasan, kepribadian, hitung cepat, atau menggambar? Tulis di kolom komentar!",
+      "ucapan": "[curious] Jenis psikotes mana yang bikin kamu deg-degan? Kecerdasan, kepribadian, hitung cepat, atau menggambar? [excited] Tulis di kolom komentar!",
+      "id": 8,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "cta",
+      "judul": "next: hitung cepat",
+      "label": "episode 59",
+      "baris": [
+        "hitung cepat",
+        "tanpa kalkulator"
+      ],
+      "stiker": "FOLLOW!",
+      "maskot": "hormat",
+      "narasi": "Next, trik hitung cepat tanpa kalkulator. Follow ya!",
+      "ucapan": "Next, trik hitung cepat tanpa kalkulator. [excited] Follow ya!",
+      "id": 9,
+      "durasi": 3.0
+    }
+  ]
 }

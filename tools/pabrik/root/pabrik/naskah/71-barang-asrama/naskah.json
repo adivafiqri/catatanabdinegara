@@ -1,144 +1,144 @@
 {
- "judul": "Ep 71 — Barang wajib dibawa ke asrama",
- "sampul": {
-  "ep": "EP 71",
-  "atas": [
-   "barang wajib"
-  ],
-  "hl": "ke asrama",
-  "bawah": [
-   "& yang ternyata",
-   "nggak perlu"
-  ],
-  "stiker": "TARUNA",
-  "maskot": "senyum"
- },
- "adegan": [
-  {
-   "tipe": "hook",
-   "stiker": "TARUNA",
-   "teks": [
-    "barang wajib"
-   ],
-   "hl": "ke asrama",
-   "maskot": "senyum",
-   "narasi": "Barang wajib dibawa ke asrama, dan yang ternyata nggak perlu.",
-   "ucapan": "[curious] Barang wajib dibawa ke asrama, dan yang ternyata nggak perlu.",
-   "id": 1,
-   "durasi": 3.0
-  },
-  {
-   "tipe": "kata",
-   "hl": [
-    "daftar",
-    "resmi"
-   ],
-   "maskot": "tegas",
-   "narasi": "Pertama, ikuti daftar resmi dari sekolah. Banyak perlengkapan biasanya sudah disediakan.",
-   "id": 2,
-   "durasi": 3.0,
-   "ucapan": "Pertama, ikuti daftar resmi dari sekolah. Banyak perlengkapan biasanya sudah disediakan."
-  },
-  {
-   "tipe": "checks",
-   "label": "biasanya berguna",
-   "item": [
-    "perlengkapan mandi",
-    "obat pribadi & resep",
-    "alat tulis",
-    "pakaian dalam cukup",
-    "semir & sikat sepatu"
-   ],
-   "maskot": "senyum",
-   "narasi": "Yang biasanya berguna: perlengkapan mandi, obat pribadi beserta resepnya, alat tulis, pakaian dalam yang cukup, serta semir dan sikat sepatu.",
-   "id": 3,
-   "durasi": 3.0,
-   "ucapan": "Yang biasanya berguna: perlengkapan mandi, obat pribadi beserta resepnya, alat tulis, pakaian dalam yang cukup, serta semir dan sikat sepatu."
-  },
-  {
-   "tipe": "vs",
-   "kiri": {
-    "judul": "NGGAK PERLU",
-    "item": [
-     "barang mewah",
-     "baju bebas berlebihan"
-    ]
-   },
-   "kanan": {
-    "judul": "LEBIH BAIK",
-    "item": [
-     "barang sederhana",
-     "diberi nama"
-    ]
-   },
-   "maskot": "mikir",
-   "narasi": "Yang nggak perlu: barang mewah dan baju bebas berlebihan. Lebih baik barang sederhana yang diberi nama.",
-   "id": 4,
-   "durasi": 3.0,
-   "ucapan": "Yang nggak perlu: barang mewah dan baju bebas berlebihan. Lebih baik barang sederhana yang diberi nama."
-  },
-  {
-   "tipe": "chat",
-   "item": [
-    [
-     "kiri",
-     "Boleh bawa HP?"
+  "judul": "Ep 71 — Barang wajib dibawa ke asrama",
+  "sampul": {
+    "ep": "EP 71",
+    "atas": [
+      "barang wajib"
     ],
-    [
-     "kanan",
-     "Aturannya beda tiap sekolah. Cek dulu."
-    ]
-   ],
-   "wajah": "mikir",
-   "maskot": "mikir",
-   "narasi": "Boleh bawa HP? Aturannya beda tiap sekolah. Cek dulu.",
-   "ucapan": "[curious] Boleh bawa HP? Aturannya beda tiap sekolah. Cek dulu.",
-   "id": 5,
-   "durasi": 3.0
+    "hl": "ke asrama",
+    "bawah": [
+      "& yang ternyata",
+      "nggak perlu"
+    ],
+    "stiker": "TARUNA",
+    "maskot": "senyum"
   },
-  {
-   "tipe": "stamp",
-   "teks": [
-    "beri nama"
-   ],
-   "hl": "di tiap barang",
-   "maskot": "hormat",
-   "narasi": "Beri nama di tiap barang, supaya tidak tertukar.",
-   "id": 6,
-   "durasi": 3.0,
-   "ucapan": "Beri nama di tiap barang, supaya tidak tertukar."
-  },
-  {
-   "tipe": "kuis",
-   "label": "TANYA KAMU",
-   "soal": "Barang apa yang paling berat kamu tinggalkan?",
-   "opsi": [
-    "HP",
-    "makanan favorit",
-    "baju bebas",
-    "bantal kesayangan"
-   ],
-   "kunci_kata": "komentar",
-   "maskot": "mikir",
-   "narasi": "Barang apa yang paling berat kamu tinggalkan? HP, makanan favorit, baju bebas, atau bantal kesayangan? Tulis di kolom komentar!",
-   "ucapan": "[curious] Barang apa yang paling berat kamu tinggalkan? HP, makanan favorit, baju bebas, atau bantal kesayangan? [excited] Tulis di kolom komentar!",
-   "id": 7,
-   "durasi": 3.0
-  },
-  {
-   "tipe": "cta",
-   "judul": "next: waspada calo",
-   "label": "episode 72",
-   "baris": [
-    "waspada calo",
-    "dijamin lulus"
-   ],
-   "stiker": "FOLLOW!",
-   "maskot": "hormat",
-   "narasi": "Next, waspada calo dijamin lulus. Follow ya!",
-   "ucapan": "Next, waspada calo dijamin lulus. [excited] Follow ya!",
-   "id": 8,
-   "durasi": 3.0
-  }
- ]
+  "adegan": [
+    {
+      "tipe": "hook",
+      "stiker": "TARUNA",
+      "teks": [
+        "barang wajib"
+      ],
+      "hl": "ke asrama",
+      "maskot": "senyum",
+      "narasi": "Barang wajib dibawa ke asrama, dan yang ternyata nggak perlu.",
+      "ucapan": "[curious] Barang wajib dibawa ke asrama, dan yang ternyata nggak perlu.",
+      "id": 1,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "kata",
+      "hl": [
+        "daftar",
+        "resmi"
+      ],
+      "maskot": "tegas",
+      "narasi": "Pertama, ikuti daftar resmi dari sekolah. Banyak perlengkapan biasanya sudah disediakan.",
+      "id": 2,
+      "durasi": 3.0,
+      "ucapan": "Pertama, ikuti daftar resmi dari sekolah. Banyak perlengkapan biasanya sudah disediakan."
+    },
+    {
+      "tipe": "checks",
+      "label": "biasanya berguna",
+      "item": [
+        "perlengkapan mandi",
+        "obat pribadi & resep",
+        "alat tulis",
+        "pakaian dalam cukup",
+        "semir & sikat sepatu"
+      ],
+      "maskot": "senyum",
+      "narasi": "Yang biasanya berguna: perlengkapan mandi, obat pribadi beserta resepnya, alat tulis, pakaian dalam yang cukup, serta semir dan sikat sepatu.",
+      "id": 3,
+      "durasi": 3.0,
+      "ucapan": "Yang biasanya berguna: perlengkapan mandi, obat pribadi beserta resepnya, alat tulis, pakaian dalam yang cukup, serta semir dan sikat sepatu."
+    },
+    {
+      "tipe": "vs",
+      "kiri": {
+        "judul": "NGGAK PERLU",
+        "item": [
+          "barang mewah",
+          "baju bebas berlebihan"
+        ]
+      },
+      "kanan": {
+        "judul": "LEBIH BAIK",
+        "item": [
+          "barang sederhana",
+          "diberi nama"
+        ]
+      },
+      "maskot": "mikir",
+      "narasi": "Yang nggak perlu: barang mewah dan baju bebas berlebihan. Lebih baik barang sederhana yang diberi nama.",
+      "id": 4,
+      "durasi": 3.0,
+      "ucapan": "Yang nggak perlu: barang mewah dan baju bebas berlebihan. Lebih baik barang sederhana yang diberi nama."
+    },
+    {
+      "tipe": "chat",
+      "item": [
+        [
+          "kiri",
+          "Boleh bawa HP?"
+        ],
+        [
+          "kanan",
+          "Aturannya beda tiap sekolah. Cek dulu."
+        ]
+      ],
+      "wajah": "mikir",
+      "maskot": "mikir",
+      "narasi": "Boleh bawa HP? Aturannya beda tiap sekolah. Cek dulu.",
+      "ucapan": "[curious] Boleh bawa HP? Aturannya beda tiap sekolah. Cek dulu.",
+      "id": 5,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "stamp",
+      "teks": [
+        "beri nama di tiap"
+      ],
+      "hl": "barang",
+      "maskot": "hormat",
+      "narasi": "Beri nama di tiap barang, supaya tidak tertukar.",
+      "id": 6,
+      "durasi": 3.0,
+      "ucapan": "Beri nama di tiap barang, supaya tidak tertukar."
+    },
+    {
+      "tipe": "kuis",
+      "label": "TANYA KAMU",
+      "soal": "Barang apa yang paling berat kamu tinggalkan?",
+      "opsi": [
+        "HP",
+        "makanan favorit",
+        "baju bebas",
+        "bantal kesayangan"
+      ],
+      "kunci_kata": "komentar",
+      "maskot": "mikir",
+      "narasi": "Barang apa yang paling berat kamu tinggalkan? HP, makanan favorit, baju bebas, atau bantal kesayangan? Tulis di kolom komentar!",
+      "ucapan": "[curious] Barang apa yang paling berat kamu tinggalkan? HP, makanan favorit, baju bebas, atau bantal kesayangan? [excited] Tulis di kolom komentar!",
+      "id": 7,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "cta",
+      "judul": "next: waspada calo",
+      "label": "episode 72",
+      "baris": [
+        "waspada calo",
+        "dijamin lulus"
+      ],
+      "stiker": "FOLLOW!",
+      "maskot": "hormat",
+      "narasi": "Next, waspada calo dijamin lulus. Follow ya!",
+      "ucapan": "Next, waspada calo dijamin lulus. [excited] Follow ya!",
+      "id": 8,
+      "durasi": 3.0
+    }
+  ]
 }
