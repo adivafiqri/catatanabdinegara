@@ -1,0 +1,155 @@
+{
+ "judul": "Ep 79 — Apel & baris-berbaris",
+ "sampul": {
+  "ep": "EP 79",
+  "atas": [
+   "apel tiap hari"
+  ],
+  "hl": "buat apa?",
+  "bawah": [
+   "latihan",
+   "karakter"
+  ],
+  "stiker": "TARUNA",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "TARUNA",
+   "teks": [
+    "apel tiap hari,"
+   ],
+   "hl": "buat apa?",
+   "maskot": "mikir",
+   "narasi": "Apel dan baris-berbaris tiap hari. Buat apa sih?",
+   "ucapan": "[curious] Apel dan baris-berbaris tiap hari. Buat apa sih?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "rutin"
+   ],
+   "maskot": "tegas",
+   "narasi": "Di banyak sekolah kedinasan, apel dilakukan rutin, misalnya pagi dan malam.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Di banyak sekolah kedinasan, apel dilakukan rutin, misalnya pagi dan malam."
+  },
+  {
+   "tipe": "checks",
+   "label": "yang dilatih",
+   "item": [
+    "disiplin waktu",
+    "kekompakan",
+    "sikap tubuh",
+    "ikuti aba-aba"
+   ],
+   "maskot": "tegas",
+   "narasi": "Yang dilatih: disiplin waktu, kekompakan, sikap tubuh, dan kemampuan mengikuti aba-aba.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Yang dilatih: disiplin waktu, kekompakan, sikap tubuh, dan kemampuan mengikuti aba-aba."
+  },
+  {
+   "tipe": "steps",
+   "judul": "aba-aba dasar",
+   "item": [
+    "siap, grak!",
+    "istirahat di tempat, grak!",
+    "hormat, grak!",
+    "lencang kanan, grak!"
+   ],
+   "maskot": "hormat",
+   "narasi": "Aba-aba dasarnya: siap grak, istirahat di tempat grak, hormat grak, dan lencang kanan grak.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Aba-aba dasarnya: siap grak, istirahat di tempat grak, hormat grak, dan lencang kanan grak."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Capek berdiri lama?"
+    ],
+    [
+     "kanan",
+     "Awalnya iya. Lama-lama terbiasa."
+    ]
+   ],
+   "wajah": "kaget",
+   "maskot": "kaget",
+   "narasi": "Capek berdiri lama? Awalnya iya. Lama-lama terbiasa.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Capek berdiri lama? Awalnya iya. Lama-lama terbiasa."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "DIKIRA",
+    "item": [
+     "cuma rutinitas"
+    ]
+   },
+   "kanan": {
+    "judul": "NYATANYA",
+    "item": [
+     "latihan karakter"
+    ]
+   },
+   "maskot": "senyum",
+   "narasi": "Banyak yang mengira cuma rutinitas. Nyatanya, ini latihan karakter.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Banyak yang mengira cuma rutinitas. Nyatanya, ini latihan karakter."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "kompak"
+   ],
+   "hl": "itu dilatih",
+   "maskot": "hormat",
+   "narasi": "Kompak itu dilatih, bukan bawaan.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Kompak itu dilatih, bukan bawaan."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu pernah jadi petugas upacara?",
+   "opsi": [
+    "pemimpin upacara",
+    "pengibar bendera",
+    "peserta saja",
+    "belum pernah"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu pernah jadi petugas upacara? Pemimpin upacara, pengibar bendera, peserta saja, atau belum pernah? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu pernah jadi petugas upacara? Pemimpin upacara, pengibar bendera, peserta saja, atau belum pernah? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: simulasi CAT",
+   "label": "episode 80",
+   "baris": [
+    "simulasi CAT",
+    "tampilan layar"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, simulasi CAT dan tampilan layarnya. Follow ya!",
+   "ucapan": "Next, simulasi CAT dan tampilan layarnya. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

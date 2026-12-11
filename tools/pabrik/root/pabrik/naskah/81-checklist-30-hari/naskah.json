@@ -1,0 +1,144 @@
+{
+ "judul": "Ep 81 — Checklist 30 hari sebelum daftar",
+ "sampul": {
+  "ep": "EP 81",
+  "atas": [
+   "30 hari"
+  ],
+  "hl": "sebelum daftar",
+  "bawah": [
+   "checklist",
+   "biar siap"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "30 hari"
+   ],
+   "hl": "sebelum daftar",
+   "maskot": "tegas",
+   "narasi": "Tiga puluh hari sebelum pendaftaran dibuka, cek hal-hal ini.",
+   "ucapan": "[curious] Tiga puluh hari sebelum pendaftaran dibuka, cek hal-hal ini.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "jadwal",
+   "label": "rencana 4 minggu",
+   "item": [
+    [
+     "minggu 1",
+     "cek NIK & KK"
+    ],
+    [
+     "minggu 2",
+     "scan dokumen"
+    ],
+    [
+     "minggu 3",
+     "foto & fisik"
+    ],
+    [
+     "minggu 4",
+     "tryout & pantau info"
+    ]
+   ],
+   "maskot": "senyum",
+   "narasi": "Rencana empat minggu: minggu pertama cek NIK dan KK, minggu kedua scan dokumen, minggu ketiga foto dan fisik, minggu keempat tryout dan pantau info.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Rencana empat minggu: minggu pertama cek NIK dan KK, minggu kedua scan dokumen, minggu ketiga foto dan fisik, minggu keempat tryout dan pantau info."
+  },
+  {
+   "tipe": "checks",
+   "label": "akun & dokumen",
+   "item": [
+    "NIK & KK valid",
+    "email & HP aktif",
+    "scan KTP/KIA, KK, ijazah",
+    "pas foto sesuai aturan"
+   ],
+   "maskot": "tegas",
+   "narasi": "Akun dan dokumen: NIK dan KK valid, email dan HP aktif, scan KTP atau KIA, KK, dan ijazah, serta pas foto sesuai aturan.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Akun dan dokumen: NIK dan KK valid, email dan HP aktif, scan KTP atau KIA, KK, dan ijazah, serta pas foto sesuai aturan."
+  },
+  {
+   "tipe": "checks",
+   "label": "fisik & latihan",
+   "item": [
+    "lari rutin",
+    "tidur teratur",
+    "tryout tiap minggu",
+    "catat nilaimu"
+   ],
+   "maskot": "senyum",
+   "narasi": "Fisik dan latihan: lari rutin, tidur teratur, tryout tiap minggu, dan catat nilaimu.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Fisik dan latihan: lari rutin, tidur teratur, tryout tiap minggu, dan catat nilaimu."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "pantau",
+    "resmi"
+   ],
+   "maskot": "mikir",
+   "narasi": "Pantau terus pengumuman resmi di SSCASN dan situs sekolah.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Pantau terus pengumuman resmi di SSCASN dan situs sekolah."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "jangan tunggu hari"
+   ],
+   "hl": "terakhir",
+   "maskot": "tegas",
+   "narasi": "Jangan tunggu hari terakhir untuk mendaftar.",
+   "ucapan": "[serious] Jangan tunggu hari terakhir untuk mendaftar.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Checklist mana yang belum beres?",
+   "opsi": [
+    "akun",
+    "dokumen",
+    "fisik",
+    "latihan soal"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Checklist mana yang belum beres? Akun, dokumen, fisik, atau latihan soal? Tulis di kolom komentar!",
+   "ucapan": "[curious] Checklist mana yang belum beres? Akun, dokumen, fisik, atau latihan soal? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: flashcard pakai AI",
+   "label": "episode 82",
+   "baris": [
+    "flashcard SKD",
+    "pakai AI"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, bikin flashcard SKD pakai AI. Follow ya!",
+   "ucapan": "Next, bikin flashcard SKD pakai AI. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

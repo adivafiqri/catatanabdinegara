@@ -1,0 +1,166 @@
+{
+ "judul": "Ep 77 — Pertanyaan ortu paling sering",
+ "sampul": {
+  "ep": "EP 77",
+  "atas": [
+   "pertanyaan ortu"
+  ],
+  "hl": "paling sering",
+  "bawah": [
+   "biaya, jarak,",
+   "masa depan"
+  ],
+  "stiker": "ORANG TUA",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "ORANG TUA",
+   "teks": [
+    "pertanyaan ortu"
+   ],
+   "hl": "paling sering",
+   "maskot": "senyum",
+   "narasi": "Pertanyaan orang tua yang paling sering soal sekolah kedinasan. Ini jawabannya.",
+   "ucapan": "[warm] Pertanyaan orang tua yang paling sering soal sekolah kedinasan. Ini jawabannya.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Kuliahnya benar-benar gratis?"
+    ],
+    [
+     "kanan",
+     "Biaya pendidikan umumnya ditanggung negara. Biaya persiapan tetap ada."
+    ]
+   ],
+   "wajah": "mikir",
+   "maskot": "mikir",
+   "narasi": "Kuliahnya benar-benar gratis? Biaya pendidikan umumnya ditanggung negara, tapi biaya persiapan tetap ada.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Kuliahnya benar-benar gratis? Biaya pendidikan umumnya ditanggung negara, tapi biaya persiapan tetap ada."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Anak saya aman di asrama?"
+    ],
+    [
+     "kanan",
+     "Kekerasan dilarang dan bisa dilaporkan."
+    ]
+   ],
+   "wajah": "tegas",
+   "maskot": "tegas",
+   "narasi": "Anak saya aman di asrama? Kekerasan dilarang dan bisa dilaporkan.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Anak saya aman di asrama? Kekerasan dilarang dan bisa dilaporkan."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Bisa pulang ke rumah?"
+    ],
+    [
+     "kanan",
+     "Ada waktu libur & pesiar. Aturannya beda tiap sekolah."
+    ]
+   ],
+   "wajah": "senyum",
+   "maskot": "senyum",
+   "narasi": "Bisa pulang ke rumah? Ada waktu libur dan pesiar. Aturannya beda tiap sekolah.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Bisa pulang ke rumah? Ada waktu libur dan pesiar. Aturannya beda tiap sekolah."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Lulus pasti kerja?"
+    ],
+    [
+     "kanan",
+     "Diusulkan jadi CPNS sesuai formasi & syarat."
+    ]
+   ],
+   "wajah": "mikir",
+   "maskot": "mikir",
+   "narasi": "Lulus pasti kerja? Lulusan diusulkan jadi CPNS sesuai formasi dan syarat, tidak otomatis.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Lulus pasti kerja? Lulusan diusulkan jadi CPNS sesuai formasi dan syarat, tidak otomatis."
+  },
+  {
+   "tipe": "checks",
+   "label": "peran orang tua",
+   "item": [
+    "dukung belajar & fisik",
+    "bantu siapkan dokumen",
+    "cek info resmi",
+    "jangan percaya calo"
+   ],
+   "maskot": "senyum",
+   "narasi": "Peran orang tua: dukung belajar dan fisik, bantu siapkan dokumen, cek info resmi, dan jangan percaya calo.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Peran orang tua: dukung belajar dan fisik, bantu siapkan dokumen, cek info resmi, dan jangan percaya calo."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "share ke"
+   ],
+   "hl": "orang tua",
+   "maskot": "hormat",
+   "narasi": "Share video ini ke orang tua kamu.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Share video ini ke orang tua kamu."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Pertanyaan ortumu yang paling sering?",
+   "opsi": [
+    "biaya",
+    "jarak",
+    "keamanan",
+    "masa depan"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Pertanyaan orang tuamu yang paling sering soal apa? Biaya, jarak, keamanan, atau masa depan? Tulis di kolom komentar!",
+   "ucapan": "[curious] Pertanyaan orang tuamu yang paling sering soal apa? Biaya, jarak, keamanan, atau masa depan? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: tes kesehatan",
+   "label": "episode 78",
+   "baris": [
+    "persiapan",
+    "tes kesehatan"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, persiapan tes kesehatan. Follow ya!",
+   "ucapan": "Next, persiapan tes kesehatan. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "judul": "Ep 87 — 7 hari sebelum SKD",
+ "sampul": {
+  "ep": "EP 87",
+  "atas": [
+   "7 hari"
+  ],
+  "hl": "sebelum SKD",
+  "bawah": [
+   "yang harus &",
+   "jangan"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "7 hari"
+   ],
+   "hl": "sebelum SKD",
+   "maskot": "tegas",
+   "narasi": "Tujuh hari sebelum SKD. Ini yang harus dan jangan dilakukan.",
+   "ucapan": "[serious] Tujuh hari sebelum SKD. Ini yang harus dan jangan dilakukan.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "jadwal",
+   "label": "rencana seminggu",
+   "item": [
+    [
+     "H-7",
+     "cek lokasi & sesi"
+    ],
+    [
+     "H-5",
+     "tryout terakhir"
+    ],
+    [
+     "H-3",
+     "ulang catatan"
+    ],
+    [
+     "H-1",
+     "siapkan dokumen"
+    ]
+   ],
+   "maskot": "tegas",
+   "narasi": "Rencananya: H min tujuh cek lokasi dan sesi, H min lima tryout terakhir, H min tiga ulang catatan, H min satu siapkan dokumen.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Rencananya: H min tujuh cek lokasi dan sesi, H min lima tryout terakhir, H min tiga ulang catatan, H min satu siapkan dokumen."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "LAKUKAN",
+    "item": [
+     "tryout ringan",
+     "ulang catatan",
+     "tidur teratur"
+    ]
+   },
+   "kanan": {
+    "judul": "JANGAN",
+    "item": [
+     "begadang",
+     "kejar materi baru",
+     "panik"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Lakukan: tryout ringan, ulang catatan, tidur teratur. Jangan: begadang, mengejar semua materi baru, dan panik.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Lakukan: tryout ringan, ulang catatan, tidur teratur. Jangan: begadang, mengejar semua materi baru, dan panik."
+  },
+  {
+   "tipe": "checks",
+   "label": "malam sebelum SKD",
+   "item": [
+    "kartu peserta tercetak",
+    "KTP atau KK asli",
+    "pakaian sesuai aturan",
+    "tidur cukup"
+   ],
+   "maskot": "tegas",
+   "narasi": "Malam sebelum SKD: kartu peserta sudah tercetak, KTP atau KK asli siap, pakaian sesuai aturan, dan tidur cukup.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Malam sebelum SKD: kartu peserta sudah tercetak, KTP atau KK asli siap, pakaian sesuai aturan, dan tidur cukup."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "sarapan"
+   ],
+   "maskot": "senyum",
+   "narasi": "Pagi harinya, jangan lupa sarapan secukupnya.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Pagi harinya, jangan lupa sarapan secukupnya."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "tenang itu"
+   ],
+   "hl": "strategi",
+   "maskot": "hormat",
+   "narasi": "Tenang itu strategi, bukan sekadar perasaan.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Tenang itu strategi, bukan sekadar perasaan."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Bagian SKD yang paling bikin deg-degan?",
+   "opsi": [
+    "TWK",
+    "TIU",
+    "TKP",
+    "waktunya"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Bagian SKD yang paling bikin deg-degan? TWK, TIU, TKP, atau waktunya? Tulis di kolom komentar!",
+   "ucapan": "[curious] Bagian SKD yang paling bikin deg-degan? TWK, TIU, TKP, atau waktunya? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: persaingan formasi",
+   "label": "episode 88",
+   "baris": [
+    "lihat persaingan",
+    "tahun lalu"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, cara lihat persaingan formasi tahun lalu. Follow ya!",
+   "ucapan": "Next, cara lihat persaingan formasi tahun lalu. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

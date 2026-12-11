@@ -1,0 +1,143 @@
+{
+ "judul": "Ep 86 — Momen paling berkesan jadi taruna",
+ "sampul": {
+  "ep": "EP 86",
+  "atas": [
+   "momen paling"
+  ],
+  "hl": "berkesan",
+  "bawah": [
+   "jadi",
+   "taruna"
+  ],
+  "stiker": "TARUNA",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "TARUNA",
+   "teks": [
+    "momen paling"
+   ],
+   "hl": "berkesan",
+   "maskot": "senyum",
+   "narasi": "Momen paling berkesan jadi taruna, apa ya?",
+   "ucapan": "[warm] Momen paling berkesan jadi taruna, apa ya?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "checks",
+   "label": "momen yang biasanya diingat",
+   "item": [
+    "pertama pakai seragam",
+    "pesiar pertama",
+    "dikunjungi keluarga",
+    "hari pelantikan"
+   ],
+   "maskot": "senyum",
+   "narasi": "Momen yang biasanya diingat: pertama pakai seragam, pesiar pertama, dikunjungi keluarga, dan hari pelantikan.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Momen yang biasanya diingat: pertama pakai seragam, pesiar pertama, dikunjungi keluarga, dan hari pelantikan."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Paling bikin terharu?"
+    ],
+    [
+     "kanan",
+     "Saat orang tua datang di hari pelantikan."
+    ]
+   ],
+   "wajah": "senyum",
+   "maskot": "senyum",
+   "narasi": "Yang paling bikin terharu? Saat orang tua datang di hari pelantikan.",
+   "ucapan": "[warm] Yang paling bikin terharu? Saat orang tua datang di hari pelantikan.",
+   "id": 3,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "teman",
+    "seangkatan"
+   ],
+   "maskot": "senyum",
+   "narasi": "Teman seangkatan sering jadi seperti saudara, karena susah senang dilalui bareng.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Teman seangkatan sering jadi seperti saudara, karena susah senang dilalui bareng."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "AWALNYA",
+    "item": [
+     "capek",
+     "kangen rumah"
+    ]
+   },
+   "kanan": {
+    "judul": "AKHIRNYA",
+    "item": [
+     "bangga",
+     "lebih dewasa"
+    ]
+   },
+   "maskot": "hormat",
+   "narasi": "Awalnya capek dan kangen rumah. Akhirnya bangga dan lebih dewasa.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Awalnya capek dan kangen rumah. Akhirnya bangga dan lebih dewasa."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "nikmati"
+   ],
+   "hl": "prosesnya",
+   "maskot": "hormat",
+   "narasi": "Nikmati prosesnya, nanti jadi cerita seumur hidup.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Nikmati prosesnya, nanti jadi cerita seumur hidup."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Momen apa yang paling kamu tunggu?",
+   "opsi": [
+    "pakai seragam",
+    "pesiar",
+    "pelantikan",
+    "penempatan"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Momen apa yang paling kamu tunggu? Pakai seragam, pesiar, pelantikan, atau penempatan? Tulis di kolom komentar!",
+   "ucapan": "[curious] Momen apa yang paling kamu tunggu? Pakai seragam, pesiar, pelantikan, atau penempatan? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: 7 hari sebelum SKD",
+   "label": "episode 87",
+   "baris": [
+    "7 hari",
+    "sebelum SKD"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, tujuh hari sebelum SKD. Follow ya!",
+   "ucapan": "Next, tujuh hari sebelum SKD. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

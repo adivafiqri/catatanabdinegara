@@ -1,0 +1,134 @@
+{
+ "judul": "Ep 93 — Hari H SKD: bawa apa, datang jam berapa",
+ "sampul": {
+  "ep": "EP 93",
+  "atas": [
+   "hari H SKD"
+  ],
+  "hl": "bawa apa?",
+  "bawah": [
+   "& datang",
+   "jam berapa"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "hari H SKD:"
+   ],
+   "hl": "bawa apa?",
+   "maskot": "tegas",
+   "narasi": "Hari H SKD: bawa apa, datang jam berapa?",
+   "ucapan": "[curious] Hari H SKD: bawa apa, datang jam berapa?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "big",
+   "label": "hadir paling lambat",
+   "angka": "60 menit",
+   "sub": "sebelum sesi, atau sesuai instansi",
+   "maskot": "kaget",
+   "narasi": "Tahun ini peserta wajib hadir paling lambat enam puluh menit sebelum sesi, atau sesuai ketentuan instansi.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Tahun ini peserta wajib hadir paling lambat enam puluh menit sebelum sesi, atau sesuai ketentuan instansi."
+  },
+  {
+   "tipe": "checks",
+   "label": "wajib dibawa",
+   "item": [
+    "e-KTP asli atau KIA",
+    "atau KK sesuai ketentuan",
+    "kartu peserta ujian"
+   ],
+   "maskot": "tegas",
+   "narasi": "Yang wajib dibawa: e-KTP asli atau KIA bagi yang belum tujuh belas tahun, atau KK sesuai ketentuan, dan kartu peserta ujian.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Yang wajib dibawa: e-KTP asli atau KIA bagi yang belum tujuh belas tahun, atau KK sesuai ketentuan, dan kartu peserta ujian."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "DILARANG",
+    "item": [
+     "kaos, jeans",
+     "sandal"
+    ]
+   },
+   "kanan": {
+    "judul": "PAKAI",
+    "item": [
+     "pakaian rapi",
+     "sesuai aturan"
+    ]
+   },
+   "maskot": "tegas",
+   "narasi": "Dilarang pakai kaos, celana jeans, atau sandal. Pakai pakaian rapi sesuai aturan panitia.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Dilarang pakai kaos, celana jeans, atau sandal. Pakai pakaian rapi sesuai aturan panitia."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "PIN",
+    "registrasi"
+   ],
+   "maskot": "kaget",
+   "narasi": "PIN registrasi ditutup lima menit sebelum sesi. Telat, kamu bisa tidak boleh ujian.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "PIN registrasi ditutup lima menit sebelum sesi. Telat, kamu bisa tidak boleh ujian."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "datang lebih"
+   ],
+   "hl": "awal!",
+   "maskot": "hormat",
+   "narasi": "Datang lebih awal, biar tenang.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Datang lebih awal, biar tenang."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu biasanya datang ujian...",
+   "opsi": [
+    "1 jam sebelum",
+    "30 menit sebelum",
+    "mepet",
+    "telat"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu biasanya datang ujian satu jam sebelum, tiga puluh menit sebelum, mepet, atau telat? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu biasanya datang ujian satu jam sebelum, tiga puluh menit sebelum, mepet, atau telat? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: nilai SKD langsung keluar",
+   "label": "episode 94",
+   "baris": [
+    "nilai SKD",
+    "cara bacanya"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, nilai SKD langsung keluar, cara bacanya. Follow ya!",
+   "ucapan": "Next, nilai SKD langsung keluar, cara bacanya. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

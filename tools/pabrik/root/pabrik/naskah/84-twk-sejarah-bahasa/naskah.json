@@ -1,0 +1,135 @@
+{
+ "judul": "Ep 84 — Latihan TWK: sejarah & bahasa negara",
+ "sampul": {
+  "ep": "EP 84",
+  "atas": [
+   "latihan TWK"
+  ],
+  "hl": "sejarah",
+  "bawah": [
+   "& bahasa",
+   "negara"
+  ],
+  "stiker": "LATIHAN!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "LATIHAN!",
+   "teks": [
+    "soal TWK"
+   ],
+   "hl": "sejarah",
+   "maskot": "mikir",
+   "narasi": "Soal TWK sejarah dan bahasa negara. Siap?",
+   "ucapan": "[curious] Soal TWK sejarah dan bahasa negara. Siap?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "bahasa",
+    "negara"
+   ],
+   "maskot": "tegas",
+   "narasi": "Bahasa negara diatur di UUD 1945 Pasal 36: bahasa negara ialah Bahasa Indonesia.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Bahasa negara diatur di UUD 1945 Pasal 36: bahasa negara ialah Bahasa Indonesia."
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TWK",
+   "soal": "Ikrar Sumpah Pemuda dibacakan tahun...",
+   "opsi": [
+    "1908",
+    "1928",
+    "1945",
+    "1966"
+   ],
+   "jawab": 1,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal satu. Ikrar Sumpah Pemuda dibacakan tahun? Seribu sembilan ratus delapan, dua puluh delapan, empat puluh lima, atau enam puluh enam? Jawabannya: B, seribu sembilan ratus dua puluh delapan.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Soal satu. Ikrar Sumpah Pemuda dibacakan tahun? Seribu sembilan ratus delapan, dua puluh delapan, empat puluh lima, atau enam puluh enam? Jawabannya: B, seribu sembilan ratus dua puluh delapan."
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TWK",
+   "soal": "Naskah Proklamasi diketik oleh...",
+   "opsi": [
+    "Soekarno",
+    "Sayuti Melik",
+    "Moh. Hatta",
+    "Ahmad Soebardjo"
+   ],
+   "jawab": 1,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal dua. Naskah Proklamasi diketik oleh? Soekarno, Sayuti Melik, Mohammad Hatta, atau Ahmad Soebardjo? Jawabannya: B, Sayuti Melik.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Soal dua. Naskah Proklamasi diketik oleh? Soekarno, Sayuti Melik, Mohammad Hatta, atau Ahmad Soebardjo? Jawabannya: B, Sayuti Melik."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "Budi",
+    "Utomo"
+   ],
+   "maskot": "senyum",
+   "narasi": "Hari Kebangkitan Nasional diperingati tiap dua puluh Mei, dari berdirinya Budi Utomo tahun seribu sembilan ratus delapan.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Hari Kebangkitan Nasional diperingati tiap dua puluh Mei, dari berdirinya Budi Utomo tahun seribu sembilan ratus delapan."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "hafalkan"
+   ],
+   "hl": "tanggalnya",
+   "maskot": "hormat",
+   "narasi": "Hafalkan tanggalnya, tapi pahami juga maknanya.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Hafalkan tanggalnya, tapi pahami juga maknanya."
+  },
+  {
+   "tipe": "kuis",
+   "label": "GILIRAN KAMU",
+   "soal": "Sumpah Pemuda butir ketiga: menjunjung bahasa...",
+   "opsi": [
+    "daerah",
+    "persatuan",
+    "nasional",
+    "negara"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Giliran kamu. Sumpah Pemuda butir ketiga: menjunjung bahasa apa? Daerah, persatuan, nasional, atau negara? Tulis jawabanmu di kolom komentar!",
+   "ucapan": "[curious] Giliran kamu. Sumpah Pemuda butir ketiga: menjunjung bahasa apa? Daerah, persatuan, nasional, atau negara? [excited] Tulis jawabanmu di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: jawab komentar",
+   "label": "episode 85",
+   "baris": [
+    "jawab",
+    "komentar #1"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, jawab komentar edisi pertama. Follow ya!",
+   "ucapan": "Next, jawab komentar edisi pertama. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

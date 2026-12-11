@@ -1,0 +1,141 @@
+{
+ "judul": "Ep 91 — Kesalahan isi formulir yang bikin TMS",
+ "sampul": {
+  "ep": "EP 91",
+  "atas": [
+   "salah isi"
+  ],
+  "hl": "bisa TMS!",
+  "bawah": [
+   "hindari",
+   "kesalahan ini"
+  ],
+  "stiker": "AWAS!",
+  "maskot": "kaget"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "AWAS!",
+   "teks": [
+    "salah isi"
+   ],
+   "hl": "bisa TMS!",
+   "maskot": "kaget",
+   "narasi": "Salah isi formulir bisa bikin TMS. Hindari ini!",
+   "ucapan": "[serious] Salah isi formulir bisa bikin TMS. [excited] Hindari ini!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "tidak",
+    "memenuhi",
+    "syarat"
+   ],
+   "maskot": "tegas",
+   "narasi": "TMS artinya tidak memenuhi syarat di seleksi administrasi.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "TMS artinya tidak memenuhi syarat di seleksi administrasi."
+  },
+  {
+   "tipe": "checks",
+   "label": "kesalahan yang sering",
+   "item": [
+    "foto tidak sesuai aturan",
+    "dokumen buram/terpotong",
+    "salah unggah dokumen",
+    "data beda dengan KTP",
+    "nilai di bawah syarat"
+   ],
+   "maskot": "kaget",
+   "narasi": "Kesalahan yang sering: foto tidak sesuai aturan, dokumen buram atau terpotong, salah unggah dokumen, data beda dengan KTP, dan nilai di bawah syarat.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Kesalahan yang sering: foto tidak sesuai aturan, dokumen buram atau terpotong, salah unggah dokumen, data beda dengan KTP, dan nilai di bawah syarat."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "BURAM",
+    "item": [
+     "foto miring",
+     "gelap"
+    ]
+   },
+   "kanan": {
+    "judul": "JELAS",
+    "item": [
+     "scan rapi",
+     "terbaca"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Hindari foto miring dan gelap. Pakai scan yang rapi dan terbaca.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Hindari foto miring dan gelap. Pakai scan yang rapi dan terbaca."
+  },
+  {
+   "tipe": "steps",
+   "judul": "sebelum submit",
+   "item": [
+    "cocokkan data dengan KTP",
+    "buka ulang tiap file",
+    "cek syarat nilai",
+    "minta orang lain cek"
+   ],
+   "maskot": "tegas",
+   "narasi": "Sebelum submit: cocokkan data dengan KTP, buka ulang tiap file, cek syarat nilai, dan minta orang lain ikut mengecek.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Sebelum submit: cocokkan data dengan KTP, buka ulang tiap file, cek syarat nilai, dan minta orang lain ikut mengecek."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "teliti sebelum"
+   ],
+   "hl": "submit",
+   "maskot": "hormat",
+   "narasi": "Teliti sebelum submit, karena data tidak bisa diubah.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Teliti sebelum submit, karena data tidak bisa diubah."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu tipe yang mana?",
+   "opsi": [
+    "cek berkali-kali",
+    "sekali cek kirim",
+    "minta tolong teman",
+    "deg-degan terus"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu tipe yang mana? Cek berkali-kali, sekali cek langsung kirim, minta tolong teman, atau deg-degan terus? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu tipe yang mana? Cek berkali-kali, sekali cek langsung kirim, minta tolong teman, atau deg-degan terus? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: MS, TMS & sanggah",
+   "label": "episode 92",
+   "baris": [
+    "MS, TMS",
+    "& masa sanggah"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, MS, TMS, dan masa sanggah. Follow ya!",
+   "ucapan": "Next, MS, TMS, dan masa sanggah. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

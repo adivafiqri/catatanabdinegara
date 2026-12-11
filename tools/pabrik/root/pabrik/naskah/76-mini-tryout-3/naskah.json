@@ -1,0 +1,228 @@
+{
+ "judul": "Ep 76 — Mini tryout #3 (10 soal)",
+ "sampul": {
+  "ep": "EP 76",
+  "atas": [
+   "mini tryout #3"
+  ],
+  "hl": "10 soal",
+  "bawah": [
+   "jawab di",
+   "komentar!"
+  ],
+  "stiker": "TRYOUT",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "TRYOUT",
+   "teks": [
+    "mini tryout #3:"
+   ],
+   "hl": "10 soal!",
+   "maskot": "tegas",
+   "narasi": "Mini tryout ketiga: sepuluh soal. Siapkan kertas, catat jawabanmu!",
+   "ucapan": "[excited] Mini tryout ketiga: sepuluh soal. Siapkan kertas, catat jawabanmu!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 1/10",
+   "soal": "Bunyi sila ketiga Pancasila...",
+   "opsi": [
+    "Ketuhanan YME",
+    "Kemanusiaan",
+    "Persatuan Indonesia",
+    "Kerakyatan"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Satu. Bunyi sila ketiga Pancasila? Ketuhanan Yang Maha Esa, kemanusiaan, persatuan Indonesia, atau kerakyatan?",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Satu. Bunyi sila ketiga Pancasila? Ketuhanan Yang Maha Esa, kemanusiaan, persatuan Indonesia, atau kerakyatan?"
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 2/10",
+   "soal": "Hari Sumpah Pemuda diperingati tiap tanggal...",
+   "opsi": [
+    "28 Oktober",
+    "20 Mei",
+    "10 November",
+    "1 Oktober"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Dua. Hari Sumpah Pemuda diperingati tiap tanggal? Dua puluh delapan Oktober, dua puluh Mei, sepuluh November, atau satu Oktober?",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Dua. Hari Sumpah Pemuda diperingati tiap tanggal? Dua puluh delapan Oktober, dua puluh Mei, sepuluh November, atau satu Oktober?"
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 3/10",
+   "soal": "Lagu kebangsaan Indonesia...",
+   "opsi": [
+    "Garuda Pancasila",
+    "Indonesia Raya",
+    "Tanah Airku",
+    "Bagimu Negeri"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Tiga. Lagu kebangsaan Indonesia? Garuda Pancasila, Indonesia Raya, Tanah Airku, atau Bagimu Negeri?",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Tiga. Lagu kebangsaan Indonesia? Garuda Pancasila, Indonesia Raya, Tanah Airku, atau Bagimu Negeri?"
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 4/10",
+   "soal": "3, 7, 11, 15, ...",
+   "opsi": [
+    "17",
+    "18",
+    "19",
+    "21"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Empat. Tiga, tujuh, sebelas, lima belas. Berikutnya? Tujuh belas, delapan belas, sembilan belas, atau dua puluh satu?",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Empat. Tiga, tujuh, sebelas, lima belas. Berikutnya? Tujuh belas, delapan belas, sembilan belas, atau dua puluh satu?"
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 5/10",
+   "soal": "Persamaan kata AKURAT...",
+   "opsi": [
+    "tepat",
+    "cepat",
+    "rapi",
+    "kuat"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Lima. Persamaan kata akurat? Tepat, cepat, rapi, atau kuat?",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Lima. Persamaan kata akurat? Tepat, cepat, rapi, atau kuat?"
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 6/10",
+   "soal": "15% dari 200 = ...",
+   "opsi": [
+    "15",
+    "20",
+    "25",
+    "30"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Enam. Lima belas persen dari dua ratus? Lima belas, dua puluh, dua puluh lima, atau tiga puluh?",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Enam. Lima belas persen dari dua ratus? Lima belas, dua puluh, dua puluh lima, atau tiga puluh?"
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 7/10",
+   "soal": "PENA : MENULIS = GUNTING : ...",
+   "opsi": [
+    "kertas",
+    "memotong",
+    "tajam",
+    "besi"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Tujuh. Pena berbanding menulis, sama dengan gunting berbanding? Kertas, memotong, tajam, atau besi?",
+   "id": 8,
+   "durasi": 3.0,
+   "ucapan": "Tujuh. Pena berbanding menulis, sama dengan gunting berbanding? Kertas, memotong, tajam, atau besi?"
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 8/10",
+   "soal": "Semua taruna disiplin. Rio taruna. Maka...",
+   "opsi": [
+    "Rio disiplin",
+    "Rio tidak disiplin",
+    "Rio mungkin disiplin",
+    "tidak dapat disimpulkan"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Delapan. Semua taruna disiplin. Rio taruna. Maka? Rio disiplin, Rio tidak disiplin, Rio mungkin disiplin, atau tidak dapat disimpulkan?",
+   "id": 9,
+   "durasi": 3.0,
+   "ucapan": "Delapan. Semua taruna disiplin. Rio taruna. Maka? Rio disiplin, Rio tidak disiplin, Rio mungkin disiplin, atau tidak dapat disimpulkan?"
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 9/10",
+   "soal": "Rekan satu tim sering telat menyetor tugas. Kamu...",
+   "opsi": [
+    "laporkan langsung",
+    "kerjakan bagiannya",
+    "ajak bicara baik-baik",
+    "biarkan saja"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Sembilan. Rekan satu tim sering telat menyetor tugas. Laporkan langsung, kerjakan bagiannya, ajak bicara baik-baik, atau biarkan saja?",
+   "id": 10,
+   "durasi": 3.0,
+   "ucapan": "Sembilan. Rekan satu tim sering telat menyetor tugas. Laporkan langsung, kerjakan bagiannya, ajak bicara baik-baik, atau biarkan saja?"
+  },
+  {
+   "tipe": "kuis",
+   "label": "SOAL 10/10",
+   "soal": "Warga marah karena layanan lambat. Kamu...",
+   "opsi": [
+    "balas dengan tegas",
+    "diam saja",
+    "dengarkan & jelaskan",
+    "suruh datang besok"
+   ],
+   "tanpa_stiker": true,
+   "maskot": "mikir",
+   "narasi": "Sepuluh. Warga marah karena layanan lambat. Balas dengan tegas, diam saja, dengarkan dan jelaskan, atau suruh datang besok?",
+   "id": 11,
+   "durasi": 3.0,
+   "ucapan": "Sepuluh. Warga marah karena layanan lambat. Balas dengan tegas, diam saja, dengarkan dan jelaskan, atau suruh datang besok?"
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "tulis jawabanmu"
+   ],
+   "hl": "di komentar!",
+   "maskot": "hormat",
+   "narasi": "Tulis sepuluh jawabanmu di kolom komentar. Kunci jawaban kami sematkan di komentar!",
+   "ucapan": "[excited] Tulis sepuluh jawabanmu di kolom komentar. Kunci jawaban kami sematkan di komentar!",
+   "id": 12,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: pertanyaan ortu",
+   "label": "episode 77",
+   "baris": [
+    "pertanyaan ortu",
+    "paling sering"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, pertanyaan orang tua yang paling sering. Follow ya!",
+   "ucapan": "Next, pertanyaan orang tua yang paling sering. [excited] Follow ya!",
+   "id": 13,
+   "durasi": 3.0
+  }
+ ]
+}

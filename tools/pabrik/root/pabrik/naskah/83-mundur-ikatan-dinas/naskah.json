@@ -1,0 +1,150 @@
+{
+ "judul": "Ep 83 — Mundur dari ikatan dinas: konsekuensinya",
+ "sampul": {
+  "ep": "EP 83",
+  "atas": [
+   "ikatan dinas"
+  ],
+  "hl": "mau mundur?",
+  "bawah": [
+   "ini",
+   "konsekuensinya"
+  ],
+  "stiker": "PENTING!",
+  "maskot": "kaget"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "PENTING!",
+   "teks": [
+    "ikatan dinas,"
+   ],
+   "hl": "mau mundur?",
+   "maskot": "kaget",
+   "narasi": "Sudah terikat dinas, lalu mau mundur? Ini konsekuensinya.",
+   "ucapan": "[curious] Sudah terikat dinas, lalu mau mundur? [serious] Ini konsekuensinya.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "wajib",
+    "kerja"
+   ],
+   "maskot": "tegas",
+   "narasi": "Ikatan dinas artinya wajib bekerja di instansi dalam periode tertentu setelah lulus.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Ikatan dinas artinya wajib bekerja di instansi dalam periode tertentu setelah lulus."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "ganti",
+    "rugi"
+   ],
+   "maskot": "kaget",
+   "narasi": "Kalau mundur sebelum masa ikatan dinas selesai, umumnya ada ganti rugi yang harus dibayar.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Kalau mundur sebelum masa ikatan dinas selesai, umumnya ada ganti rugi yang harus dibayar."
+  },
+  {
+   "tipe": "card",
+   "label": "contoh: Poltek SSN",
+   "ikon": "21-ikon-dokumen-syarat",
+   "baris": [
+    "sisa ikatan dinas",
+    "dibagi total"
+   ],
+   "sub": [
+    "dikali 2x biaya didik"
+   ],
+   "maskot": "mikir",
+   "narasi": "Contohnya di Poltek SSN: ganti ruginya dihitung dari sisa ikatan dinas dibagi total ikatan dinas, dikali dua kali biaya pendidikan.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Contohnya di Poltek SSN: ganti ruginya dihitung dari sisa ikatan dinas dibagi total ikatan dinas, dikali dua kali biaya pendidikan."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "TIDAK KENA",
+    "item": [
+     "tidak diangkat CPNS",
+     "pindah karena tugas"
+    ]
+   },
+   "kanan": {
+    "judul": "WAJIB BAYAR",
+    "item": [
+     "mundur sendiri",
+     "pindah inisiatif sendiri"
+    ]
+   },
+   "maskot": "tegas",
+   "narasi": "Contoh di PKN STAN: tidak diangkat jadi CPNS atau pindah karena ditugaskan, tidak kena ganti rugi. Mundur atau pindah atas inisiatif sendiri, wajib bayar.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Contoh di PKN STAN: tidak diangkat jadi CPNS atau pindah karena ditugaskan, tidak kena ganti rugi. Mundur atau pindah atas inisiatif sendiri, wajib bayar."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "beda",
+    "instansi"
+   ],
+   "maskot": "mikir",
+   "narasi": "Rumus dan besarnya beda tiap instansi, jadi cek aturan sekolahmu.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Rumus dan besarnya beda tiap instansi, jadi cek aturan sekolahmu."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "baca perjanjian"
+   ],
+   "hl": "dulu!",
+   "maskot": "hormat",
+   "narasi": "Baca perjanjian ikatan dinas dulu, sebelum tanda tangan.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Baca perjanjian ikatan dinas dulu, sebelum tanda tangan."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Menurutmu, aturan ganti rugi ini...",
+   "opsi": [
+    "adil",
+    "terlalu berat",
+    "perlu dijelaskan sejak awal",
+    "belum tahu"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Menurutmu, aturan ganti rugi ini adil, terlalu berat, perlu dijelaskan sejak awal, atau belum tahu? Tulis di kolom komentar!",
+   "ucapan": "[curious] Menurutmu, aturan ganti rugi ini adil, terlalu berat, perlu dijelaskan sejak awal, atau belum tahu? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: TWK sejarah",
+   "label": "episode 84",
+   "baris": [
+    "latihan TWK",
+    "sejarah & bahasa"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TWK sejarah dan bahasa negara. Follow ya!",
+   "ucapan": "Next, latihan TWK sejarah dan bahasa negara. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

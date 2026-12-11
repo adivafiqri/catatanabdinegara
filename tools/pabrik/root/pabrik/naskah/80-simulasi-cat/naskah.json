@@ -1,0 +1,139 @@
+{
+ "judul": "Ep 80 — Simulasi CAT: tampilan layar",
+ "sampul": {
+  "ep": "EP 80",
+  "atas": [
+   "ujian SKD"
+  ],
+  "hl": "pakai CAT",
+  "bawah": [
+   "tampilan",
+   "layarnya"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "ujian SKD"
+   ],
+   "hl": "pakai CAT",
+   "maskot": "mikir",
+   "narasi": "Ujian SKD pakai CAT. Layarnya seperti apa?",
+   "ucapan": "[curious] Ujian SKD pakai CAT. Layarnya seperti apa?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "komputer"
+   ],
+   "maskot": "senyum",
+   "narasi": "CAT artinya tes berbasis komputer. Soal tampil di layar, kamu klik jawabannya.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "CAT artinya tes berbasis komputer. Soal tampil di layar, kamu klik jawabannya."
+  },
+  {
+   "tipe": "big",
+   "label": "SKD",
+   "angka": "110 soal",
+   "sub": "dalam 100 menit",
+   "maskot": "kaget",
+   "narasi": "SKD berisi seratus sepuluh soal dalam seratus menit.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "SKD berisi seratus sepuluh soal dalam seratus menit."
+  },
+  {
+   "tipe": "checks",
+   "label": "di layar biasanya ada",
+   "item": [
+    "sisa waktu",
+    "daftar nomor soal",
+    "pilihan jawaban",
+    "tombol pindah soal"
+   ],
+   "maskot": "mikir",
+   "narasi": "Di layar biasanya ada sisa waktu, daftar nomor soal, pilihan jawaban, dan tombol untuk pindah soal.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Di layar biasanya ada sisa waktu, daftar nomor soal, pilihan jawaban, dan tombol untuk pindah soal."
+  },
+  {
+   "tipe": "steps",
+   "judul": "tips navigasi",
+   "item": [
+    "kerjakan yang mudah dulu",
+    "lompat lewat nomor soal",
+    "cek yang belum terjawab",
+    "pantau sisa waktu"
+   ],
+   "maskot": "tegas",
+   "narasi": "Tips navigasi: kerjakan yang mudah dulu, lompat lewat nomor soal, cek yang belum terjawab, dan pantau sisa waktu.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Tips navigasi: kerjakan yang mudah dulu, lompat lewat nomor soal, cek yang belum terjawab, dan pantau sisa waktu."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "nilai",
+    "langsung"
+   ],
+   "maskot": "kaget",
+   "narasi": "Setelah selesai, nilai langsung muncul di layar.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Setelah selesai, nilai langsung muncul di layar."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "coba latihan"
+   ],
+   "hl": "simulasi",
+   "maskot": "hormat",
+   "narasi": "Biasakan coba latihan simulasi CAT, supaya nggak kaget.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Biasakan coba latihan simulasi CAT, supaya nggak kaget."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu pernah coba simulasi CAT?",
+   "opsi": [
+    "sering",
+    "sekali dua kali",
+    "belum pernah",
+    "nggak tahu caranya"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu pernah coba simulasi CAT? Sering, sekali dua kali, belum pernah, atau nggak tahu caranya? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu pernah coba simulasi CAT? Sering, sekali dua kali, belum pernah, atau nggak tahu caranya? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: checklist 30 hari",
+   "label": "episode 81",
+   "baris": [
+    "checklist 30 hari",
+    "sebelum daftar"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, checklist tiga puluh hari sebelum daftar. Follow ya!",
+   "ucapan": "Next, checklist tiga puluh hari sebelum daftar. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}
