@@ -1,0 +1,163 @@
+{
+ "judul": "Ep 85 — Jawab komentar #1",
+ "sampul": {
+  "ep": "EP 85",
+  "atas": [
+   "jawab komentar"
+  ],
+  "hl": "edisi #1",
+  "bawah": [
+   "pertanyaan",
+   "yang sering masuk"
+  ],
+  "stiker": "Q&A",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "Q&A",
+   "teks": [
+    "jawab komentar"
+   ],
+   "hl": "edisi #1",
+   "maskot": "senyum",
+   "narasi": "Jawab komentar edisi pertama. Ini pertanyaan yang sering ditanyakan.",
+   "ucapan": "[excited] Jawab komentar edisi pertama. Ini pertanyaan yang sering ditanyakan.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Boleh daftar dua sekolah sekaligus?"
+    ],
+    [
+     "kanan",
+     "Tidak. Hanya satu sekolah dan satu prodi."
+    ]
+   ],
+   "wajah": "tegas",
+   "maskot": "tegas",
+   "narasi": "Boleh daftar dua sekolah sekaligus? Tidak. Hanya satu sekolah dan satu program studi.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Boleh daftar dua sekolah sekaligus? Tidak. Hanya satu sekolah dan satu program studi."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Pakai kacamata bisa daftar?"
+    ],
+    [
+     "kanan",
+     "Tergantung sekolah. Ada yang memberi toleransi minus."
+    ]
+   ],
+   "wajah": "mikir",
+   "maskot": "mikir",
+   "narasi": "Pakai kacamata bisa daftar? Tergantung sekolah. Ada yang memberi toleransi minus.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Pakai kacamata bisa daftar? Tergantung sekolah. Ada yang memberi toleransi minus."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Lulusan tahun lalu boleh?"
+    ],
+    [
+     "kanan",
+     "Banyak sekolah boleh. Cek batas usia & tahun lulus."
+    ]
+   ],
+   "wajah": "senyum",
+   "maskot": "senyum",
+   "narasi": "Lulusan tahun lalu boleh daftar? Banyak sekolah boleh. Cek batas usia dan tahun lulusnya.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Lulusan tahun lalu boleh daftar? Banyak sekolah boleh. Cek batas usia dan tahun lulusnya."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Daftarnya bayar?"
+    ],
+    [
+     "kanan",
+     "Ada sekolah yang minta biaya PNBP. Bayar lewat jalur resmi."
+    ]
+   ],
+   "wajah": "tegas",
+   "maskot": "tegas",
+   "narasi": "Daftarnya bayar? Ada sekolah yang meminta biaya PNBP. Bayar hanya lewat jalur resmi.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Daftarnya bayar? Ada sekolah yang meminta biaya PNBP. Bayar hanya lewat jalur resmi."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "cek",
+    "resmi"
+   ],
+   "maskot": "mikir",
+   "narasi": "Semua jawaban ini tetap cek ulang di pengumuman resmi tiap tahun.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Semua jawaban ini tetap cek ulang di pengumuman resmi tiap tahun."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "tanya aja"
+   ],
+   "hl": "di komentar",
+   "maskot": "hormat",
+   "narasi": "Masih bingung? Tanya aja di komentar, nanti kami jawab di edisi berikutnya.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Masih bingung? Tanya aja di komentar, nanti kami jawab di edisi berikutnya."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Topik apa yang mau dibahas berikutnya?",
+   "opsi": [
+    "syarat",
+    "tes fisik",
+    "kehidupan taruna",
+    "latihan soal"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Topik apa yang mau dibahas berikutnya? Syarat, tes fisik, kehidupan taruna, atau latihan soal? Tulis di kolom komentar!",
+   "ucapan": "[curious] Topik apa yang mau dibahas berikutnya? Syarat, tes fisik, kehidupan taruna, atau latihan soal? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: momen berkesan",
+   "label": "episode 86",
+   "baris": [
+    "momen berkesan",
+    "jadi taruna"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, momen paling berkesan jadi taruna. Follow ya!",
+   "ucapan": "Next, momen paling berkesan jadi taruna. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

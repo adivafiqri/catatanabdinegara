@@ -1,0 +1,160 @@
+{
+ "judul": "Ep 78 — Persiapan tes kesehatan",
+ "sampul": {
+  "ep": "EP 78",
+  "atas": [
+   "tes kesehatan"
+  ],
+  "hl": "persiapannya",
+  "bawah": [
+   "yang masih bisa",
+   "dibenahi"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "tes kesehatan:"
+   ],
+   "hl": "persiapannya",
+   "maskot": "tegas",
+   "narasi": "Tes kesehatan: apa yang masih bisa dibenahi dari sekarang?",
+   "ucapan": "[curious] Tes kesehatan: apa yang masih bisa dibenahi dari sekarang?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "beda",
+    "tiap",
+    "sekolah"
+   ],
+   "maskot": "mikir",
+   "narasi": "Standar kesehatan beda tiap sekolah, jadi baca syaratnya dulu.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Standar kesehatan beda tiap sekolah, jadi baca syaratnya dulu."
+  },
+  {
+   "tipe": "checks",
+   "label": "yang sering dicek",
+   "item": [
+    "mata & buta warna",
+    "gigi",
+    "tinggi & berat badan",
+    "tekanan darah",
+    "bebas narkoba"
+   ],
+   "maskot": "tegas",
+   "narasi": "Yang sering dicek: mata dan buta warna, gigi, tinggi dan berat badan, tekanan darah, dan bebas narkoba.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Yang sering dicek: mata dan buta warna, gigi, tinggi dan berat badan, tekanan darah, dan bebas narkoba."
+  },
+  {
+   "tipe": "steps",
+   "judul": "masih bisa dibenahi",
+   "item": [
+    "periksa gigi ke dokter gigi",
+    "atur makan & olahraga",
+    "tidur cukup",
+    "periksa mata lebih awal"
+   ],
+   "maskot": "senyum",
+   "narasi": "Yang masih bisa dibenahi: periksa gigi ke dokter gigi, atur makan dan olahraga, tidur cukup, dan periksa mata lebih awal.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Yang masih bisa dibenahi: periksa gigi ke dokter gigi, atur makan dan olahraga, tidur cukup, dan periksa mata lebih awal."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "JANGAN",
+    "item": [
+     "obat pelangsing instan",
+     "begadang sebelum tes"
+    ]
+   },
+   "kanan": {
+    "judul": "LEBIH BAIK",
+    "item": [
+     "konsultasi dokter",
+     "persiapan bertahap"
+    ]
+   },
+   "maskot": "tegas",
+   "narasi": "Jangan pakai obat pelangsing instan atau begadang sebelum tes. Lebih baik konsultasi dokter dan persiapan bertahap.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Jangan pakai obat pelangsing instan atau begadang sebelum tes. Lebih baik konsultasi dokter dan persiapan bertahap."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Pakai kacamata bisa?"
+    ],
+    [
+     "kanan",
+     "Ada sekolah yang memberi toleransi. Cek syaratnya."
+    ]
+   ],
+   "wajah": "mikir",
+   "maskot": "mikir",
+   "narasi": "Pakai kacamata bisa? Ada sekolah yang memberi toleransi minus. Cek syaratnya.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Pakai kacamata bisa? Ada sekolah yang memberi toleransi minus. Cek syaratnya."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "konsultasi"
+   ],
+   "hl": "ke dokter",
+   "maskot": "hormat",
+   "narasi": "Kalau ragu, konsultasi ke dokter jauh hari sebelum tes.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Kalau ragu, konsultasi ke dokter jauh hari sebelum tes."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Bagian mana yang paling kamu khawatirkan?",
+   "opsi": [
+    "mata",
+    "gigi",
+    "berat badan",
+    "tekanan darah"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Bagian tes kesehatan mana yang paling kamu khawatirkan? Mata, gigi, berat badan, atau tekanan darah? Tulis di kolom komentar!",
+   "ucapan": "[curious] Bagian tes kesehatan mana yang paling kamu khawatirkan? Mata, gigi, berat badan, atau tekanan darah? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: apel & baris",
+   "label": "episode 79",
+   "baris": [
+    "apel &",
+    "baris-berbaris"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, apel dan baris-berbaris. Follow ya!",
+   "ucapan": "Next, apel dan baris-berbaris. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

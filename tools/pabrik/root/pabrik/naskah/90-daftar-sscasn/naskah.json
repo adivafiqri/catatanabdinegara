@@ -1,0 +1,148 @@
+{
+ "judul": "Ep 90 — Daftar di SSCASN step by step",
+ "sampul": {
+  "ep": "EP 90",
+  "atas": [
+   "daftar SSCASN"
+  ],
+  "hl": "step by step",
+  "bawah": [
+   "dari akun sampai",
+   "submit"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "daftar SSCASN"
+   ],
+   "hl": "step by step",
+   "maskot": "tegas",
+   "narasi": "Cara daftar sekolah kedinasan di SSCASN, step by step.",
+   "ucapan": "[curious] Cara daftar sekolah kedinasan di SSCASN, step by step.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "SSCASN",
+    "BKN"
+   ],
+   "maskot": "tegas",
+   "narasi": "Pendaftaran tahun ini lewat portal SSCASN BKN, bukan lagi portal Dikdin.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Pendaftaran tahun ini lewat portal SSCASN BKN, bukan lagi portal Dikdin."
+  },
+  {
+   "tipe": "steps",
+   "judul": "buat akun",
+   "item": [
+    "masukkan NIK & nomor KK",
+    "nama sesuai KTP",
+    "buat & simpan password",
+    "login"
+   ],
+   "maskot": "senyum",
+   "narasi": "Buat akun: masukkan NIK dan nomor KK, nama sesuai KTP, buat dan simpan password, lalu login.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Buat akun: masukkan NIK dan nomor KK, nama sesuai KTP, buat dan simpan password, lalu login."
+  },
+  {
+   "tipe": "steps",
+   "judul": "daftar",
+   "item": [
+    "lengkapi biodata",
+    "pilih 1 sekolah & 1 prodi",
+    "unggah dokumen",
+    "cek resume, lalu submit"
+   ],
+   "maskot": "tegas",
+   "narasi": "Lalu daftar: lengkapi biodata, pilih satu sekolah dan satu prodi, unggah dokumen, cek resume, lalu submit.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Lalu daftar: lengkapi biodata, pilih satu sekolah dan satu prodi, unggah dokumen, cek resume, lalu submit."
+  },
+  {
+   "tipe": "chips",
+   "judul": "contoh aturan file 2026",
+   "item": [
+    [
+     "KTP",
+     "JPG, maks 500 KB"
+    ],
+    [
+     "KK",
+     "PDF, maks 1.000 KB"
+    ]
+   ],
+   "maskot": "mikir",
+   "narasi": "Contoh aturan file tahun ini: KTP format JPG maksimal lima ratus kilobyte, KK format PDF maksimal seribu kilobyte.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Contoh aturan file tahun ini: KTP format JPG maksimal lima ratus kilobyte, KK format PDF maksimal seribu kilobyte."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "setelah submit"
+   ],
+   "hl": "terkunci!",
+   "maskot": "kaget",
+   "narasi": "Setelah submit, data terkunci dan tidak bisa diubah.",
+   "ucapan": "[serious] Setelah submit, data terkunci dan tidak bisa diubah.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "cetak",
+    "kartu"
+   ],
+   "maskot": "senyum",
+   "narasi": "Terakhir, cetak kartu pendaftaran dan simpan baik-baik.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Terakhir, cetak kartu pendaftaran dan simpan baik-baik."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu sudah punya akun SSCASN?",
+   "opsi": [
+    "sudah",
+    "belum",
+    "lupa password",
+    "baru mau bikin"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu sudah punya akun SSCASN? Sudah, belum, lupa password, atau baru mau bikin? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu sudah punya akun SSCASN? Sudah, belum, lupa password, atau baru mau bikin? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: kesalahan bikin TMS",
+   "label": "episode 91",
+   "baris": [
+    "salah isi",
+    "bikin TMS"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, kesalahan isi formulir yang bikin TMS. Follow ya!",
+   "ucapan": "Next, kesalahan isi formulir yang bikin TMS. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

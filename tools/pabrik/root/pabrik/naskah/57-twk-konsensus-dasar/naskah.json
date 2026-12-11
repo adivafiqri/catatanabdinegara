@@ -1,0 +1,150 @@
+{
+  "judul": "Ep 57 — Latihan TWK: empat konsensus dasar",
+  "sampul": {
+    "ep": "EP 57",
+    "atas": [
+      "masih sebut"
+    ],
+    "hl": "empat pilar?",
+    "bawah": [
+      "latihan TWK",
+      "+ cek fakta"
+    ],
+    "stiker": "CEK FAKTA",
+    "maskot": "mikir"
+  },
+  "adegan": [
+    {
+      "tipe": "hook",
+      "stiker": "CEK FAKTA",
+      "teks": [
+        "masih sebut"
+      ],
+      "hl": "empat pilar?",
+      "maskot": "mikir",
+      "narasi": "Masih menyebut empat pilar kebangsaan? Ada fakta yang perlu kamu tahu.",
+      "ucapan": "[curious] Masih menyebut empat pilar kebangsaan? Ada fakta yang perlu kamu tahu.",
+      "id": 1,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "chips",
+      "judul": "4 konsensus dasar",
+      "item": [
+        [
+          "Pancasila",
+          "dasar negara"
+        ],
+        [
+          "UUD 1945",
+          "konstitusi"
+        ],
+        [
+          "NKRI",
+          "bentuk negara"
+        ],
+        [
+          "Bhinneka Tunggal Ika",
+          "semboyan"
+        ]
+      ],
+      "maskot": "tegas",
+      "narasi": "Isinya: Pancasila sebagai dasar negara, UUD 1945 sebagai konstitusi, NKRI sebagai bentuk negara, dan Bhinneka Tunggal Ika sebagai semboyan.",
+      "id": 2,
+      "durasi": 3.0,
+      "ucapan": "Isinya: Pancasila sebagai dasar negara, UUD 1945 sebagai konstitusi, NKRI sebagai bentuk negara, dan Bhinneka Tunggal Ika sebagai semboyan."
+    },
+    {
+      "tipe": "kata",
+      "hl": [
+        "dasar",
+        "negara"
+      ],
+      "maskot": "kaget",
+      "narasi": "Tahun dua ribu empat belas, Mahkamah Konstitusi membatalkan frasa empat pilar di undang-undang partai politik, karena Pancasila adalah dasar negara, bukan pilar.",
+      "id": 3,
+      "durasi": 3.0,
+      "ucapan": "Tahun dua ribu empat belas, Mahkamah Konstitusi membatalkan frasa empat pilar di undang-undang partai politik, karena Pancasila adalah dasar negara, bukan pilar."
+    },
+    {
+      "tipe": "stamp",
+      "teks": [
+        "disebut empat"
+      ],
+      "hl": "konsensus",
+      "maskot": "hormat",
+      "narasi": "Sekarang lebih sering disebut empat konsensus dasar berbangsa dan bernegara.",
+      "id": 4,
+      "durasi": 3.0,
+      "ucapan": "Sekarang lebih sering disebut empat konsensus dasar berbangsa dan bernegara."
+    },
+    {
+      "tipe": "kuis",
+      "label": "LATIHAN TWK",
+      "soal": "Kedudukan Pancasila menurut putusan MK...",
+      "opsi": [
+        "salah satu pilar",
+        "dasar negara",
+        "semboyan negara",
+        "bentuk negara"
+      ],
+      "jawab": 1,
+      "kunci_kata": "jawabannya",
+      "maskot": "mikir",
+      "narasi": "Soal satu. Kedudukan Pancasila menurut putusan MK? Salah satu pilar, dasar negara, semboyan negara, atau bentuk negara? Jawabannya: B, dasar negara.",
+      "id": 5,
+      "durasi": 3.0,
+      "ucapan": "Soal satu. Kedudukan Pancasila menurut putusan MK? Salah satu pilar, dasar negara, semboyan negara, atau bentuk negara? Jawabannya: B, dasar negara."
+    },
+    {
+      "tipe": "kuis",
+      "label": "LATIHAN TWK",
+      "soal": "Semboyan Bhinneka Tunggal Ika tertulis pada...",
+      "opsi": [
+        "Pembukaan UUD",
+        "lambang Garuda Pancasila",
+        "teks Proklamasi",
+        "Sumpah Pemuda"
+      ],
+      "jawab": 1,
+      "kunci_kata": "jawabannya",
+      "maskot": "mikir",
+      "narasi": "Soal dua. Semboyan Bhinneka Tunggal Ika tertulis pada? Pembukaan UUD, lambang Garuda Pancasila, teks Proklamasi, atau Sumpah Pemuda? Jawabannya: B, pada pita yang dicengkeram Garuda Pancasila.",
+      "id": 6,
+      "durasi": 3.0,
+      "ucapan": "Soal dua. Semboyan Bhinneka Tunggal Ika tertulis pada? Pembukaan UUD, lambang Garuda Pancasila, teks Proklamasi, atau Sumpah Pemuda? Jawabannya: B, pada pita yang dicengkeram Garuda Pancasila."
+    },
+    {
+      "tipe": "kuis",
+      "label": "GILIRAN KAMU",
+      "soal": "Bentuk negara menurut UUD 1945 Pasal 1 ayat 1...",
+      "opsi": [
+        "federasi",
+        "kesatuan, republik",
+        "serikat",
+        "monarki"
+      ],
+      "kunci_kata": "komentar",
+      "maskot": "mikir",
+      "narasi": "Giliran kamu. Bentuk negara menurut UUD 1945 Pasal satu ayat satu? Federasi, kesatuan berbentuk republik, serikat, atau monarki? Tulis jawabanmu di kolom komentar!",
+      "ucapan": "[curious] Giliran kamu. Bentuk negara menurut UUD 1945 Pasal satu ayat satu? Federasi, kesatuan berbentuk republik, serikat, atau monarki? [excited] Tulis jawabanmu di kolom komentar!",
+      "id": 7,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "cta",
+      "judul": "next: psikotes",
+      "label": "episode 58",
+      "baris": [
+        "psikotes:",
+        "jenis & tips"
+      ],
+      "stiker": "FOLLOW!",
+      "maskot": "hormat",
+      "narasi": "Next, jenis psikotes dan tipsnya. Follow ya!",
+      "ucapan": "Next, jenis psikotes dan tipsnya. [excited] Follow ya!",
+      "id": 8,
+      "durasi": 3.0
+    }
+  ]
+}

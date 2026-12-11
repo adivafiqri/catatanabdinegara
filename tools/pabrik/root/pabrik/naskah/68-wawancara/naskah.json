@@ -1,0 +1,159 @@
+{
+ "judul": "Ep 68 — Wawancara: pertanyaan yang sering muncul",
+ "sampul": {
+  "ep": "EP 68",
+  "atas": [
+   "tes wawancara"
+  ],
+  "hl": "sering ditanya",
+  "bawah": [
+   "cara jawab",
+   "jujur & runtut"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "tes wawancara"
+   ],
+   "hl": "sering ditanya",
+   "maskot": "senyum",
+   "narasi": "Tes wawancara: pertanyaan yang sering ditanya, dan cara jawabnya.",
+   "ucapan": "[curious] Tes wawancara: pertanyaan yang sering ditanya, dan cara jawabnya.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "checks",
+   "label": "contoh yang sering muncul",
+   "item": [
+    "ceritakan dirimu",
+    "kenapa pilih sekolah ini",
+    "siap ditempatkan di mana saja",
+    "kelebihan & kekuranganmu",
+    "pengalaman organisasi"
+   ],
+   "maskot": "mikir",
+   "narasi": "Contoh yang sering muncul: ceritakan dirimu, kenapa pilih sekolah ini, siap ditempatkan di mana saja, kelebihan dan kekuranganmu, dan pengalaman organisasi.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Contoh yang sering muncul: ceritakan dirimu, kenapa pilih sekolah ini, siap ditempatkan di mana saja, kelebihan dan kekuranganmu, dan pengalaman organisasi."
+  },
+  {
+   "tipe": "steps",
+   "judul": "pola jawab runtut",
+   "item": [
+    "situasinya",
+    "tindakanmu",
+    "hasilnya",
+    "pelajarannya"
+   ],
+   "maskot": "tegas",
+   "narasi": "Pakai pola runtut: situasinya apa, tindakanmu apa, hasilnya apa, dan pelajarannya apa.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Pakai pola runtut: situasinya apa, tindakanmu apa, hasilnya apa, dan pelajarannya apa."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Kenapa mau masuk sekolah ini?"
+    ],
+    [
+     "kanan",
+     "Jawab dengan alasan pribadi yang jujur & spesifik."
+    ]
+   ],
+   "wajah": "mikir",
+   "maskot": "mikir",
+   "narasi": "Kenapa mau masuk sekolah ini? Jawab dengan alasan pribadi yang jujur dan spesifik, bukan sekadar karena gratis.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Kenapa mau masuk sekolah ini? Jawab dengan alasan pribadi yang jujur dan spesifik, bukan sekadar karena gratis."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "KELIRU",
+    "item": [
+     "jawaban hafalan",
+     "berlebihan"
+    ]
+   },
+   "kanan": {
+    "judul": "BENAR",
+    "item": [
+     "jujur, singkat",
+     "ada contoh"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Yang keliru: jawaban hafalan dan berlebihan. Yang benar: jujur, singkat, dan ada contohnya.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Yang keliru: jawaban hafalan dan berlebihan. Yang benar: jujur, singkat, dan ada contohnya."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "jangan mengarang"
+   ],
+   "hl": "cerita!",
+   "maskot": "tegas",
+   "narasi": "Jangan mengarang cerita. Pewawancara bisa menggali lebih dalam.",
+   "ucapan": "[serious] Jangan mengarang cerita. Pewawancara bisa menggali lebih dalam.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "latihan",
+    "bicara"
+   ],
+   "maskot": "senyum",
+   "narasi": "Latihan bicara di depan cermin atau rekam dirimu, lalu perbaiki.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Latihan bicara di depan cermin atau rekam dirimu, lalu perbaiki."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Pertanyaan mana yang paling bikin grogi?",
+   "opsi": [
+    "ceritakan dirimu",
+    "alasan memilih",
+    "kekuranganmu",
+    "siap ditempatkan"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Pertanyaan mana yang paling bikin grogi? Ceritakan dirimu, alasan memilih, kekuranganmu, atau siap ditempatkan? Tulis di kolom komentar!",
+   "ucapan": "[curious] Pertanyaan mana yang paling bikin grogi? Ceritakan dirimu, alasan memilih, kekuranganmu, atau siap ditempatkan? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: cek info resmi",
+   "label": "episode 69",
+   "baris": [
+    "cek info resmi",
+    "hindari hoaks"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, cara cek info resmi dan hindari hoaks. Follow ya!",
+   "ucapan": "Next, cara cek info resmi dan hindari hoaks. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

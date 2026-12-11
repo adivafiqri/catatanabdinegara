@@ -1,0 +1,142 @@
+{
+ "judul": "Ep 82 — Bikin flashcard SKD pakai AI",
+ "sampul": {
+  "ep": "EP 82",
+  "atas": [
+   "flashcard SKD"
+  ],
+  "hl": "pakai AI",
+  "bawah": [
+   "hafalan jadi",
+   "lebih ringan"
+  ],
+  "stiker": "TIPS AI",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "TIPS AI",
+   "teks": [
+    "flashcard SKD"
+   ],
+   "hl": "pakai AI",
+   "maskot": "senyum",
+   "narasi": "Bikin flashcard SKD pakai AI. Hafalan jadi lebih ringan.",
+   "ucapan": "[curious] Bikin flashcard SKD pakai AI. [excited] Hafalan jadi lebih ringan.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "kartu",
+    "hafalan"
+   ],
+   "maskot": "senyum",
+   "narasi": "Flashcard itu kartu hafalan: depan pertanyaan, belakang jawaban.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Flashcard itu kartu hafalan: depan pertanyaan, belakang jawaban."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Buatkan 20 flashcard TWK tentang UUD 1945, format depan | belakang"
+    ],
+    [
+     "kanan",
+     "Siap! Pasal 1 ayat 1 | Negara kesatuan berbentuk republik"
+    ]
+   ],
+   "wajah": "senyum",
+   "maskot": "senyum",
+   "narasi": "Contoh perintahnya: buatkan dua puluh flashcard TWK tentang UUD 1945, format depan dan belakang.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Contoh perintahnya: buatkan dua puluh flashcard TWK tentang UUD 1945, format depan dan belakang."
+  },
+  {
+   "tipe": "steps",
+   "judul": "alurnya",
+   "item": [
+    "minta AI bikin kartu",
+    "cek isinya",
+    "salin ke aplikasi flashcard",
+    "ulang tiap hari"
+   ],
+   "maskot": "tegas",
+   "narasi": "Alurnya: minta AI bikin kartu, cek isinya, salin ke aplikasi flashcard, lalu ulang tiap hari.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Alurnya: minta AI bikin kartu, cek isinya, salin ke aplikasi flashcard, lalu ulang tiap hari."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "KURANG EFEKTIF",
+    "item": [
+     "baca ulang terus"
+    ]
+   },
+   "kanan": {
+    "judul": "LEBIH EFEKTIF",
+    "item": [
+     "tes diri",
+     "pakai kartu"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Baca ulang terus itu kurang efektif. Lebih efektif tes diri pakai kartu.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Baca ulang terus itu kurang efektif. Lebih efektif tes diri pakai kartu."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "cek dulu"
+   ],
+   "hl": "jawaban AI",
+   "maskot": "tegas",
+   "narasi": "Cek dulu jawaban AI dengan sumber resmi, terutama pasal dan tahun.",
+   "ucapan": "[serious] Cek dulu jawaban AI dengan sumber resmi, terutama pasal dan tahun.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu lebih suka belajar pakai apa?",
+   "opsi": [
+    "flashcard",
+    "catatan",
+    "video",
+    "latihan soal"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu lebih suka belajar pakai apa? Flashcard, catatan, video, atau latihan soal? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu lebih suka belajar pakai apa? Flashcard, catatan, video, atau latihan soal? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: mundur dari ikatan dinas",
+   "label": "episode 83",
+   "baris": [
+    "mundur dari",
+    "ikatan dinas"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, konsekuensi mundur dari ikatan dinas. Follow ya!",
+   "ucapan": "Next, konsekuensi mundur dari ikatan dinas. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

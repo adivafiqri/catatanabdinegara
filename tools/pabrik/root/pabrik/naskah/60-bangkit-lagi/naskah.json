@@ -1,0 +1,157 @@
+{
+ "judul": "Ep 60 — Gagal tahun lalu? Bangkit lagi",
+ "sampul": {
+  "ep": "EP 60",
+  "atas": [
+   "gagal kemarin?"
+  ],
+  "hl": "bangkit lagi!",
+  "bawah": [
+   "evaluasi &",
+   "rencana ulang"
+  ],
+  "stiker": "SEMANGAT!",
+  "maskot": "senyum"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SEMANGAT!",
+   "teks": [
+    "gagal tahun lalu?"
+   ],
+   "hl": "bangkit lagi!",
+   "maskot": "senyum",
+   "narasi": "Gagal sekolah kedinasan tahun lalu? Kamu nggak sendirian. Ayo bangkit lagi!",
+   "ucapan": "[warm] Gagal sekolah kedinasan tahun lalu? Kamu nggak sendirian. [excited] Ayo bangkit lagi!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "evaluasi"
+   ],
+   "maskot": "mikir",
+   "narasi": "Langkah pertama: evaluasi. Kamu gugur di tahap mana?",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Langkah pertama: evaluasi. Kamu gugur di tahap mana?"
+  },
+  {
+   "tipe": "checks",
+   "label": "gugur di tahap mana?",
+   "item": [
+    "administrasi (berkas)",
+    "SKD (nilai)",
+    "kesehatan atau fisik",
+    "tes lanjutan"
+   ],
+   "maskot": "mikir",
+   "narasi": "Di administrasi atau berkas, di SKD, di tes kesehatan atau fisik, atau di tes lanjutan? Tiap tahap butuh perbaikan yang berbeda.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Di administrasi atau berkas, di SKD, di tes kesehatan atau fisik, atau di tes lanjutan? Tiap tahap butuh perbaikan yang berbeda."
+  },
+  {
+   "tipe": "steps",
+   "judul": "rencana ulang",
+   "item": [
+    "cek batas usia tahun depan",
+    "fokus bagian terlemah",
+    "tryout rutin",
+    "siapkan berkas & fisik lebih awal"
+   ],
+   "maskot": "tegas",
+   "narasi": "Rencana ulang: cek batas usia tahun depan, fokus di bagian terlemah, tryout rutin, dan siapkan berkas serta fisik lebih awal.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Rencana ulang: cek batas usia tahun depan, fokus di bagian terlemah, tryout rutin, dan siapkan berkas serta fisik lebih awal."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Malu sama teman yang lolos."
+    ],
+    [
+     "kanan",
+     "Jalanmu sendiri. Tahun depan kamu lebih siap."
+    ]
+   ],
+   "wajah": "senyum",
+   "maskot": "senyum",
+   "narasi": "Malu sama teman yang lolos? Jalanmu sendiri. Tahun depan kamu lebih siap.",
+   "ucapan": "[warm] Malu sama teman yang lolos? Jalanmu sendiri. Tahun depan kamu lebih siap.",
+   "id": 5,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "KURANG TEPAT",
+    "item": [
+     "belajar ulang semuanya",
+     "tanpa evaluasi"
+    ]
+   },
+   "kanan": {
+    "judul": "LEBIH TEPAT",
+    "item": [
+     "perbaiki titik lemah",
+     "ukur progres"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Yang kurang tepat: belajar ulang semuanya tanpa evaluasi. Yang lebih tepat: perbaiki titik lemah dan ukur progresnya.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Yang kurang tepat: belajar ulang semuanya tanpa evaluasi. Yang lebih tepat: perbaiki titik lemah dan ukur progresnya."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "gagal hari ini"
+   ],
+   "hl": "bukan akhir",
+   "maskot": "hormat",
+   "narasi": "Gagal hari ini bukan akhir, asal kamu belajar dari kesalahan.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Gagal hari ini bukan akhir, asal kamu belajar dari kesalahan."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Tahun ini percobaan ke berapa?",
+   "opsi": [
+    "pertama",
+    "kedua",
+    "ketiga",
+    "belum mulai"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Tahun ini percobaanmu yang ke berapa? Pertama, kedua, ketiga, atau belum mulai? Tulis di kolom komentar!",
+   "ucapan": "[curious] Tahun ini percobaanmu yang ke berapa? Pertama, kedua, ketiga, atau belum mulai? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: mini tryout #2",
+   "label": "episode 61",
+   "baris": [
+    "mini tryout #2",
+    "10 soal"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, mini tryout kedua, sepuluh soal. Follow ya!",
+   "ucapan": "Next, mini tryout kedua, sepuluh soal. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

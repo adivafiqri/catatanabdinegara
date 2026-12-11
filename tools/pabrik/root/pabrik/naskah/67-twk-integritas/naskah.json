@@ -1,0 +1,145 @@
+{
+ "judul": "Ep 67 — Latihan TWK: integritas",
+ "sampul": {
+  "ep": "EP 67",
+  "atas": [
+   "latihan TWK"
+  ],
+  "hl": "integritas",
+  "bawah": [
+   "3 soal +",
+   "pembahasan"
+  ],
+  "stiker": "LATIHAN!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "LATIHAN!",
+   "teks": [
+    "soal TWK"
+   ],
+   "hl": "integritas",
+   "maskot": "mikir",
+   "narasi": "Soal TWK integritas. Siap?",
+   "ucapan": "[curious] Soal TWK integritas. Siap?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "perkataan",
+    "perbuatan"
+   ],
+   "maskot": "senyum",
+   "narasi": "Integritas artinya sesuai antara perkataan dan perbuatan, termasuk saat tidak ada yang melihat.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Integritas artinya sesuai antara perkataan dan perbuatan, termasuk saat tidak ada yang melihat."
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TWK",
+   "soal": "Contoh sikap integritas...",
+   "opsi": [
+    "titip absen teman",
+    "menolak gratifikasi",
+    "menyontek saat ujian",
+    "fasilitas kantor untuk pribadi"
+   ],
+   "jawab": 1,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal satu. Contoh sikap integritas? Titip absen teman, menolak gratifikasi, menyontek saat ujian, atau memakai fasilitas kantor untuk pribadi? Jawabannya: B, menolak gratifikasi.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Soal satu. Contoh sikap integritas? Titip absen teman, menolak gratifikasi, menyontek saat ujian, atau memakai fasilitas kantor untuk pribadi? Jawabannya: B, menolak gratifikasi."
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TWK",
+   "soal": "Lembaga negara yang khusus memberantas korupsi...",
+   "opsi": [
+    "BPK",
+    "KPK",
+    "MK",
+    "KY"
+   ],
+   "jawab": 1,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal dua. Lembaga negara yang khusus memberantas korupsi? BPK, KPK, MK, atau KY? Jawabannya: B, KPK.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Soal dua. Lembaga negara yang khusus memberantas korupsi? BPK, KPK, MK, atau KY? Jawabannya: B, KPK."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "BUKAN INTEGRITAS",
+    "item": [
+     "terima hadiah",
+     "terkait tugas"
+    ]
+   },
+   "kanan": {
+    "judul": "INTEGRITAS",
+    "item": [
+     "tolak",
+     "atau laporkan"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Pegawai negeri yang menerima hadiah terkait tugasnya wajib menolak atau melaporkannya ke KPK.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Pegawai negeri yang menerima hadiah terkait tugasnya wajib menolak atau melaporkannya ke KPK."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "jujur walau"
+   ],
+   "hl": "tidak dilihat",
+   "maskot": "hormat",
+   "narasi": "Jujur walau tidak dilihat, itulah integritas.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Jujur walau tidak dilihat, itulah integritas."
+  },
+  {
+   "tipe": "kuis",
+   "label": "GILIRAN KAMU",
+   "soal": "Temanmu minta dibantu jawab saat ujian online. Kamu...",
+   "opsi": [
+    "bantu diam-diam",
+    "tolak dengan sopan",
+    "kirim sebagian",
+    "pura-pura offline"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Giliran kamu. Temanmu minta dibantu jawab saat ujian online. Bantu diam-diam, tolak dengan sopan, kirim sebagian, atau pura-pura offline? Tulis jawabanmu di kolom komentar!",
+   "ucapan": "[curious] Giliran kamu. Temanmu minta dibantu jawab saat ujian online. Bantu diam-diam, tolak dengan sopan, kirim sebagian, atau pura-pura offline? [excited] Tulis jawabanmu di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: tes wawancara",
+   "label": "episode 68",
+   "baris": [
+    "tes wawancara",
+    "yang sering muncul"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, pertanyaan wawancara yang sering muncul. Follow ya!",
+   "ucapan": "Next, pertanyaan wawancara yang sering muncul. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

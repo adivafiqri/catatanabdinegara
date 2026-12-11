@@ -1,0 +1,161 @@
+{
+ "judul": "Ep 74 — Jenjang karier lulusan kedinasan",
+ "sampul": {
+  "ep": "EP 74",
+  "atas": [
+   "lulus kedinasan"
+  ],
+  "hl": "lalu apa?",
+  "bawah": [
+   "jenjang karier",
+   "dari nol"
+  ],
+  "stiker": "KARIER",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "KARIER",
+   "teks": [
+    "lulus kedinasan,"
+   ],
+   "hl": "lalu apa?",
+   "maskot": "mikir",
+   "narasi": "Lulus sekolah kedinasan, lalu apa? Ini gambaran jenjang kariernya.",
+   "ucapan": "[curious] Lulus sekolah kedinasan, lalu apa? Ini gambaran jenjang kariernya.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "steps",
+   "judul": "alur umum",
+   "item": [
+    "diusulkan jadi CPNS",
+    "ikut latsar CPNS",
+    "diangkat jadi PNS",
+    "naik pangkat & jabatan"
+   ],
+   "maskot": "tegas",
+   "narasi": "Alur umumnya: diusulkan jadi CPNS, ikut pelatihan dasar atau latsar, diangkat jadi PNS, lalu naik pangkat dan jabatan.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Alur umumnya: diusulkan jadi CPNS, ikut pelatihan dasar atau latsar, diangkat jadi PNS, lalu naik pangkat dan jabatan."
+  },
+  {
+   "tipe": "chips",
+   "judul": "golongan awal (umum)",
+   "item": [
+    [
+     "lulusan D3",
+     "II/c, Pengatur"
+    ],
+    [
+     "lulusan D4",
+     "III/a, Penata Muda"
+    ]
+   ],
+   "maskot": "tegas",
+   "narasi": "Golongan awalnya umumnya mengikuti ijazah. Lulusan D3 masuk golongan dua c, lulusan D4 masuk golongan tiga a, Penata Muda.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Golongan awalnya umumnya mengikuti ijazah. Lulusan D3 masuk golongan dua c, lulusan D4 masuk golongan tiga a, Penata Muda."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "tidak",
+    "otomatis"
+   ],
+   "maskot": "mikir",
+   "narasi": "Ingat, lulus tidak otomatis jadi CPNS. Tetap ada usulan formasi dan syarat yang harus dipenuhi.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Ingat, lulus tidak otomatis jadi CPNS. Tetap ada usulan formasi dan syarat yang harus dipenuhi."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "STRUKTURAL",
+    "item": [
+     "memimpin unit kerja"
+    ]
+   },
+   "kanan": {
+    "judul": "FUNGSIONAL",
+    "item": [
+     "berkembang lewat",
+     "keahlian"
+    ]
+   },
+   "maskot": "senyum",
+   "narasi": "Selanjutnya ada dua jalur: struktural, memimpin unit kerja, atau fungsional, berkembang lewat keahlian.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Selanjutnya ada dua jalur: struktural, memimpin unit kerja, atau fungsional, berkembang lewat keahlian."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Bisa lanjut kuliah S2?"
+    ],
+    [
+     "kanan",
+     "Bisa, lewat tugas belajar atau izin belajar."
+    ]
+   ],
+   "wajah": "senyum",
+   "maskot": "senyum",
+   "narasi": "Bisa lanjut kuliah S2? Bisa, lewat tugas belajar atau izin belajar, sesuai aturan instansi.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Bisa lanjut kuliah S2? Bisa, lewat tugas belajar atau izin belajar, sesuai aturan instansi."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "karier naik"
+   ],
+   "hl": "bertahap",
+   "maskot": "hormat",
+   "narasi": "Karier naik bertahap, dari kinerja dan kompetensi.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Karier naik bertahap, dari kinerja dan kompetensi."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu lebih tertarik jalur mana?",
+   "opsi": [
+    "struktural",
+    "fungsional",
+    "dua-duanya",
+    "belum tahu"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu lebih tertarik jalur mana? Struktural, fungsional, dua-duanya, atau belum tahu? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu lebih tertarik jalur mana? Struktural, fungsional, dua-duanya, atau belum tahu? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: IPA vs IPS",
+   "label": "episode 75",
+   "baris": [
+    "anak IPA vs IPS",
+    "cocok ke mana?"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, anak IPA atau IPS, cocok ke mana. Follow ya!",
+   "ucapan": "Next, anak IPA atau IPS, cocok ke mana. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

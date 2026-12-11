@@ -1,0 +1,137 @@
+{
+ "judul": "Ep 51 — Passing grade itu apa?",
+ "sampul": {
+  "ep": "EP 51",
+  "atas": [
+   "passing grade"
+  ],
+  "hl": "itu apa?",
+  "bawah": [
+   "total tinggi",
+   "bisa gugur?"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "nilai total tinggi,"
+   ],
+   "hl": "tapi gugur?",
+   "maskot": "kaget",
+   "narasi": "Nilai total SKD tinggi, tapi gugur? Bisa banget!",
+   "ucapan": "[curious] Nilai total SKD tinggi, tapi gugur? [excited] Bisa banget!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "nilai",
+    "minimal"
+   ],
+   "maskot": "senyum",
+   "narasi": "Passing grade itu nilai minimal di tiap bagian SKD, bukan nilai total.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Passing grade itu nilai minimal di tiap bagian SKD, bukan nilai total."
+  },
+  {
+   "tipe": "checks",
+   "label": "ambang batas 2026 (reguler)",
+   "item": [
+    "TWK minimal 65",
+    "TIU minimal 80",
+    "TKP minimal 156"
+   ],
+   "maskot": "tegas",
+   "narasi": "Untuk sekolah kedinasan jalur reguler tahun ini: TWK minimal enam puluh lima, TIU minimal delapan puluh, TKP minimal seratus lima puluh enam.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Untuk sekolah kedinasan jalur reguler tahun ini: TWK minimal enam puluh lima, TIU minimal delapan puluh, TKP minimal seratus lima puluh enam."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "PESERTA A",
+    "item": [
+     "TWK 60, TIU 150, TKP 200",
+     "total 410: GUGUR"
+    ]
+   },
+   "kanan": {
+    "judul": "PESERTA B",
+    "item": [
+     "TWK 70, TIU 85, TKP 160",
+     "total 315: LOLOS PG"
+    ]
+   },
+   "maskot": "kaget",
+   "narasi": "Peserta A, totalnya empat ratus sepuluh, tapi TWK cuma enam puluh. Gugur. Peserta B, totalnya tiga ratus lima belas, tapi semua bagian aman. Lolos passing grade.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Peserta A, totalnya empat ratus sepuluh, tapi TWK cuma enam puluh. Gugur. Peserta B, totalnya tiga ratus lima belas, tapi semua bagian aman. Lolos passing grade."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "lolos passing grade,"
+   ],
+   "hl": "belum tentu!",
+   "maskot": "tegas",
+   "narasi": "Tapi ingat, lolos passing grade belum tentu lulus. Setelah itu peserta diurutkan, dan yang lanjut hanya peringkat teratas sesuai ketentuan tiap sekolah.",
+   "ucapan": "[serious] Tapi ingat, lolos passing grade belum tentu lulus. Setelah itu peserta diurutkan, dan yang lanjut hanya peringkat teratas sesuai ketentuan tiap sekolah.",
+   "id": 5,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "steps",
+   "judul": "cara aman",
+   "item": [
+    "jangan ada bagian yang lemah",
+    "targetkan di atas ambang",
+    "latih bagian terlemah dulu"
+   ],
+   "maskot": "senyum",
+   "narasi": "Cara amannya: jangan ada bagian yang lemah, targetkan jauh di atas ambang, dan latih bagian terlemahmu dulu.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Cara amannya: jangan ada bagian yang lemah, targetkan jauh di atas ambang, dan latih bagian terlemahmu dulu."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Target nilai SKD kamu berapa?",
+   "opsi": [
+    "di bawah 350",
+    "350 sampai 400",
+    "400 sampai 450",
+    "di atas 450"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Target nilai SKD kamu berapa? Di bawah tiga ratus lima puluh, tiga ratus lima puluh sampai empat ratus, empat ratus sampai empat ratus lima puluh, atau di atas empat ratus lima puluh? Tulis di kolom komentar!",
+   "ucapan": "[curious] Target nilai SKD kamu berapa? Di bawah tiga ratus lima puluh, tiga ratus lima puluh sampai empat ratus, empat ratus sampai empat ratus lima puluh, atau di atas empat ratus lima puluh? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: silogisme",
+   "label": "episode 52",
+   "baris": [
+    "latihan TIU",
+    "silogisme"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TIU silogisme. Follow ya!",
+   "ucapan": "Next, latihan TIU silogisme. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

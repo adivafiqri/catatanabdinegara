@@ -1,0 +1,155 @@
+{
+  "judul": "Ep 59 — Hitung cepat tanpa kalkulator",
+  "sampul": {
+    "ep": "EP 59",
+    "atas": [
+      "hitung cepat"
+    ],
+    "hl": "5 trik TIU",
+    "bawah": [
+      "tanpa",
+      "kalkulator"
+    ],
+    "stiker": "SAVE!",
+    "maskot": "mikir"
+  },
+  "adegan": [
+    {
+      "tipe": "hook",
+      "stiker": "SAVE!",
+      "teks": [
+        "hitung cepat tanpa"
+      ],
+      "hl": "kalkulator!",
+      "maskot": "mikir",
+      "narasi": "Hitung cepat tanpa kalkulator. Ini lima triknya!",
+      "ucapan": "[curious] Hitung cepat tanpa kalkulator. [excited] Ini lima triknya!",
+      "id": 1,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "chips",
+      "judul": "5 trik",
+      "item": [
+        [
+          "× 5",
+          "× 10, lalu : 2"
+        ],
+        [
+          "× 25",
+          "× 100, lalu : 4"
+        ],
+        [
+          "× 99",
+          "× 100, kurangi sekali"
+        ],
+        [
+          "25%",
+          "bagi 4"
+        ],
+        [
+          "akhiran 5",
+          "trik dua lima"
+        ]
+      ],
+      "maskot": "tegas",
+      "narasi": "Kali lima: kali sepuluh lalu bagi dua. Kali dua puluh lima: kali seratus lalu bagi empat. Kali sembilan puluh sembilan: kali seratus lalu kurangi sekali. Dua puluh lima persen: bagi empat. Dan kuadrat angka berakhiran lima.",
+      "id": 2,
+      "durasi": 3.0,
+      "ucapan": "Kali lima: kali sepuluh lalu bagi dua. Kali dua puluh lima: kali seratus lalu bagi empat. Kali sembilan puluh sembilan: kali seratus lalu kurangi sekali. Dua puluh lima persen: bagi empat. Dan kuadrat angka berakhiran lima."
+    },
+    {
+      "tipe": "kuis",
+      "label": "LATIHAN TIU",
+      "soal": "48 × 5 = ...",
+      "opsi": [
+        "220",
+        "240",
+        "250",
+        "260"
+      ],
+      "jawab": 1,
+      "kunci_kata": "jawabannya",
+      "maskot": "mikir",
+      "narasi": "Coba: empat puluh delapan kali lima? Kali sepuluh jadi empat ratus delapan puluh, lalu bagi dua. Jawabannya: B, dua ratus empat puluh.",
+      "id": 3,
+      "durasi": 3.0,
+      "ucapan": "Coba: empat puluh delapan kali lima? Kali sepuluh jadi empat ratus delapan puluh, lalu bagi dua. Jawabannya: B, dua ratus empat puluh."
+    },
+    {
+      "tipe": "kuis",
+      "label": "LATIHAN TIU",
+      "soal": "99 × 7 = ...",
+      "opsi": [
+        "683",
+        "693",
+        "697",
+        "703"
+      ],
+      "jawab": 1,
+      "kunci_kata": "jawabannya",
+      "maskot": "mikir",
+      "narasi": "Sembilan puluh sembilan kali tujuh? Seratus kali tujuh, lalu kurangi tujuh. Jawabannya: B, enam ratus sembilan puluh tiga.",
+      "id": 4,
+      "durasi": 3.0,
+      "ucapan": "Sembilan puluh sembilan kali tujuh? Seratus kali tujuh, lalu kurangi tujuh. Jawabannya: B, enam ratus sembilan puluh tiga."
+    },
+    {
+      "tipe": "kata",
+      "hl": [
+        "dua",
+        "lima",
+        "belakang"
+      ],
+      "maskot": "senyum",
+      "narasi": "Kuadrat tiga puluh lima: tiga kali empat sama dengan dua belas, lalu tambahkan dua lima di belakang. Hasilnya seribu dua ratus dua puluh lima.",
+      "id": 5,
+      "durasi": 3.0,
+      "ucapan": "Kuadrat tiga puluh lima: tiga kali empat sama dengan dua belas, lalu tambahkan dua lima di belakang. Hasilnya seribu dua ratus dua puluh lima."
+    },
+    {
+      "tipe": "stamp",
+      "teks": [
+        "latih tiap hari"
+      ],
+      "hl": "lima menit",
+      "maskot": "hormat",
+      "narasi": "Latih tiap hari lima menit, lama-lama otomatis.",
+      "id": 6,
+      "durasi": 3.0,
+      "ucapan": "Latih tiap hari lima menit, lama-lama otomatis."
+    },
+    {
+      "tipe": "kuis",
+      "label": "GILIRAN KAMU",
+      "soal": "25 × 36 = ...",
+      "opsi": [
+        "800",
+        "850",
+        "900",
+        "960"
+      ],
+      "kunci_kata": "komentar",
+      "maskot": "mikir",
+      "narasi": "Giliran kamu. Dua puluh lima kali tiga puluh enam? Delapan ratus, delapan ratus lima puluh, sembilan ratus, atau sembilan ratus enam puluh? Tulis jawabanmu di kolom komentar!",
+      "ucapan": "[curious] Giliran kamu. Dua puluh lima kali tiga puluh enam? Delapan ratus, delapan ratus lima puluh, sembilan ratus, atau sembilan ratus enam puluh? [excited] Tulis jawabanmu di kolom komentar!",
+      "id": 7,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "cta",
+      "judul": "next: bangkit lagi",
+      "label": "episode 60",
+      "baris": [
+        "gagal tahun lalu?",
+        "bangkit lagi"
+      ],
+      "stiker": "FOLLOW!",
+      "maskot": "hormat",
+      "narasi": "Next, gagal tahun lalu, ayo bangkit lagi. Follow ya!",
+      "ucapan": "Next, gagal tahun lalu, ayo bangkit lagi. [excited] Follow ya!",
+      "id": 8,
+      "durasi": 3.0
+    }
+  ]
+}

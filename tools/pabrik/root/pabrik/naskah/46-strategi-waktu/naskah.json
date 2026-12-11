@@ -1,0 +1,136 @@
+{
+ "judul": "Ep 46 — 100 menit untuk 110 soal",
+ "sampul": {
+  "ep": "EP 46",
+  "atas": [
+   "100 menit"
+  ],
+  "hl": "110 soal",
+  "bawah": [
+   "strategi waktu",
+   "& urutan"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "100 menit,"
+   ],
+   "hl": "110 soal",
+   "maskot": "kaget",
+   "narasi": "Seratus menit untuk seratus sepuluh soal. Cukup nggak?",
+   "ucapan": "[curious] Seratus menit untuk seratus sepuluh soal. Cukup nggak?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "big",
+   "label": "waktu rata-rata per soal",
+   "angka": "54",
+   "sub": "detik",
+   "maskot": "kaget",
+   "narasi": "Rata-rata cuma sekitar lima puluh empat detik per soal.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Rata-rata cuma sekitar lima puluh empat detik per soal."
+  },
+  {
+   "tipe": "steps",
+   "judul": "strategi",
+   "item": [
+    "mulai dari yang paling dikuasai",
+    "soal sulit: lewati dulu",
+    "jangan ada yang kosong",
+    "sisakan 5 menit untuk cek"
+   ],
+   "maskot": "tegas",
+   "narasi": "Strateginya: mulai dari bagian yang paling kamu kuasai, soal sulit lewati dulu, jangan ada yang kosong, dan sisakan lima menit untuk cek.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Strateginya: mulai dari bagian yang paling kamu kuasai, soal sulit lewati dulu, jangan ada yang kosong, dan sisakan lima menit untuk cek."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "KELIRU",
+    "item": [
+     "terpaku 5 menit",
+     "di satu soal"
+    ]
+   },
+   "kanan": {
+    "judul": "BENAR",
+    "item": [
+     "loncat ke soal lain",
+     "balik lagi nanti"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Yang keliru: terpaku lima menit di satu soal. Yang benar: loncat ke soal lain, balik lagi nanti.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Yang keliru: terpaku lima menit di satu soal. Yang benar: loncat ke soal lain, balik lagi nanti."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "tidak",
+    "ada",
+    "pengurangan"
+   ],
+   "maskot": "senyum",
+   "narasi": "Kenapa jangan kosong? Di SKD tidak ada pengurangan nilai untuk jawaban salah. Di TKP, jawaban apa pun minimal dapat satu.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Kenapa jangan kosong? Di SKD tidak ada pengurangan nilai untuk jawaban salah. Di TKP, jawaban apa pun minimal dapat satu."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "latih waktu"
+   ],
+   "hl": "lewat tryout!",
+   "maskot": "hormat",
+   "narasi": "Kuncinya, latih waktu lewat tryout, bukan cuma baca materi.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Kuncinya, latih waktu lewat tryout, bukan cuma baca materi."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu biasa mulai dari bagian mana?",
+   "opsi": [
+    "TWK",
+    "TIU",
+    "TKP",
+    "urut dari nomor 1"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu biasa mulai dari bagian mana? TWK, TIU, TKP, atau urut dari nomor satu? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu biasa mulai dari bagian mana? TWK, TIU, TKP, atau urut dari nomor satu? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: tes kesamaptaan",
+   "label": "episode 47",
+   "baris": [
+    "tes kesamaptaan",
+    "latihan dari sekarang"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan tes kesamaptaan dari sekarang. Follow ya!",
+   "ucapan": "Next, latihan tes kesamaptaan dari sekarang. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

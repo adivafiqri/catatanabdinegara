@@ -1,0 +1,153 @@
+{
+ "judul": "Ep 53 — STIN: sekolah intelijen negara",
+ "sampul": {
+  "ep": "EP 53",
+  "atas": [
+   "sekolah BIN"
+  ],
+  "hl": "STIN",
+  "bawah": [
+   "jurusan, kuota",
+   "& jalur seleksi"
+  ],
+  "stiker": "PROFIL",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "PROFIL",
+   "teks": [
+    "mau jadi"
+   ],
+   "hl": "insan intelijen?",
+   "maskot": "tegas",
+   "narasi": "Mau jadi insan intelijen negara? Kenalan dulu sama STIN.",
+   "ucapan": "[curious] Mau jadi insan intelijen negara? Kenalan dulu sama Stin.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "card",
+   "label": "BIN",
+   "ikon": "19-ikon-gedung-kampus",
+   "baris": [
+    "Sekolah Tinggi",
+    "Intelijen Negara"
+   ],
+   "sub": [
+    "Sumur Batu, Bogor"
+   ],
+   "maskot": "senyum",
+   "narasi": "Sekolah Tinggi Intelijen Negara, di bawah Badan Intelijen Negara. Kampusnya di Sumur Batu, Bogor.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Sekolah Tinggi Intelijen Negara, di bawah Badan Intelijen Negara. Kampusnya di Sumur Batu, Bogor."
+  },
+  {
+   "tipe": "big",
+   "label": "kuota taruna 2026",
+   "angka": "100",
+   "sub": "85 putra · 15 putri",
+   "maskot": "kaget",
+   "narasi": "Tahun ini kuotanya seratus orang: delapan puluh lima putra dan lima belas putri.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Tahun ini kuotanya seratus orang: delapan puluh lima putra dan lima belas putri."
+  },
+  {
+   "tipe": "chips",
+   "judul": "prodi & kuota 2026",
+   "item": [
+    [
+     "Agen Intelijen",
+     "60 orang"
+    ],
+    [
+     "Analis Intelijen",
+     "20 orang"
+    ],
+    [
+     "Intelijen Siber",
+     "20 orang"
+    ]
+   ],
+   "maskot": "tegas",
+   "narasi": "Prodinya: Agen Intelijen enam puluh orang, Analis Intelijen dua puluh orang, dan Keamanan dan Intelijen Siber dua puluh orang.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Prodinya: Agen Intelijen enam puluh orang, Analis Intelijen dua puluh orang, dan Keamanan dan Intelijen Siber dua puluh orang."
+  },
+  {
+   "tipe": "steps",
+   "judul": "jalur seleksi",
+   "item": [
+    "daftar di SSCASN",
+    "SKD",
+    "seleksi lanjutan dari STIN"
+   ],
+   "maskot": "mikir",
+   "narasi": "Jalurnya: daftar di SSCASN, ikut SKD, lalu seleksi lanjutan dari STIN.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Jalurnya: daftar di SSCASN, ikut SKD, lalu seleksi lanjutan dari Stin."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "kesehatannya: tidak"
+   ],
+   "hl": "buta warna",
+   "maskot": "tegas",
+   "narasi": "Salah satu syarat kesehatannya: tidak buta warna, parsial maupun total.",
+   "ucapan": "[serious] Salah satu syarat kesehatannya: tidak buta warna, parsial maupun total.",
+   "id": 6,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "berubah",
+    "tiap",
+    "tahun"
+   ],
+   "maskot": "senyum",
+   "narasi": "Kuota dan syarat bisa berubah tiap tahun, jadi selalu cek pengumuman resmi STIN.",
+   "ucapan": "Kuota dan syarat bisa berubah tiap tahun, jadi selalu cek pengumuman resmi Stin.",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kalau masuk STIN, pilih prodi apa?",
+   "opsi": [
+    "Agen Intelijen",
+    "Analis Intelijen",
+    "Intelijen Siber",
+    "belum kepikiran"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kalau masuk STIN, kamu pilih prodi apa? Agen Intelijen, Analis Intelijen, Intelijen Siber, atau belum kepikiran? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kalau masuk Stin, kamu pilih prodi apa? Agen Intelijen, Analis Intelijen, Intelijen Siber, atau belum kepikiran? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: TKP sosial budaya",
+   "label": "episode 54",
+   "baris": [
+    "latihan TKP",
+    "sosial budaya"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TKP sosial budaya. Follow ya!",
+   "ucapan": "Next, latihan TKP sosial budaya. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

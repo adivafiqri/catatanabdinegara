@@ -1,0 +1,159 @@
+{
+  "judul": "Ep 62 — Lulus nanti ditempatkan di mana?",
+  "sampul": {
+    "ep": "EP 62",
+    "atas": [
+      "lulus kedinasan"
+    ],
+    "hl": "kerja di mana?",
+    "bawah": [
+      "siap ditempatkan",
+      "di mana saja?"
+    ],
+    "stiker": "KARIER",
+    "maskot": "mikir"
+  },
+  "adegan": [
+    {
+      "tipe": "hook",
+      "stiker": "KARIER",
+      "teks": [
+        "lulus kedinasan,"
+      ],
+      "hl": "kerja di mana?",
+      "maskot": "mikir",
+      "narasi": "Lulus sekolah kedinasan, nanti kerja di mana?",
+      "ucapan": "[curious] Lulus sekolah kedinasan, nanti kerja di mana?",
+      "id": 1,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "kata",
+      "hl": [
+        "seluruh",
+        "Indonesia"
+      ],
+      "maskot": "tegas",
+      "narasi": "Umumnya lulusan harus siap ditempatkan di seluruh Indonesia, sesuai kebutuhan instansi.",
+      "id": 2,
+      "durasi": 3.0,
+      "ucapan": "Umumnya lulusan harus siap ditempatkan di seluruh Indonesia, sesuai kebutuhan instansi."
+    },
+    {
+      "tipe": "card",
+      "label": "contoh: IPDN",
+      "ikon": "19-ikon-gedung-kampus",
+      "baris": [
+        "lulusan 2026",
+        "ke berbagai daerah"
+      ],
+      "sub": [
+        "termasuk daerah 3T"
+      ],
+      "maskot": "senyum",
+      "narasi": "Contohnya IPDN. Lulusan tahun ini ditempatkan ke berbagai daerah, termasuk daerah tertinggal, terdepan, dan terluar.",
+      "id": 3,
+      "durasi": 3.0,
+      "ucapan": "Contohnya IPDN. Lulusan tahun ini ditempatkan ke berbagai daerah, termasuk daerah tertinggal, terdepan, dan terluar."
+    },
+    {
+      "tipe": "chat",
+      "item": [
+        [
+          "kiri",
+          "Bisa pulang ke daerah asal?"
+        ],
+        [
+          "kanan",
+          "Bisa saja, tapi tidak dijamin."
+        ]
+      ],
+      "wajah": "mikir",
+      "maskot": "mikir",
+      "narasi": "Bisa pulang ke daerah asal? Bisa saja, tapi tidak dijamin. Mendagri ingin lulusan mengenal daerah lain dulu.",
+      "ucapan": "[curious] Bisa pulang ke daerah asal? Bisa saja, tapi tidak dijamin. Mendagri ingin lulusan mengenal daerah lain dulu.",
+      "id": 4,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "vs",
+      "kiri": {
+        "judul": "DIKIRA",
+        "item": [
+          "pilih kota sendiri"
+        ]
+      },
+      "kanan": {
+        "judul": "NYATANYA",
+        "item": [
+          "sesuai kebutuhan",
+          "instansi"
+        ]
+      },
+      "maskot": "mikir",
+      "narasi": "Banyak yang mengira bisa pilih kota sendiri. Nyatanya, penempatan sesuai kebutuhan instansi.",
+      "id": 5,
+      "durasi": 3.0,
+      "ucapan": "Banyak yang mengira bisa pilih kota sendiri. Nyatanya, penempatan sesuai kebutuhan instansi."
+    },
+    {
+      "tipe": "checks",
+      "label": "siapkan diri",
+      "item": [
+        "siap jauh dari keluarga",
+        "belajar adaptasi budaya",
+        "jaga kesehatan",
+        "kelola keuangan sendiri"
+      ],
+      "maskot": "senyum",
+      "narasi": "Siapkan diri: siap jauh dari keluarga, belajar adaptasi budaya, jaga kesehatan, dan kelola keuangan sendiri.",
+      "id": 6,
+      "durasi": 3.0,
+      "ucapan": "Siapkan diri: siap jauh dari keluarga, belajar adaptasi budaya, jaga kesehatan, dan kelola keuangan sendiri."
+    },
+    {
+      "tipe": "stamp",
+      "teks": [
+        "saat daftar, baca"
+      ],
+      "hl": "pernyataan",
+      "maskot": "tegas",
+      "narasi": "Saat daftar, baca pernyataan kesediaan ditempatkan. Aturannya beda tiap sekolah.",
+      "id": 7,
+      "durasi": 3.0,
+      "ucapan": "Saat daftar, baca pernyataan kesediaan ditempatkan. Aturannya beda tiap sekolah."
+    },
+    {
+      "tipe": "kuis",
+      "label": "TANYA KAMU",
+      "soal": "Kamu siap ditempatkan di daerah 3T?",
+      "opsi": [
+        "siap banget",
+        "siap, tapi deg-degan",
+        "maunya dekat rumah",
+        "belum tahu"
+      ],
+      "kunci_kata": "komentar",
+      "maskot": "mikir",
+      "narasi": "Kamu siap ditempatkan di daerah tiga T? Siap banget, siap tapi deg-degan, maunya dekat rumah, atau belum tahu? Tulis di kolom komentar!",
+      "ucapan": "[curious] Kamu siap ditempatkan di daerah tiga T? Siap banget, siap tapi deg-degan, maunya dekat rumah, atau belum tahu? [excited] Tulis di kolom komentar!",
+      "id": 8,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "cta",
+      "judul": "next: TKP teknologi",
+      "label": "episode 63",
+      "baris": [
+        "latihan TKP",
+        "teknologi informasi"
+      ],
+      "stiker": "FOLLOW!",
+      "maskot": "hormat",
+      "narasi": "Next, latihan TKP teknologi informasi. Follow ya!",
+      "ucapan": "Next, latihan TKP teknologi informasi. [excited] Follow ya!",
+      "id": 9,
+      "durasi": 3.0
+    }
+  ]
+}

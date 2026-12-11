@@ -1,0 +1,136 @@
+{
+ "judul": "Ep 72 — Waspada calo \"dijamin lulus\"",
+ "sampul": {
+  "ep": "EP 72",
+  "atas": [
+   "dijamin lulus?"
+  ],
+  "hl": "penipuan!",
+  "bawah": [
+   "modus calo &",
+   "cara melapor"
+  ],
+  "stiker": "AWAS!",
+  "maskot": "tegas"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "AWAS!",
+   "teks": [
+    "dijamin lulus?"
+   ],
+   "hl": "itu penipuan!",
+   "maskot": "tegas",
+   "narasi": "Ada yang menawarkan dijamin lulus sekolah kedinasan asal bayar? Itu penipuan!",
+   "ucapan": "[serious] Ada yang menawarkan dijamin lulus sekolah kedinasan asal bayar? [excited] Itu penipuan!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "tidak",
+    "ada"
+   ],
+   "maskot": "tegas",
+   "narasi": "BKN menegaskan, tidak ada individu atau lembaga yang bisa menjamin kelulusan.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "BKN menegaskan, tidak ada individu atau lembaga yang bisa menjamin kelulusan."
+  },
+  {
+   "tipe": "checks",
+   "label": "modus yang sering muncul",
+   "item": [
+    "mengaku orang dalam",
+    "minta transfer uang muka",
+    "link pendaftaran palsu",
+    "janji jalur khusus"
+   ],
+   "maskot": "kaget",
+   "narasi": "Modus yang sering muncul: mengaku orang dalam, minta transfer uang muka, link pendaftaran palsu, dan janji jalur khusus.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Modus yang sering muncul: mengaku orang dalam, minta transfer uang muka, link pendaftaran palsu, dan janji jalur khusus."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "seleksi pakai"
+   ],
+   "hl": "sistem CAT",
+   "maskot": "tegas",
+   "narasi": "Seleksi memakai sistem CAT. Nilainya keluar langsung dan tidak bisa dititip.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Seleksi memakai sistem CAT. Nilainya keluar langsung dan tidak bisa dititip."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Tapi katanya kenal orang dalam..."
+    ],
+    [
+     "kanan",
+     "Tetap penipuan. Jangan transfer."
+    ]
+   ],
+   "wajah": "kaget",
+   "maskot": "kaget",
+   "narasi": "Tapi katanya kenal orang dalam? Tetap penipuan. Jangan transfer.",
+   "ucapan": "[curious] Tapi katanya kenal orang dalam? [serious] Tetap penipuan. Jangan transfer.",
+   "id": 5,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "steps",
+   "judul": "kalau ditawari",
+   "item": [
+    "jangan transfer",
+    "simpan bukti chat",
+    "laporkan ke BKN atau instansi",
+    "laporkan ke polisi"
+   ],
+   "maskot": "tegas",
+   "narasi": "Kalau ditawari: jangan transfer, simpan bukti chat, laporkan ke BKN atau instansi penyelenggara, dan laporkan ke polisi.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Kalau ditawari: jangan transfer, simpan bukti chat, laporkan ke BKN atau instansi penyelenggara, dan laporkan ke polisi."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu pernah ditawari jalur pasti lulus?",
+   "opsi": [
+    "pernah",
+    "teman pernah",
+    "belum pernah",
+    "hampir percaya"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu pernah ditawari jalur pasti lulus? Pernah, teman pernah, belum pernah, atau hampir percaya? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu pernah ditawari jalur pasti lulus? Pernah, teman pernah, belum pernah, atau hampir percaya? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: TKP profesionalisme",
+   "label": "episode 73",
+   "baris": [
+    "latihan TKP",
+    "profesionalisme"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TKP profesionalisme. Follow ya!",
+   "ucapan": "Next, latihan TKP profesionalisme. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

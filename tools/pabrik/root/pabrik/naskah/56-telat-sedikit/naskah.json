@@ -1,0 +1,156 @@
+{
+ "judul": "Ep 56 — Telat sedikit, hukumannya apa?",
+ "sampul": {
+  "ep": "EP 56",
+  "atas": [
+   "telat sedikit,"
+  ],
+  "hl": "hukumannya?",
+  "bawah": [
+   "disiplin waktu",
+   "ala taruna"
+  ],
+  "stiker": "TARUNA",
+  "maskot": "kaget"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "TARUNA",
+   "teks": [
+    "telat sedikit,"
+   ],
+   "hl": "hukumannya apa?",
+   "maskot": "kaget",
+   "narasi": "Telat sedikit di sekolah kedinasan, hukumannya apa?",
+   "ucapan": "[curious] Telat sedikit di sekolah kedinasan, hukumannya apa?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "tepat",
+    "waktu"
+   ],
+   "maskot": "senyum",
+   "narasi": "Di asrama, hampir semua kegiatan diatur jam: apel, makan, belajar, sampai tidur. Tepat waktu itu wajib.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Di asrama, hampir semua kegiatan diatur jam: apel, makan, belajar, sampai tidur. Tepat waktu itu wajib."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Telat 2 menit masa dihukum?"
+    ],
+    [
+     "kanan",
+     "Di kedinasan, 2 menit tetap telat."
+    ]
+   ],
+   "wajah": "kaget",
+   "maskot": "kaget",
+   "narasi": "Telat dua menit masa dihukum? Di kedinasan, dua menit tetap telat.",
+   "ucapan": "[curious] Telat dua menit masa dihukum? [serious] Di kedinasan, dua menit tetap telat.",
+   "id": 3,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "checks",
+   "label": "contoh konsekuensi umum",
+   "item": [
+    "teguran",
+    "tugas tambahan",
+    "catatan pelanggaran",
+    "izin pesiar dikurangi"
+   ],
+   "maskot": "tegas",
+   "narasi": "Contoh konsekuensi yang umum: teguran, tugas tambahan, catatan pelanggaran, sampai izin pesiar dikurangi. Bentuknya beda tiap sekolah.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Contoh konsekuensi yang umum: teguran, tugas tambahan, catatan pelanggaran, sampai izin pesiar dikurangi. Bentuknya beda tiap sekolah."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "DIKIRA",
+    "item": [
+     "hukuman = kekerasan"
+    ]
+   },
+   "kanan": {
+    "judul": "NYATANYA",
+    "item": [
+     "pembinaan",
+     "kekerasan dilarang"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Ingat, pembinaan bukan kekerasan. Kekerasan dilarang dan bisa dilaporkan.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Ingat, pembinaan bukan kekerasan. Kekerasan dilarang dan bisa dilaporkan."
+  },
+  {
+   "tipe": "steps",
+   "judul": "biar nggak telat",
+   "item": [
+    "siapkan perlengkapan malam hari",
+    "bangun 10 menit lebih awal",
+    "datang 5 menit sebelum"
+   ],
+   "maskot": "senyum",
+   "narasi": "Biar nggak telat: siapkan perlengkapan malam hari, bangun sepuluh menit lebih awal, dan datang lima menit sebelum waktunya.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Biar nggak telat: siapkan perlengkapan malam hari, bangun sepuluh menit lebih awal, dan datang lima menit sebelum waktunya."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "lima menit sebelum"
+   ],
+   "hl": "tepat waktu",
+   "maskot": "hormat",
+   "narasi": "Prinsipnya: lima menit sebelum itu baru tepat waktu.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Prinsipnya: lima menit sebelum itu baru tepat waktu."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu paling sering telat ke mana?",
+   "opsi": [
+    "sekolah",
+    "janji teman",
+    "ibadah",
+    "nggak pernah telat"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Jujur, kamu paling sering telat ke mana? Sekolah, janji teman, ibadah, atau nggak pernah telat? Tulis di kolom komentar!",
+   "ucapan": "[curious] Jujur, kamu paling sering telat ke mana? Sekolah, janji teman, ibadah, atau nggak pernah telat? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: konsensus dasar",
+   "label": "episode 57",
+   "baris": [
+    "latihan TWK",
+    "empat konsensus"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, latihan TWK empat konsensus dasar. Follow ya!",
+   "ucapan": "Next, latihan TWK empat konsensus dasar. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "judul": "Ep 75 — Anak IPA vs IPS: cocok sekolah mana?",
+ "sampul": {
+  "ep": "EP 75",
+  "atas": [
+   "anak IPS"
+  ],
+  "hl": "bisa daftar?",
+  "bawah": [
+   "cek syarat",
+   "nilainya"
+  ],
+  "stiker": "CEK FAKTA",
+  "maskot": "kaget"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "CEK FAKTA",
+   "teks": [
+    "anak IPS"
+   ],
+   "hl": "bisa daftar?",
+   "maskot": "kaget",
+   "narasi": "Anak IPS bisa daftar sekolah kedinasan? Ternyata banyak yang bisa!",
+   "ucapan": "[curious] Anak IPS bisa daftar sekolah kedinasan? [excited] Ternyata banyak yang bisa!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "semua",
+    "jurusan"
+   ],
+   "maskot": "senyum",
+   "narasi": "Contohnya PKN STAN dan Politeknik Statistika STIS, terbuka untuk lulusan SMA sederajat dari semua jurusan.",
+   "ucapan": "Contohnya PKN STAN dan Politeknik Statistika Stis, terbuka untuk lulusan SMA sederajat dari semua jurusan.",
+   "id": 2,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "big",
+   "label": "contoh syarat nilai 2026",
+   "angka": "minimal 80",
+   "sub": "Matematika & B. Inggris · PKN STAN, STIS",
+   "maskot": "tegas",
+   "narasi": "Yang dicek justru nilainya. Tahun ini PKN STAN dan STIS meminta nilai Matematika dan Bahasa Inggris minimal delapan puluh.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Yang dicek justru nilainya. Tahun ini PKN STAN dan STIS meminta nilai Matematika dan Bahasa Inggris minimal delapan puluh."
+  },
+  {
+   "tipe": "chips",
+   "judul": "yang sering dicek",
+   "item": [
+    [
+     "nilai mapel",
+     "tertentu"
+    ],
+    [
+     "fisik & kesehatan",
+     "tergantung sekolah"
+    ],
+    [
+     "usia",
+     "batas tiap sekolah"
+    ]
+   ],
+   "maskot": "mikir",
+   "narasi": "Yang sering dicek: nilai mata pelajaran tertentu, fisik dan kesehatan, serta batas usia.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Yang sering dicek: nilai mata pelajaran tertentu, fisik dan kesehatan, serta batas usia."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "DIKIRA",
+    "item": [
+     "jurusan yang",
+     "menentukan"
+    ]
+   },
+   "kanan": {
+    "judul": "NYATANYA",
+    "item": [
+     "syarat nilai",
+     "tiap sekolah"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Banyak yang mengira jurusan yang menentukan. Nyatanya, cek syarat nilai tiap sekolah.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Banyak yang mengira jurusan yang menentukan. Nyatanya, cek syarat nilai tiap sekolah."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "syarat",
+    "khusus"
+   ],
+   "maskot": "mikir",
+   "narasi": "Untuk prodi teknik atau sains, beberapa sekolah bisa punya syarat khusus. Cek pengumuman resminya.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Untuk prodi teknik atau sains, beberapa sekolah bisa punya syarat khusus. Cek pengumuman resminya."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "cek syarat"
+   ],
+   "hl": "per sekolah",
+   "maskot": "hormat",
+   "narasi": "Cek syarat per sekolah, jangan cuma lihat jurusan.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Cek syarat per sekolah, jangan cuma lihat jurusan."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kamu dari jurusan apa?",
+   "opsi": [
+    "IPA",
+    "IPS",
+    "Bahasa",
+    "SMK"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kamu dari jurusan apa? IPA, IPS, Bahasa, atau SMK? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kamu dari jurusan apa? IPA, IPS, Bahasa, atau SMK? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: mini tryout #3",
+   "label": "episode 76",
+   "baris": [
+    "mini tryout #3",
+    "10 soal"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, mini tryout ketiga, sepuluh soal. Follow ya!",
+   "ucapan": "Next, mini tryout ketiga, sepuluh soal. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

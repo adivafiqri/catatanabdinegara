@@ -1,0 +1,158 @@
+{
+ "judul": "Ep 92 — MS / TMS & masa sanggah",
+ "sampul": {
+  "ep": "EP 92",
+  "atas": [
+   "MS atau TMS?"
+  ],
+  "hl": "masa sanggah",
+  "bawah": [
+   "artinya &",
+   "langkahnya"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "MS atau TMS?"
+   ],
+   "hl": "ini artinya",
+   "maskot": "mikir",
+   "narasi": "Hasil administrasi keluar: MS atau TMS? Ini artinya.",
+   "ucapan": "[curious] Hasil administrasi keluar: MS atau TMS? Ini artinya.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "chips",
+   "judul": "arti hasil",
+   "item": [
+    [
+     "MS",
+     "memenuhi syarat"
+    ],
+    [
+     "TMS",
+     "tidak memenuhi syarat"
+    ]
+   ],
+   "maskot": "tegas",
+   "narasi": "MS artinya memenuhi syarat. TMS artinya tidak memenuhi syarat.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "MS artinya memenuhi syarat. TMS artinya tidak memenuhi syarat."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "masa",
+    "sanggah"
+   ],
+   "maskot": "mikir",
+   "narasi": "Kalau TMS dan kamu yakin tidak salah, ada masa sanggah.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Kalau TMS dan kamu yakin tidak salah, ada masa sanggah."
+  },
+  {
+   "tipe": "card",
+   "label": "contoh jadwal 2026",
+   "ikon": "16-ikon-kalender",
+   "baris": [
+    "sanggah 4-5 Sept",
+    "jawaban 4-6 Sept"
+   ],
+   "sub": [
+    "hasil 7-8 Sept"
+   ],
+   "maskot": "mikir",
+   "narasi": "Contoh tahun ini: sanggah tanggal empat sampai lima September, jawaban empat sampai enam September, hasil pascasanggah tujuh sampai delapan September.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Contoh tahun ini: sanggah tanggal empat sampai lima September, jawaban empat sampai enam September, hasil pascasanggah tujuh sampai delapan September."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "BISA DITERIMA",
+    "item": [
+     "salah dari panitia"
+    ]
+   },
+   "kanan": {
+    "judul": "DITOLAK",
+    "item": [
+     "salah dari peserta"
+    ]
+   },
+   "maskot": "tegas",
+   "narasi": "Sanggah bisa diterima kalau kesalahannya bukan dari peserta. Kalau kesalahan dari peserta, sanggah ditolak.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Sanggah bisa diterima kalau kesalahannya bukan dari peserta. Kalau kesalahan dari peserta, sanggah ditolak."
+  },
+  {
+   "tipe": "steps",
+   "judul": "cara sanggah",
+   "item": [
+    "login SSCASN",
+    "baca alasan TMS",
+    "tulis alasan + bukti",
+    "kirim sebelum batas"
+   ],
+   "maskot": "senyum",
+   "narasi": "Caranya: login SSCASN, baca alasan TMS, tulis alasan beserta bukti, lalu kirim sebelum batas waktu.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Caranya: login SSCASN, baca alasan TMS, tulis alasan beserta bukti, lalu kirim sebelum batas waktu."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "sanggah bukan"
+   ],
+   "hl": "unggah ulang",
+   "maskot": "tegas",
+   "narasi": "Sanggah bukan untuk mengunggah ulang dokumen.",
+   "ucapan": "[serious] Sanggah bukan untuk mengunggah ulang dokumen.",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Kalau TMS, kamu akan...",
+   "opsi": [
+    "langsung sanggah",
+    "cek alasan dulu",
+    "pasrah",
+    "tanya helpdesk resmi"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Kalau TMS, kamu akan langsung sanggah, cek alasan dulu, pasrah, atau tanya helpdesk resmi? Tulis di kolom komentar!",
+   "ucapan": "[curious] Kalau TMS, kamu akan langsung sanggah, cek alasan dulu, pasrah, atau tanya helpdesk resmi? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: hari H SKD",
+   "label": "episode 93",
+   "baris": [
+    "hari H SKD",
+    "bawa apa?"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, hari H SKD, bawa apa dan datang jam berapa. Follow ya!",
+   "ucapan": "Next, hari H SKD, bawa apa dan datang jam berapa. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

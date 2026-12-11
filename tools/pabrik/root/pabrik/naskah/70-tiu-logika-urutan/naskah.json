@@ -1,0 +1,138 @@
+{
+  "judul": "Ep 70 — Latihan TIU: logika urutan",
+  "sampul": {
+    "ep": "EP 70",
+    "atas": [
+      "latihan TIU"
+    ],
+    "hl": "logika urutan",
+    "bawah": [
+      "3 soal +",
+      "cara pakai diagram"
+    ],
+    "stiker": "LATIHAN!",
+    "maskot": "mikir"
+  },
+  "adegan": [
+    {
+      "tipe": "hook",
+      "stiker": "LATIHAN!",
+      "teks": [
+        "soal TIU logika"
+      ],
+      "hl": "urutan",
+      "maskot": "mikir",
+      "narasi": "Soal logika urutan: siapa paling depan, siapa paling tinggi. Coba!",
+      "ucapan": "[curious] Soal logika urutan: siapa paling depan, siapa paling tinggi. [excited] Coba!",
+      "id": 1,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "steps",
+      "judul": "cara cepat",
+      "item": [
+        "ubah nama jadi huruf",
+        "gambar garis urutan",
+        "isi info pasti dulu",
+        "cek semua syarat"
+      ],
+      "maskot": "tegas",
+      "narasi": "Cara cepat: ubah nama jadi huruf, gambar garis urutan, isi info yang pasti dulu, lalu cek semua syarat.",
+      "id": 2,
+      "durasi": 3.0,
+      "ucapan": "Cara cepat: ubah nama jadi huruf, gambar garis urutan, isi info yang pasti dulu, lalu cek semua syarat."
+    },
+    {
+      "tipe": "kuis",
+      "label": "LATIHAN TIU",
+      "soal": "Andi lebih tinggi dari Budi. Citra lebih tinggi dari Andi. Paling tinggi...",
+      "opsi": [
+        "Andi",
+        "Budi",
+        "Citra",
+        "tidak dapat ditentukan"
+      ],
+      "jawab": 2,
+      "kunci_kata": "jawabannya",
+      "maskot": "mikir",
+      "narasi": "Soal satu. Andi lebih tinggi dari Budi. Citra lebih tinggi dari Andi. Siapa paling tinggi? Andi, Budi, Citra, atau tidak dapat ditentukan? Jawabannya: C, Citra.",
+      "id": 3,
+      "durasi": 3.0,
+      "ucapan": "Soal satu. Andi lebih tinggi dari Budi. Citra lebih tinggi dari Andi. Siapa paling tinggi? Andi, Budi, Citra, atau tidak dapat ditentukan? Jawabannya: C, Citra."
+    },
+    {
+      "tipe": "kuis",
+      "label": "LATIHAN TIU",
+      "soal": "Hadi paling depan, Fani paling belakang. Gita di depan Dodi, Dodi di depan Eka. Urutan ketiga...",
+      "opsi": [
+        "Gita",
+        "Dodi",
+        "Eka",
+        "Hadi"
+      ],
+      "jawab": 1,
+      "kunci_kata": "jawabannya",
+      "maskot": "mikir",
+      "narasi": "Soal dua. Lima orang antre. Hadi paling depan, Fani paling belakang. Gita di depan Dodi, Dodi di depan Eka. Siapa urutan ketiga? Gita, Dodi, Eka, atau Hadi? Jawabannya: B, Dodi.",
+      "id": 4,
+      "durasi": 3.0,
+      "ucapan": "Soal dua. Lima orang antre. Hadi paling depan, Fani paling belakang. Gita di depan Dodi, Dodi di depan Eka. Siapa urutan ketiga? Gita, Dodi, Eka, atau Hadi? Jawabannya: B, Dodi."
+    },
+    {
+      "tipe": "kata",
+      "hl": [
+        "info",
+        "pasti"
+      ],
+      "maskot": "senyum",
+      "narasi": "Triknya: isi dulu info pasti, seperti paling depan dan paling belakang. Sisanya tinggal diurutkan.",
+      "id": 5,
+      "durasi": 3.0,
+      "ucapan": "Triknya: isi dulu info pasti, seperti paling depan dan paling belakang. Sisanya tinggal diurutkan."
+    },
+    {
+      "tipe": "stamp",
+      "teks": [
+        "jangan cuma"
+      ],
+      "hl": "gambar",
+      "maskot": "hormat",
+      "narasi": "Jangan cuma dibayangkan. Gambar saja!",
+      "id": 6,
+      "durasi": 3.0,
+      "ucapan": "Jangan cuma dibayangkan. Gambar saja!"
+    },
+    {
+      "tipe": "kuis",
+      "label": "GILIRAN KAMU",
+      "soal": "Umur: Rani > Sari > Tika. Uli lebih muda dari Tika. Termuda...",
+      "opsi": [
+        "Rani",
+        "Sari",
+        "Tika",
+        "Uli"
+      ],
+      "kunci_kata": "komentar",
+      "maskot": "mikir",
+      "narasi": "Giliran kamu. Rani lebih tua dari Sari. Sari lebih tua dari Tika. Uli lebih muda dari Tika. Siapa paling muda? Rani, Sari, Tika, atau Uli? Tulis jawabanmu di kolom komentar!",
+      "ucapan": "[curious] Giliran kamu. Rani lebih tua dari Sari. Sari lebih tua dari Tika. Uli lebih muda dari Tika. Siapa paling muda? Rani, Sari, Tika, atau Uli? [excited] Tulis jawabanmu di kolom komentar!",
+      "id": 7,
+      "durasi": 3.0
+    },
+    {
+      "tipe": "cta",
+      "judul": "next: barang ke asrama",
+      "label": "episode 71",
+      "baris": [
+        "barang wajib",
+        "ke asrama"
+      ],
+      "stiker": "FOLLOW!",
+      "maskot": "hormat",
+      "narasi": "Next, barang wajib dibawa ke asrama. Follow ya!",
+      "ucapan": "Next, barang wajib dibawa ke asrama. [excited] Follow ya!",
+      "id": 8,
+      "durasi": 3.0
+    }
+  ]
+}

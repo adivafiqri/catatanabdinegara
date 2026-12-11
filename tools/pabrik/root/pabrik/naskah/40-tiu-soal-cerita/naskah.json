@@ -1,0 +1,159 @@
+{
+ "judul": "Ep 40 — Latihan TIU: soal cerita",
+ "sampul": {
+  "ep": "EP 40",
+  "atas": [
+   "latihan TIU"
+  ],
+  "hl": "soal cerita",
+  "bawah": [
+   "perbandingan &",
+   "persen cepat"
+  ],
+  "stiker": "LATIHAN!",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "LATIHAN!",
+   "teks": [
+    "soal cerita TIU"
+   ],
+   "hl": "tanpa kalkulator!",
+   "maskot": "mikir",
+   "narasi": "Soal cerita TIU, perbandingan dan persen. Kerjakan tanpa kalkulator!",
+   "ucapan": "[curious] Soal cerita TIU, perbandingan dan persen. [excited] Kerjakan tanpa kalkulator!",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TIU",
+   "soal": "Uang Ani : Budi = 3 : 5. Jumlahnya Rp160.000. Uang Budi...",
+   "opsi": [
+    "Rp60.000",
+    "Rp80.000",
+    "Rp100.000",
+    "Rp120.000"
+   ],
+   "jawab": 2,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal satu. Perbandingan uang Ani dan Budi tiga banding lima. Jumlahnya seratus enam puluh ribu. Berapa uang Budi? Enam puluh ribu, delapan puluh ribu, seratus ribu, atau seratus dua puluh ribu? Jawabannya: C, seratus ribu.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Soal satu. Perbandingan uang Ani dan Budi tiga banding lima. Jumlahnya seratus enam puluh ribu. Berapa uang Budi? Enam puluh ribu, delapan puluh ribu, seratus ribu, atau seratus dua puluh ribu? Jawabannya: C, seratus ribu."
+  },
+  {
+   "tipe": "steps",
+   "judul": "cara cepat perbandingan",
+   "item": [
+    "jumlahkan: 3 + 5 = 8",
+    "160.000 : 8 = 20.000",
+    "Budi: 5 × 20.000"
+   ],
+   "maskot": "tegas",
+   "narasi": "Caranya: tiga tambah lima sama dengan delapan. Seratus enam puluh ribu dibagi delapan, dua puluh ribu. Budi dapat lima kali dua puluh ribu.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Caranya: tiga tambah lima sama dengan delapan. Seratus enam puluh ribu dibagi delapan, dua puluh ribu. Budi dapat lima kali dua puluh ribu."
+  },
+  {
+   "tipe": "kuis",
+   "label": "LATIHAN TIU",
+   "soal": "Baju Rp200.000 diskon 20%, lalu diskon lagi 10%. Harga akhir...",
+   "opsi": [
+    "Rp140.000",
+    "Rp144.000",
+    "Rp150.000",
+    "Rp160.000"
+   ],
+   "jawab": 1,
+   "kunci_kata": "jawabannya",
+   "maskot": "mikir",
+   "narasi": "Soal dua. Baju dua ratus ribu, diskon dua puluh persen, lalu diskon lagi sepuluh persen. Harga akhirnya? Seratus empat puluh ribu, seratus empat puluh empat ribu, seratus lima puluh ribu, atau seratus enam puluh ribu? Jawabannya: B, seratus empat puluh empat ribu.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Soal dua. Baju dua ratus ribu, diskon dua puluh persen, lalu diskon lagi sepuluh persen. Harga akhirnya? Seratus empat puluh ribu, seratus empat puluh empat ribu, seratus lima puluh ribu, atau seratus enam puluh ribu? Jawabannya: B, seratus empat puluh empat ribu."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "JEBAKAN",
+    "item": [
+     "20% + 10% = 30%",
+     "jadi Rp140.000"
+    ]
+   },
+   "kanan": {
+    "judul": "BENAR",
+    "item": [
+     "200 ribu jadi 160 ribu",
+     "lalu jadi 144 ribu"
+    ]
+   },
+   "maskot": "mikir",
+   "narasi": "Jebakannya: dua puluh tambah sepuluh jadi tiga puluh persen. Yang benar, diskon bertahap: dua ratus ribu jadi seratus enam puluh ribu, lalu jadi seratus empat puluh empat ribu.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Jebakannya: dua puluh tambah sepuluh jadi tiga puluh persen. Yang benar, diskon bertahap: dua ratus ribu jadi seratus enam puluh ribu, lalu jadi seratus empat puluh empat ribu."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "sepuluh",
+    "persen"
+   ],
+   "maskot": "senyum",
+   "narasi": "Trik persen: cari sepuluh persen dulu dengan menggeser koma, lalu kalikan.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Trik persen: cari sepuluh persen dulu dengan menggeser koma, lalu kalikan."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "diskon bertingkat"
+   ],
+   "hl": "tidak dijumlah!",
+   "maskot": "tegas",
+   "narasi": "Ingat, diskon bertingkat tidak dijumlah.",
+   "ucapan": "[serious] Ingat, diskon bertingkat tidak dijumlah.",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kuis",
+   "label": "GILIRAN KAMU",
+   "soal": "6 orang menyelesaikan pekerjaan dalam 12 hari. Kalau 8 orang, berapa hari?",
+   "opsi": [
+    "8 hari",
+    "9 hari",
+    "10 hari",
+    "16 hari"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Giliran kamu. Enam orang menyelesaikan pekerjaan dalam dua belas hari. Kalau delapan orang, berapa hari? Delapan, sembilan, sepuluh, atau enam belas hari? Tulis jawabanmu di kolom komentar!",
+   "ucapan": "[curious] Giliran kamu. Enam orang menyelesaikan pekerjaan dalam dua belas hari. Kalau delapan orang, berapa hari? Delapan, sembilan, sepuluh, atau enam belas hari? [excited] Tulis jawabanmu di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: pesiar",
+   "label": "episode 41",
+   "baris": [
+    "hari libur",
+    "taruna"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, pesiar, hari libur taruna. Follow ya!",
+   "ucapan": "Next, pesiar, hari libur taruna. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}

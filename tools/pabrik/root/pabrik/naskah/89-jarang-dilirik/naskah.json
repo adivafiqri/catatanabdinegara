@@ -1,0 +1,140 @@
+{
+ "judul": "Ep 89 — Sekolah kedinasan yang jarang dilirik",
+ "sampul": {
+  "ep": "EP 89",
+  "atas": [
+   "jarang dilirik"
+  ],
+  "hl": "lebih gampang?",
+  "bawah": [
+   "cek fakta",
+   "dulu"
+  ],
+  "stiker": "CEK FAKTA",
+  "maskot": "mikir"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "CEK FAKTA",
+   "teks": [
+    "sekolah yang"
+   ],
+   "hl": "jarang dilirik",
+   "maskot": "mikir",
+   "narasi": "Sekolah kedinasan yang jarang dilirik. Lebih gampang masuknya?",
+   "ucapan": "[curious] Sekolah kedinasan yang jarang dilirik. Lebih gampang masuknya?",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "chips",
+   "judul": "contoh yang kurang dikenal",
+   "item": [
+    [
+     "STMKG",
+     "cuaca, iklim, gempa"
+    ],
+    [
+     "Poltek SSN",
+     "sandi & siber"
+    ],
+    [
+     "sekolah Kemenhub",
+     "darat, laut, udara"
+    ]
+   ],
+   "maskot": "senyum",
+   "narasi": "Contoh yang kurang dikenal: STMKG untuk cuaca, iklim, dan gempa. Poltek SSN untuk sandi dan siber. Dan sekolah Kemenhub untuk darat, laut, dan udara.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Contoh yang kurang dikenal: STMKG untuk cuaca, iklim, dan gempa. Poltek SSN untuk sandi dan siber. Dan sekolah Kemenhub untuk darat, laut, dan udara."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "nama",
+    "baru"
+   ],
+   "maskot": "kaget",
+   "narasi": "Tahun ini juga ada nama baru: Politeknik Imigrasi dan Pemasyarakatan Indonesia, serta Politeknik Pengayoman Indonesia.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Tahun ini juga ada nama baru: Politeknik Imigrasi dan Pemasyarakatan Indonesia, serta Politeknik Pengayoman Indonesia."
+  },
+  {
+   "tipe": "chat",
+   "item": [
+    [
+     "kiri",
+     "Sepi peminat berarti gampang?"
+    ],
+    [
+     "kanan",
+     "Belum tentu. Formasinya juga kecil."
+    ]
+   ],
+   "wajah": "mikir",
+   "maskot": "mikir",
+   "narasi": "Sepi peminat berarti gampang? Belum tentu. Formasinya juga kecil.",
+   "ucapan": "[curious] Sepi peminat berarti gampang? [serious] Belum tentu. Formasinya juga kecil.",
+   "id": 4,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "big",
+   "label": "Poltek SSN 2025",
+   "angka": "50 formasi",
+   "sub": "lebih dari 2 ribu pelamar submit",
+   "maskot": "kaget",
+   "narasi": "Contoh Poltek SSN tahun lalu: lima puluh formasi, tapi pelamar yang submit lebih dari dua ribu.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Contoh Poltek SSN tahun lalu: lima puluh formasi, tapi pelamar yang submit lebih dari dua ribu."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "pilih karena"
+   ],
+   "hl": "minat",
+   "maskot": "hormat",
+   "narasi": "Pilih karena minat, bukan cuma karena sepi.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Pilih karena minat, bukan cuma karena sepi."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Sekolah mana yang baru kamu tahu?",
+   "opsi": [
+    "STMKG",
+    "Poltek SSN",
+    "Poltekpin",
+    "sekolah Kemenhub"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Sekolah mana yang baru kamu tahu? STMKG, Poltek SSN, Poltekpin, atau sekolah Kemenhub? Tulis di kolom komentar!",
+   "ucapan": "[curious] Sekolah mana yang baru kamu tahu? STMKG, Poltek SSN, Poltekpin, atau sekolah Kemenhub? [excited] Tulis di kolom komentar!",
+   "id": 7,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: daftar di SSCASN",
+   "label": "episode 90",
+   "baris": [
+    "daftar SSCASN",
+    "step by step"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, cara daftar di SSCASN step by step. Follow ya!",
+   "ucapan": "Next, cara daftar di SSCASN step by step. [excited] Follow ya!",
+   "id": 8,
+   "durasi": 3.0
+  }
+ ]
+}

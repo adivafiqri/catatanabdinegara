@@ -1,0 +1,149 @@
+{
+ "judul": "Ep 88 — Lihat persaingan formasi tahun lalu",
+ "sampul": {
+  "ep": "EP 88",
+  "atas": [
+   "persaingan"
+  ],
+  "hl": "seketat apa?",
+  "bawah": [
+   "cara baca",
+   "rasio"
+  ],
+  "stiker": "SAVE!",
+  "maskot": "kaget"
+ },
+ "adegan": [
+  {
+   "tipe": "hook",
+   "stiker": "SAVE!",
+   "teks": [
+    "persaingan"
+   ],
+   "hl": "seketat apa?",
+   "maskot": "kaget",
+   "narasi": "Persaingan sekolah kedinasan seketat apa? Cara bacanya begini.",
+   "ucapan": "[curious] Persaingan sekolah kedinasan seketat apa? Cara bacanya begini.",
+   "id": 1,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "rasio"
+   ],
+   "maskot": "mikir",
+   "narasi": "Bandingkan jumlah pendaftar dengan jumlah formasi. Itulah rasionya.",
+   "id": 2,
+   "durasi": 3.0,
+   "ucapan": "Bandingkan jumlah pendaftar dengan jumlah formasi. Itulah rasionya."
+  },
+  {
+   "tipe": "big",
+   "label": "formasi 2026",
+   "angka": "4.770 formasi",
+   "sub": "pelamar sekitar 120 ribu",
+   "maskot": "kaget",
+   "narasi": "Tahun ini ada empat ribu tujuh ratus tujuh puluh formasi, dengan pelamar sekitar seratus dua puluh ribu orang.",
+   "id": 3,
+   "durasi": 3.0,
+   "ucapan": "Tahun ini ada empat ribu tujuh ratus tujuh puluh formasi, dengan pelamar sekitar seratus dua puluh ribu orang."
+  },
+  {
+   "tipe": "chips",
+   "judul": "contoh PKN STAN",
+   "item": [
+    [
+     "2025",
+     "44 ribu+ / 500 formasi"
+    ],
+    [
+     "2026",
+     "26 ribu+ / 1.000 formasi"
+    ]
+   ],
+   "maskot": "kaget",
+   "narasi": "Contoh PKN STAN: tahun lalu empat puluh empat ribu lebih pelamar untuk lima ratus formasi. Tahun ini sekitar dua puluh enam ribu untuk seribu formasi.",
+   "id": 4,
+   "durasi": 3.0,
+   "ucapan": "Contoh PKN STAN: tahun lalu empat puluh empat ribu lebih pelamar untuk lima ratus formasi. Tahun ini sekitar dua puluh enam ribu untuk seribu formasi."
+  },
+  {
+   "tipe": "kata",
+   "hl": [
+    "satu",
+    "banding"
+   ],
+   "maskot": "mikir",
+   "narasi": "Artinya sekitar satu banding dua puluh enam tahun ini, jauh lebih longgar dari tahun lalu.",
+   "id": 5,
+   "durasi": 3.0,
+   "ucapan": "Artinya sekitar satu banding dua puluh enam tahun ini, jauh lebih longgar dari tahun lalu."
+  },
+  {
+   "tipe": "vs",
+   "kiri": {
+    "judul": "JANGAN",
+    "item": [
+     "lihat total saja"
+    ]
+   },
+   "kanan": {
+    "judul": "LIHAT JUGA",
+    "item": [
+     "formasi per prodi",
+     "per wilayah"
+    ]
+   },
+   "maskot": "tegas",
+   "narasi": "Jangan cuma lihat total. Lihat juga formasi per prodi dan per wilayah.",
+   "id": 6,
+   "durasi": 3.0,
+   "ucapan": "Jangan cuma lihat total. Lihat juga formasi per prodi dan per wilayah."
+  },
+  {
+   "tipe": "stamp",
+   "teks": [
+    "data lama"
+   ],
+   "hl": "cuma acuan",
+   "maskot": "hormat",
+   "narasi": "Data tahun lalu cuma acuan, angkanya bisa berubah.",
+   "id": 7,
+   "durasi": 3.0,
+   "ucapan": "Data tahun lalu cuma acuan, angkanya bisa berubah."
+  },
+  {
+   "tipe": "kuis",
+   "label": "TANYA KAMU",
+   "soal": "Menurutmu, pendaftar tahun depan akan...",
+   "opsi": [
+    "naik",
+    "turun",
+    "sama",
+    "tetap daftar!"
+   ],
+   "kunci_kata": "komentar",
+   "maskot": "mikir",
+   "narasi": "Menurutmu, pendaftar tahun depan akan naik, turun, sama, atau apa pun itu tetap daftar? Tulis di kolom komentar!",
+   "ucapan": "[curious] Menurutmu, pendaftar tahun depan akan naik, turun, sama, atau apa pun itu tetap daftar? [excited] Tulis di kolom komentar!",
+   "id": 8,
+   "durasi": 3.0
+  },
+  {
+   "tipe": "cta",
+   "judul": "next: sekolah jarang dilirik",
+   "label": "episode 89",
+   "baris": [
+    "sekolah yang",
+    "jarang dilirik"
+   ],
+   "stiker": "FOLLOW!",
+   "maskot": "hormat",
+   "narasi": "Next, sekolah kedinasan yang jarang dilirik. Follow ya!",
+   "ucapan": "Next, sekolah kedinasan yang jarang dilirik. [excited] Follow ya!",
+   "id": 9,
+   "durasi": 3.0
+  }
+ ]
+}
